@@ -2,26 +2,30 @@
 export const skills = [
   {
     id: "languages",
-    items: ["PHP", "JavaScript", "TypeScript", "Python", "Kotlin", "Dart", "SQL"],
+    items: ["TypeScript", "JavaScript", "PHP", "Python", "Kotlin", "Dart", "SQL"],
   },
   {
     id: "backend",
-    items: ["Laravel", "Node.js", "Express", "FastAPI", "aiogram", "Telegram Bot API"],
+    items: ["Node.js", "Express", "Hono", "FastAPI", "Laravel", "Prisma", "WebSocket", "aiogram"],
   },
   {
     id: "frontend",
-    items: ["React", "Vite", "Tailwind CSS", "Zustand", "React Query", "Leaflet"],
+    items: ["React", "Next.js", "Vite", "Tailwind CSS", "TanStack Query", "Zustand", "Leaflet"],
   },
   {
     id: "mobile",
-    items: ["Flutter", "Jetpack Compose", "Material 3", "Riverpod"],
+    items: ["Expo / React Native", "Flutter", "Jetpack Compose", "Capacitor", "Tauri"],
   },
   {
     id: "databases",
-    items: ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "Supabase"],
+    items: ["PostgreSQL", "Supabase", "MongoDB", "MySQL", "SQLite"],
+  },
+  {
+    id: "ai",
+    items: ["Claude API", "Gemini", "OpenAI", "ElevenLabs", "SSE streaming"],
   },
   {
     id: "tools",
-    items: ["Git", "Linux", "Docker", "Vercel", "systemd"],
+    items: ["Linux", "Nginx", "PM2", "Docker", "Vercel", "Git", "systemd"],
   },
 ];

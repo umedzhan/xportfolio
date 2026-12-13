@@ -19,7 +19,7 @@
     "intro": "Veb-platformalar, Telegram botlar va Android ilovalar yarataman — ma'lumotlar bazasi va API'dan tortib interfeysning oxirgi pikseligacha.",
     "cta": "Bog'lanish!!",
     "cta_secondary": "Ishlarim",
-    "working_on": "Hozir ustida ishlayapman: <b>Messa</b>",
+    "working_on": "Hozir ustida ishlayapman: <b>TestAI</b>",
     "photo_alt": "Karayev Umedjon surati"
   },
   "quote": {
@@ -54,7 +54,6 @@
     "view_all": "Hammasi"
   },
   "projects_data": {
-    "agrom-contracts": "agrom24.uz marketpleysi uchun AI modul: savdo shartnomalarini o'zbek, ingliz va xaridor tilida tuzadi (65 davlat, 47 til), muzokara chatini tarjima qiladi, hujjatni SHA-256 xeshiga bog'langan elektron imzo bilan imzolaydi va QR orqali ochiq tekshiradi. Native Android ilovasi ham bor.",
     "voice-agent": "Real vaqtli AI ovozli agent platformasi: foydalanuvchi brauzerda WebSocket orqali ElevenLabs agenti bilan gaplashadi, transkript, tarix va analitika saqlanadi. Clean architecture'dagi FastAPI backend, React 19 + TypeScript frontend, Docker.",
     "tutash-hududlar": "Tutash hududlarni ijaraga berishni raqamlashtiruvchi platforma: tadbirkor xaritada poligon chizadi, geometriya taqiqlangan hududlar bilan tekshiriladi, narx avtomatik hisoblanadi, ariza 4 bosqichli davlat organlari tasdig'idan o'tib PDF shartnoma yaratiladi.",
     "devora": "Dasturchilar uchun portfolio va ijtimoiy tarmoq (Flutter + Supabase): kod bloklari ranglangan postlar, GitHub'dan import qilinadigan loyihalar, chat, vakansiyalar, realtime push bildirishnomalar va moderatsiya. 4 til.",
@@ -62,7 +61,6 @@
     "sinamo-bot": "Kino, serial va animelar uchun Telegram bot: kod va inline qidiruv (lotin/kirill), serial qismlari, baholash, ko'rish ro'yxatlari, yangi qism haqida xabarnoma va statistika hamda xabar tarqatishli to'liq admin panel.",
     "agromarkaz": "Milliy AI-Hakaton, Termiz 2026'da jamoamiz bilan yaratgan — AI yordamida qishloq xo'jaligini boshqarish veb-ilovasi.",
     "agrom-ecommerce": "Qishloq xo'jaligi mahsulotlari uchun e-commerce platforma: JWT autentifikatsiyali REST API, mahsulotlar, buyurtmalar va rasm yuklash (Node.js, Express, MongoDB) hamda React do'kon qismi.",
-    "agrombot": "Agrom24 marketpleysi uchun Telegram bot va Mini App — mahsulotlar katalogi, buyurtmalar va ko'p tilli interfeys to'g'ridan-to'g'ri Telegram ichida.",
     "promptory": "ChatGPT, Claude, Gemini va Midjourney uchun tayyor promptlar ilovasi: kategoriyalar, to'ldiriladigan o'zgaruvchilar, qidiruv, internetsiz sevimlilar.",
     "hemis-bot": "HEMIS universitet axborot tizimi bilan ishlaydigan talabalar uchun Telegram bot (aiogram 3, PostgreSQL).",
     "ustabor": "Xizmatlar platformasi backendi: JWT rollari bilan Express 5 REST API, MongoDB va fayl yuklash, Telegraf bot bilan bog'langan.",
@@ -71,28 +69,40 @@
     "telegram-php": "Telegram botlar yaratish uchun o'zim yozgan yengil PHP kutubxona, Packagist'da: composer require umedzhan/telegram-php.",
     "landing-agrom24": "AgroM qishloq xo'jaligi savdosi va eksporti platformasining landing sahifasi.",
     "yellow-portfolio": "Sariq uslubdagi portfolio sayt shabloni.",
-    "multilang-app": "React'da i18next bilan ko'p tilli interfeys qilishni ko'rsatuvchi namunaviy ilova."
+    "multilang-app": "React'da i18next bilan ko'p tilli interfeys qilishni ko'rsatuvchi namunaviy ilova.",
+    "agrom24": "agrom24.uz ortidagi qishloq xo'jaligi ekotizimi: dehqon bozori, mahalliy bozor, B2B eksport marketpleysi, yuridik xizmatlar, bojxona vositalari, Agronom AI va Telegram bot — barchasi bitta Agrom24 ID hisobida. React frontend va Node.js API'lardan tortib o'z serverimizdagi PostgreSQL, Nginx va PM2 gacha hammasini o'zim quraman va yuritaman.",
+    "apteka360": "Dorixona tarmoqlari uchun boshqaruv tizimi: FOM bilan solishtiriladigan kassa yopilishi, xarajatlar, P&L, HR, tasdiqlar va filiallarni AI kameralar orqali kuzatish. Bitta API web panel, native Android ilova (Kotlin + Compose), Windows/Linux uchun Tauri desktop ilova, Telegram bot va Mini App hamda filialdagi kameralar uchun Edge serverga xizmat qiladi.",
+    "uyimgo": "Termiz dehqon bozoridan uyga oziq-ovqat yetkazib berish: mijoz buyurtma beradi, sotuvchi rastasini boshqaradi, admin kuryer biriktiradi. WebSocket orqali jonli yangilanadigan FastAPI backend, React veb-ilova, Capacitor Android ilova va fonda GPS yuboradigan, eng yaqin kuryerga buyurtma taklif qiladigan Expo kuryer ilovasi.",
+    "lex": "Yuridik xizmatlar platformasi: O'zbekiston qonunchiligi bo'yicha AI yurist, yuristlar katalogi va video uchrashuvli buyurtmalar, hujjat namunalari hamda SHA-256 xeshiga bog'langan elektron imzo va QR orqali ochiq tekshiruvli ko'p tilli shartnomalar. AgroM Shartnoma AI modulimdan o'sib chiqqan.",
+    "medcampus": "Tibbiyot talabalari uchun ta'lim platformasi: kurslar, gapfill darslar va testlar, takrorlash (SRS), klinik kalkulyatorlar va oqimli AI repetitor. Admin PDF'dan AI yordamida modul, test va kartochkalar yaratadi, ular 3 tilga tarjima qilinadi. Supabase Postgres ustida Hono API, React veb va Expo mobil ilova.",
+    "1zumda": "Chet elda ishlovchilar uchun moliyaviy ilova: oylik bir marta kiritiladi va oila, ota-ona, shaxsiy xarajat va jamg'armaga taqsimlanadi, uydagi kommunal to'lov va soliqlar ham kuzatiladi. PIN qulf, uz/ru/en va faqat jamlangan raqamlarni ko'radigan AI moliyaviy maslahatchi. Demo — haqiqiy pul o'tkazilmaydi.",
+    "testai": "Shaxslar, talabalar va universitetlar uchun AI test generatori: test yaratish, mashq qilish va natijani kuzatish. Android, iOS va veb uchun bitta Expo kod bazasi; Neon Postgres ustida Express + Prisma API, Gemini va fon vazifalari, Vercel'da.",
+    "agronom-ai": "Fermerlar uchun shaxsiy AI agronom: ekin, tuproq, ob-havo va dala ma'lumotlarini tahlil qilib, o'z vaqtida tavsiyalar beradi.",
+    "agrom24-export": "Qishloq xo'jaligi mahsulotlari uchun xalqaro B2B marketpleys: USD narxlar, Incoterms, HS kodlar, sertifikatlar, istalgan davlat manzili, escrow / akkreditiv to'lov oqimlari va yetkazish bosqichlari. O'zbek, ingliz va rus tillarida.",
+    "agrom24-customs": "Eksport hujjatlari va bojxona platformasi: eksport hujjatlar to'plamini (ZIP) tayyorlaydi, TIF TN kodini matn, rasm va ovoz orqali qidiradi, CBU kursi bilan boj kalkulyatori, import invoyslari, omborlar, rollar, 2FA va audit jurnali.",
+    "agrom24-bot": "SMS o'rnini bosadigan Telegram bot: Agrom24 kirish kodlarini faqat raqamning tasdiqlangan egasiga yuboradi va butun bozorni Telegram'ga olib kiradi — ko'rish, buyurtma, sotish va bir martalik havola bilan saytga kirish."
   },
   "skills_groups": {
     "languages": "Tillar",
     "backend": "Backend",
     "frontend": "Frontend",
-    "mobile": "Mobil",
+    "mobile": "Mobil va desktop",
     "databases": "Ma'lumotlar bazalari",
-    "tools": "Asboblar"
+    "tools": "DevOps va asboblar",
+    "ai": "AI"
   },
   "about": {
     "subtitle": "Men kimman",
     "hello": "Salom, men Umedjonman!",
     "p1": "Men Termizda yashovchi full-stack dasturchiman. PHP va Telegram botlardan boshlaganman, bugun esa to'liq mahsulotlar yarataman: Laravel, Node.js va FastAPI backendlar, React + TypeScript frontendlar hamda Flutter va Kotlin'da native Android ilovalar.",
-    "p2": "So'nggi ishlarimning ko'pi qishloq xo'jaligi va davlat xizmatlari sohasida — marketpleyslar, AI tuzadigan shartnomalar, xaritaga asoslangan tasdiqlash jarayonlari — hamda odamlar har kuni ishlatadigan Telegram botlar. Chalkash real jarayonni oddiy va tez vositaga aylantirish menga yoqadi.",
+    "p2": "Men production'da ishlayotgan mahsulotlari bor oltita GitHub tashkilotini boshqaraman: AgroM24 qishloq xo'jaligi ekotizimi, dorixona tarmoqlari uchun Apteka 360, Uyim Go yetkazib berish xizmati, MedCampus, 1ZUMDA va TestAI. Chalkash real jarayonni oddiy va tez vositaga aylantirish, kerakli joyda unga AI (Claude, Gemini, OpenAI) ulash menga yoqadi.",
     "read_more": "Batafsil"
   },
   "stats": {
     "repos": "GitHub'dagi repozitoriylar",
     "bots": "ishga tushirilgan Telegram botlar",
-    "langs": "dasturlash tillari",
-    "since": "yildan beri GitHub’da"
+    "since": "yildan beri GitHub’da",
+    "orgs": "men boshqaradigan GitHub tashkilotlari"
   },
   "fun_facts": [
     "Menga boshqa fasllardan ko'ra kuz ko'proq yoqadi",

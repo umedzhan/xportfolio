@@ -30,8 +30,8 @@ export const socials = [
 ];
 
 export const stats = [
-  { id: "repos", value: "60+" },
+  { id: "repos", value: "90+" },
+  { id: "orgs", value: "6" },
   { id: "bots", value: "15+" },
-  { id: "langs", value: "7" },
   { id: "since", value: "2024" },
 ];

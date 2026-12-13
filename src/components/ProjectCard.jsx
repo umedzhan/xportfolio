@@ -3,15 +3,29 @@ import { Bot, ExternalLink, Globe, Lock, Package, Smartphone } from "lucide-reac
 
 const categoryIcon = { web: Globe, mobile: Smartphone, bot: Bot, lib: Package };
 
+function OrgBadge({ org }) {
+  if (!org) return null;
+  return (
+    <span className="absolute right-2 top-2 z-10 border border-muted bg-bg/90 px-1.5 py-0.5 text-xs text-muted">
+      @{org}
+    </span>
+  );
+}
+
 function Cover({ project }) {
   if (project.image) {
     return (
-      <img
-        src={project.image}
-        alt=""
-        loading="lazy"
-        className="aspect-[16/9] w-full object-cover border-b border-muted"
-      />
+      <div className="relative overflow-hidden border-b border-muted">
+        <img
+          src={project.image}
+          alt=""
+          loading="lazy"
+          width={960}
+          height={540}
+          className="aspect-[16/9] w-full object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
+        />
+        <OrgBadge org={project.org} />
+      </div>
     );
   }
   const Icon = categoryIcon[project.category] ?? Globe;
@@ -30,6 +44,7 @@ function Cover({ project }) {
         </div>
       </div>
       <span className="absolute left-3 top-2 text-xs text-muted">{project.year}</span>
+      <OrgBadge org={project.org} />
     </div>
   );
 }
