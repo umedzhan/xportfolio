@@ -23,8 +23,8 @@ export const socials = [
   {
     id: "linkedin",
     label: "LinkedIn",
-    handle: "Umedjon Karayev",
-    url: "https://www.linkedin.com/in/umedjon-karayev-925009320",
+    handle: "umedzhan",
+    url: "https://www.linkedin.com/in/umedzhan",
     icon: "/icons/linkedin.svg",
   },
 ];
