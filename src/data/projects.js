@@ -64,8 +64,9 @@ export const projects = [
     featured: true,
     private: true,
     year: 2026,
+    image: "/images/projects/medcampus.webp",
     tech: ["Hono", "Supabase", "React", "Expo", "AI"],
-    links: {},
+    links: { live: "https://medcampus-web.vercel.app" },
   },
   {
     id: "1zumda",
@@ -184,17 +185,6 @@ export const projects = [
     links: { live: "https://t.me/sinamo_bot" },
   },
   {
-    id: "agromarkaz",
-    title: "AgroMarkaz",
-    category: "web",
-    year: 2026,
-    tech: ["React", "TypeScript", "AI"],
-    links: {
-      live: "https://agro-markaz.vercel.app",
-      github: "https://github.com/umedzhan/AgroMarkaz",
-    },
-  },
-  {
     id: "agrom-ecommerce",
     title: "AgroM E-commerce",
     category: "web",
@@ -222,14 +212,6 @@ export const projects = [
     year: 2026,
     tech: ["Python", "aiogram 3", "PostgreSQL"],
     links: {},
-  },
-  {
-    id: "ustabor",
-    title: "Ustabor",
-    category: "web",
-    year: 2026,
-    tech: ["Express 5", "MongoDB", "JWT", "Telegraf"],
-    links: { github: "https://github.com/umedzhan/ustabor" },
   },
   {
     id: "zakhme",
