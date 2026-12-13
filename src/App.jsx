@@ -1,11 +1,25 @@
-import Router from "./Router";
+import { lazy, Suspense } from "react";
+import { Route, Routes } from "react-router-dom";
+import Layout from "./components/Layout";
+import Home from "./pages/home";
 
-function App() {
+const Projects = lazy(() => import("./pages/projects"));
+const AboutMe = lazy(() => import("./pages/about-me"));
+const Contacts = lazy(() => import("./pages/contacts"));
+const NotFound = lazy(() => import("./pages/404"));
+
+export default function App() {
   return (
-    <>
-      <Router />
-    </>
+    <Layout>
+      <Suspense fallback={<div className="min-h-[60vh]" />}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/projects" element={<Projects />} />
+          <Route path="/about-me" element={<AboutMe />} />
+          <Route path="/contacts" element={<Contacts />} />
+          <Route path="*" element={<NotFound />} />
+        </Routes>
+      </Suspense>
+    </Layout>
   );
 }
-
-export default App;

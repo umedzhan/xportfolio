@@ -1,49 +1,123 @@
 {
-  "Karayev Umedjon": "Karayev Umedjon",
-  "home": "bosh sahifa",
-  "work": "ishlarim",
-  "about-me": "men haqimda",
-  "contacts": "aloqa",
-  "first1": "Karayev Umedjon <font class='main-color'>front-end</font> va <font class='main-color'>back-end</font> dasturchi",
-  "first_intro": "Tez, qulay va foydalanish uchun oson bo'lgan veb-saytlar va veb-ilovalarni yaratadi.",
-  "contact-me-button": "Men bilan bog'laning!!",
-  "working_on": "Hozirda ustida ishlayapman: <font class='font-semibold'>Portfolio</font>",
-  "quote": "Katta kuch katta elektr to'lovi bilan keladi",
-  "projects": "loyihalar",
-  "skills": "ko'nikmalar",
-  "languages": "Tillar",
-  "databases": "Ma'lumotlar bazalari",
-  "tools": "Asboblar",
-  "other": "Boshqa",
-  "frameworks": "Freyvorklar",
-  "about-me2": "men-haqimda",
-  "hello_im": "Salom, men Umedjonman!",
-  "about-me-intro": "Men Termiz, O'zbekistonda yashovchi backend dasturchi va IT ishqiboziman. Men Laravel, PHP, MySQL va SQLite yordamida funksional va samarali veb-ilovalarni yaratishga ixtisoslashganman. Bundan tashqari, men zamonaviy va interaktiv front-end tajribalarini yaratish uchun Vite va React bilan ishlayman.",
-  "about-me-intro-2": "Innovatsion va amaliy yechimlarni yaratish yillar davomida mening ishtiyoqim bo'lib kelgan. Men o'z mahoratimni oshirish va yuqori sifatli raqamli mahsulotlarni ishlab chiqish uchun doimiy ravishda yangi texnologiyalar va freymvorklarni o'rganaman.",
-  "read_more": "Ko'proq o'qish",
-  "view_all": "Hammasini ko'rish",
-  "contacts2": "aloqa",
-  "freelance_interest": "Men frilans imkoniyatlariga qiziqaman. Biroq, agar sizda boshqa so'rov yoki savol bo'lsa, men bilan bog'lanishdan tortinmang",
-  "message_me": "Menga xabar yuboring",
+  "name": "Karayev Umedjon",
   "last_name": "Karayev",
-  "media": "Media",
-  "backend_and_frontend_developer": "Back-end va front-end dasturchi",
-  "copyright": "© Mualliflik huquqi 2025. Karayev tomonidan yaratilgan",
-  "list-of-my-projects": "Loyihalarim ro'yxati",
-  "complete-apps": "to'liq-ilovalar",
-  "small-projects": "kichik-loyihalar",
-  "my-fun-facts": "men-haqimda-qiziqarli",
-  "fun_facts": {
-    "fact_1": "Menga boshqa fasllarga qaraganda kuz ko'proq yoqadi",
-    "fact_2": "Menga badiiy kitob o'qish yoqmaydi",
-    "fact_3": "Men yangi algoritmlarni o'rganishni yaxshi ko'raman",
-    "fact_4": "Kod yozish menga zavq bag'ishlaydi",
-    "fact_5": "Men suzishga qiziqaman, lekin suzishni hali bilmayman",
-    "fact_6": "Menga futbol o'ynash yoqmaydi",
-    "fact_8": "Men faqat o'z sohamga oid kitoblarni o'qishni yaxshi ko'raman",
-    "fact_9": "Sport o'ynashdan ko'ra texnik narsalarni o'rganishga vaqt sarflashni afzal ko'raman"
+  "nav": {
+    "home": "bosh-sahifa",
+    "work": "ishlarim",
+    "about": "men-haqimda",
+    "contacts": "aloqa",
+    "menu_open": "Menyuni ochish",
+    "menu_close": "Menyuni yopish",
+    "language": "Til",
+    "skip": "Asosiy qismga o'tish"
   },
-  "who_i_am": "Men kimman",
-  "contacts_text": "Men frilans imkoniyatlariga qiziqaman. Biroq, agar sizda boshqa so'rov yoki savol bo'lsa, men bilan bog'lanishdan tortinmang",
-  "page_not_found": "Sahifa topilmadi"
+  "meta": {
+    "description": "Karayev Umedjon — Termizlik full-stack va mobil dasturchi. Veb-platformalar, Telegram botlar va Android ilovalar."
+  },
+  "hero": {
+    "title": "Karayev Umedjon — <accent>full-stack</accent> va <accent>mobil</accent> dasturchi",
+    "intro": "Veb-platformalar, Telegram botlar va Android ilovalar yarataman — ma'lumotlar bazasi va API'dan tortib interfeysning oxirgi pikseligacha.",
+    "cta": "Bog'lanish!!",
+    "cta_secondary": "Ishlarim",
+    "working_on": "Hozir ustida ishlayapman: <b>Messa</b>",
+    "photo_alt": "Karayev Umedjon surati"
+  },
+  "quote": {
+    "text": "Katta kuch bilan katta elektr hisobi ham keladi",
+    "author": "Dr. Who"
+  },
+  "sections": {
+    "projects": "loyihalar",
+    "skills": "ko'nikmalar",
+    "about": "men-haqimda",
+    "contacts": "aloqa",
+    "fun_facts": "qiziqarli-faktlar",
+    "all_media": "ijtimoiy-tarmoqlar",
+    "stats": "raqamlarda"
+  },
+  "projects_page": {
+    "subtitle": "Men yaratgan narsalar — veb, mobil, botlar va kutubxonalar",
+    "empty": "Bu bo'limda hozircha loyiha yo'q."
+  },
+  "categories": {
+    "all": "barchasi",
+    "web": "veb",
+    "mobile": "mobil",
+    "bot": "botlar",
+    "lib": "kutubxonalar"
+  },
+  "project": {
+    "live": "Ochish",
+    "github": "GitHub",
+    "private": "yopiq kod",
+    "open_bot": "Botni ochish",
+    "view_all": "Hammasi"
+  },
+  "projects_data": {
+    "agrom-contracts": "agrom24.uz marketpleysi uchun AI modul: savdo shartnomalarini o'zbek, ingliz va xaridor tilida tuzadi (65 davlat, 47 til), muzokara chatini tarjima qiladi, hujjatni SHA-256 xeshiga bog'langan elektron imzo bilan imzolaydi va QR orqali ochiq tekshiradi. Native Android ilovasi ham bor.",
+    "voice-agent": "Real vaqtli AI ovozli agent platformasi: foydalanuvchi brauzerda WebSocket orqali ElevenLabs agenti bilan gaplashadi, transkript, tarix va analitika saqlanadi. Clean architecture'dagi FastAPI backend, React 19 + TypeScript frontend, Docker.",
+    "tutash-hududlar": "Tutash hududlarni ijaraga berishni raqamlashtiruvchi platforma: tadbirkor xaritada poligon chizadi, geometriya taqiqlangan hududlar bilan tekshiriladi, narx avtomatik hisoblanadi, ariza 4 bosqichli davlat organlari tasdig'idan o'tib PDF shartnoma yaratiladi.",
+    "devora": "Dasturchilar uchun portfolio va ijtimoiy tarmoq (Flutter + Supabase): kod bloklari ranglangan postlar, GitHub'dan import qilinadigan loyihalar, chat, vakansiyalar, realtime push bildirishnomalar va moderatsiya. 4 til.",
+    "messa": "Android uchun norasmiy Telegram mijozi: Kotlin, Jetpack Compose, Material 3 Expressive va TDLib, fonda ulanish va bildirishnomalar bilan.",
+    "sinamo-bot": "Kino, serial va animelar uchun Telegram bot: kod va inline qidiruv (lotin/kirill), serial qismlari, baholash, ko'rish ro'yxatlari, yangi qism haqida xabarnoma va statistika hamda xabar tarqatishli to'liq admin panel.",
+    "agromarkaz": "Milliy AI-Hakaton, Termiz 2026'da jamoamiz bilan yaratgan — AI yordamida qishloq xo'jaligini boshqarish veb-ilovasi.",
+    "agrom-ecommerce": "Qishloq xo'jaligi mahsulotlari uchun e-commerce platforma: JWT autentifikatsiyali REST API, mahsulotlar, buyurtmalar va rasm yuklash (Node.js, Express, MongoDB) hamda React do'kon qismi.",
+    "agrombot": "Agrom24 marketpleysi uchun Telegram bot va Mini App — mahsulotlar katalogi, buyurtmalar va ko'p tilli interfeys to'g'ridan-to'g'ri Telegram ichida.",
+    "promptory": "ChatGPT, Claude, Gemini va Midjourney uchun tayyor promptlar ilovasi: kategoriyalar, to'ldiriladigan o'zgaruvchilar, qidiruv, internetsiz sevimlilar.",
+    "hemis-bot": "HEMIS universitet axborot tizimi bilan ishlaydigan talabalar uchun Telegram bot (aiogram 3, PostgreSQL).",
+    "ustabor": "Xizmatlar platformasi backendi: JWT rollari bilan Express 5 REST API, MongoDB va fayl yuklash, Telegraf bot bilan bog'langan.",
+    "zakhme": "Musiqa Telegram boti: qo'shiqlarni to'g'ridan-to'g'ri chatda qidirish va yuklab olish.",
+    "roadquiz": "PHP'da yozilgan Telegram test boti: MySQL, inline klaviaturalar va callback so'rovlar.",
+    "telegram-php": "Telegram botlar yaratish uchun o'zim yozgan yengil PHP kutubxona, Packagist'da: composer require umedzhan/telegram-php.",
+    "landing-agrom24": "AgroM qishloq xo'jaligi savdosi va eksporti platformasining landing sahifasi.",
+    "yellow-portfolio": "Sariq uslubdagi portfolio sayt shabloni.",
+    "multilang-app": "React'da i18next bilan ko'p tilli interfeys qilishni ko'rsatuvchi namunaviy ilova."
+  },
+  "skills_groups": {
+    "languages": "Tillar",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "mobile": "Mobil",
+    "databases": "Ma'lumotlar bazalari",
+    "tools": "Asboblar"
+  },
+  "about": {
+    "subtitle": "Men kimman",
+    "hello": "Salom, men Umedjonman!",
+    "p1": "Men Termizda yashovchi full-stack dasturchiman. PHP va Telegram botlardan boshlaganman, bugun esa to'liq mahsulotlar yarataman: Laravel, Node.js va FastAPI backendlar, React + TypeScript frontendlar hamda Flutter va Kotlin'da native Android ilovalar.",
+    "p2": "So'nggi ishlarimning ko'pi qishloq xo'jaligi va davlat xizmatlari sohasida — marketpleyslar, AI tuzadigan shartnomalar, xaritaga asoslangan tasdiqlash jarayonlari — hamda odamlar har kuni ishlatadigan Telegram botlar. Chalkash real jarayonni oddiy va tez vositaga aylantirish menga yoqadi.",
+    "read_more": "Batafsil"
+  },
+  "stats": {
+    "repos": "GitHub'dagi repozitoriylar",
+    "bots": "ishga tushirilgan Telegram botlar",
+    "langs": "dasturlash tillari",
+    "since": "yildan beri GitHub’da"
+  },
+  "fun_facts": [
+    "Menga boshqa fasllardan ko'ra kuz ko'proq yoqadi",
+    "Badiiy kitob o'qishni yoqtirmayman",
+    "Yangi algoritmlarni o'rganishni yaxshi ko'raman",
+    "Kod yozish menga zavq beradi",
+    "Suzishga qiziqaman, lekin hali suzishni bilmayman",
+    "Futbol o'ynashni yoqtirmayman",
+    "Faqat o'z sohamga oid kitoblarni o'qiyman",
+    "Sportdan ko'ra texnologiyalarni o'rganishni afzal ko'raman"
+  ],
+  "contacts": {
+    "subtitle": "Birga ishlaymiz",
+    "text": "Frilans loyihalar va doimiy ish takliflariga ochiqman. Loyihangiz, savolingiz bo'lsa yoki shunchaki salom demoqchi bo'lsangiz — bemalol yozing.",
+    "message_me": "Shu yerga yozing",
+    "copy": "Emailni nusxalash",
+    "copied": "Nusxalandi!"
+  },
+  "footer": {
+    "role": "Full-stack va mobil dasturchi",
+    "media": "Media",
+    "copyright": "© {{year}} Karayev Umedjon"
+  },
+  "not_found": {
+    "title": "Sahifa topilmadi",
+    "back": "Bosh sahifaga qaytish"
+  }
 }

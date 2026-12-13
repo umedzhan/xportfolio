@@ -1,49 +1,123 @@
 {
-  "Karayev Umedjon": "Karayev Umedjon",
-  "home": "home",
-  "work": "work",
-  "about-me": "about-me",
-  "contacts": "contacts",
-  "first1": "Karayev Umedjon is a <font class='main-color'>front-end</font> and <font class='main-color'>back-end</font> developer",
-  "first_intro": "He crafts responsive websites and web applications that are fast, accessible and user-friendly.",
-  "contact-me-button": "Contact me!!",
-  "working_on": "Currently working on <font class='font-semibold'>Portfolio</font>",
-  "quote": "With great power comes greet electricity bill",
-  "projects": "projects",
-  "skills": "skills",
-  "languages": "Languages",
-  "databases": "Databases",
-  "tools": "Tools",
-  "other": "Other",
-  "frameworks": "Frameworks",
-  "about-me2": "about-me",
-  "hello_im": "Hello, I’m Umedjon!",
-  "about-me-intro": "I’m a backend developer and IT enthusiast based in Termez, Uzbekistan. I specialize in building functional and efficient web applications using Laravel, PHP, MySQL, and SQLite. Additionally, I work with Vite and React to create modern and interactive front-end experiences.",
-  "about-me-intro-2": "Creating innovative and practical solutions has been my passion for years. I continuously explore new technologies and frameworks to improve my skills and develop high-quality digital products.",
-  "read_more": "Read more",
-  "view_all": "View all",
-  "contacts2": "contacts",
-  "freelance_interest": "I’m interested in freelance opportunities. However, if you have other request or question, don’t hesitate to contact me",
-  "message_me": "Message me here",
+  "name": "Karayev Umedjon",
   "last_name": "Karayev",
-  "media": "Media",
-  "backend_and_frontend_developer": "Back-end and front-end developer",
-  "copyright": "© Copyright 2025. Made by Karayev",
-  "list-of-my-projects": "List of my projects",
-  "complete-apps": "complete-apps",
-  "small-projects": "small-projects",
-  "my-fun-facts": "my-fun-facts",
-  "fun_facts": {
-    "fact_1": "I like autumn more than other seasons",
-    "fact_2": "I don't enjoy reading literary books",
-    "fact_3": "I like learning new algorithms",
-    "fact_4": "I enjoy writing code",
-    "fact_5": "I'm interested in swimming, but I don't know how to swim yet",
-    "fact_6": "I don't like playing football",
-    "fact_8": "I only enjoy reading books related to my field",
-    "fact_9": "I prefer spending time learning tech stuff over playing sports"
+  "nav": {
+    "home": "home",
+    "work": "work",
+    "about": "about-me",
+    "contacts": "contacts",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu",
+    "language": "Language",
+    "skip": "Skip to content"
   },
-  "who_i_am": "Who I am",
-  "contacts_text": "I’m interested in freelance opportunities. However, if you have other request or question, don’t hesitate to contact me",
-  "page_not_found": "Page not found"
+  "meta": {
+    "description": "Karayev Umedjon — full-stack and mobile developer from Termez, Uzbekistan. Web platforms, Telegram bots and Android apps."
+  },
+  "hero": {
+    "title": "Karayev Umedjon is a <accent>full-stack</accent> and <accent>mobile</accent> developer",
+    "intro": "He builds web platforms, Telegram bots and Android apps — from the database and API to the last pixel of the UI.",
+    "cta": "Contact me!!",
+    "cta_secondary": "View work",
+    "working_on": "Currently working on <b>Messa</b>",
+    "photo_alt": "Photo of Karayev Umedjon"
+  },
+  "quote": {
+    "text": "With great power comes great electricity bill",
+    "author": "Dr. Who"
+  },
+  "sections": {
+    "projects": "projects",
+    "skills": "skills",
+    "about": "about-me",
+    "contacts": "contacts",
+    "fun_facts": "my-fun-facts",
+    "all_media": "all-media",
+    "stats": "in-numbers"
+  },
+  "projects_page": {
+    "subtitle": "Things I've built — web, mobile, bots and libraries",
+    "empty": "No projects in this category yet."
+  },
+  "categories": {
+    "all": "all",
+    "web": "web",
+    "mobile": "mobile",
+    "bot": "bots",
+    "lib": "libraries"
+  },
+  "project": {
+    "live": "Live",
+    "github": "GitHub",
+    "private": "private code",
+    "open_bot": "Open bot",
+    "view_all": "View all"
+  },
+  "projects_data": {
+    "agrom-contracts": "AI module for the agrom24.uz marketplace: drafts trade contracts in Uzbek, English and the buyer's language (65 countries, 47 languages), translates negotiation chat, signs documents bound to a SHA-256 hash and verifies them publicly via QR. Includes a native Android app.",
+    "voice-agent": "Real-time AI voice agent platform: users talk to an ElevenLabs agent in the browser over WebSockets, with transcripts, history and analytics. Clean-architecture FastAPI backend, React 19 + TypeScript frontend, Docker.",
+    "tutash-hududlar": "Platform that digitises leasing of adjacent land plots: entrepreneurs draw the polygon on a map, geometry is validated against restricted zones, price is calculated automatically and the application passes a 4-step government approval before a PDF contract is generated.",
+    "devora": "Portfolio and social network for developers (Flutter + Supabase): posts with highlighted code, projects with GitHub import, chat, job board, realtime push notifications and moderation. 4 languages.",
+    "messa": "Unofficial Telegram client for Android built with Kotlin, Jetpack Compose, Material 3 Expressive and TDLib, with background sync and notifications.",
+    "sinamo-bot": "Telegram bot for movies, series and anime: code and inline search (Latin/Cyrillic), series episodes, ratings, watchlists, new-episode alerts and a full admin panel with statistics and broadcasts.",
+    "agromarkaz": "AI-powered agriculture management web app built by our team at the National AI Hackathon, Termez 2026.",
+    "agrom-ecommerce": "E-commerce platform for agricultural products: REST API with JWT auth, products, orders and image uploads (Node.js, Express, MongoDB) plus a React storefront.",
+    "agrombot": "Telegram bot and Mini App for the Agrom24 marketplace — product catalogue, orders and multilingual interface right inside Telegram.",
+    "promptory": "Mobile app with ready-made prompts for ChatGPT, Claude, Gemini and Midjourney: categories, variables to fill in, search, favourites offline.",
+    "hemis-bot": "Telegram bot for students working with the HEMIS university information system (aiogram 3, PostgreSQL).",
+    "ustabor": "Service platform backend: Express 5 REST API with JWT roles, MongoDB and file uploads, connected to a Telegraf bot.",
+    "zakhme": "Music Telegram bot: search and download tracks right in the chat.",
+    "roadquiz": "Telegram quiz bot written in PHP with MySQL storage, inline keyboards and callback queries.",
+    "telegram-php": "My own lightweight PHP library for building Telegram bots, published on Packagist: composer require umedzhan/telegram-php.",
+    "landing-agrom24": "Landing page for the AgroM agricultural trade and export platform.",
+    "yellow-portfolio": "Portfolio website template in a bright yellow style.",
+    "multilang-app": "Example React app showing how to build a multilingual interface with i18next."
+  },
+  "skills_groups": {
+    "languages": "Languages",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "mobile": "Mobile",
+    "databases": "Databases",
+    "tools": "Tools"
+  },
+  "about": {
+    "subtitle": "Who am I",
+    "hello": "Hello, I'm Umedjon!",
+    "p1": "I'm a full-stack developer based in Termez, Uzbekistan. I started with PHP and Telegram bots, and today I build complete products: Laravel, Node.js and FastAPI backends, React + TypeScript frontends and native Android apps with Flutter and Kotlin.",
+    "p2": "Most of my recent work is around agriculture and govtech — marketplaces, AI-generated contracts, map-based approval workflows — and Telegram bots people use every day. I like turning a messy real-world process into a simple, fast tool.",
+    "read_more": "Read more"
+  },
+  "stats": {
+    "repos": "repositories on GitHub",
+    "bots": "Telegram bots shipped",
+    "langs": "programming languages",
+    "since": "on GitHub since"
+  },
+  "fun_facts": [
+    "I like autumn more than other seasons",
+    "I don't enjoy reading fiction",
+    "I like learning new algorithms",
+    "I enjoy writing code",
+    "I'm interested in swimming, but I can't swim yet",
+    "I don't like playing football",
+    "I only read books related to my field",
+    "I'd rather learn tech stuff than play sports"
+  ],
+  "contacts": {
+    "subtitle": "Let's work together",
+    "text": "I'm open to freelance projects and full-time opportunities. If you have a project, a question or just want to say hi — just write to me.",
+    "message_me": "Message me here",
+    "copy": "Copy email",
+    "copied": "Copied!"
+  },
+  "footer": {
+    "role": "Full-stack & mobile developer",
+    "media": "Media",
+    "copyright": "© {{year}} Karayev Umedjon"
+  },
+  "not_found": {
+    "title": "Page not found",
+    "back": "Back to home"
+  }
 }

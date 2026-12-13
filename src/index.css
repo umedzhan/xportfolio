@@ -1,14 +1,90 @@
-@import url("https://fonts.googleapis.com/css2?family=Fira+Code:wght@300..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
 @import "tailwindcss";
 
-* {
-  font-family: "Fira Code", monospace;
+@theme {
+  --color-bg: #21201c;
+  --color-surface: #2a2924;
+  --color-accent: #f53003;
+  --color-accent-soft: #483234;
+  --color-muted: #abb2bf;
+  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-.main-color {
-  color: #f53003;
+@layer base {
+  html {
+    background: var(--color-bg);
+    color: #fff;
+    font-family: var(--font-mono);
+    scroll-behavior: smooth;
+    scrollbar-color: #4b4a44 var(--color-bg);
+    scrollbar-width: thin;
+  }
+
+  ::selection {
+    background: var(--color-accent);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
 }
 
-::-webkit-scrollbar {
-  display: none;
+@utility btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid var(--color-accent);
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color 150ms;
+  &:hover {
+    background-color: var(--color-accent-soft);
+  }
+}
+
+@utility btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid var(--color-muted);
+  color: var(--color-muted);
+  padding: 0.5rem 1rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 150ms, border-color 150ms;
+  &:hover {
+    color: #fff;
+    border-color: #fff;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out both;
 }

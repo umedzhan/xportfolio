@@ -1,30 +1,39 @@
-import Layout from "../components/Layout";
-import { Skills2 } from "../components/skills";
-import { AboutMe2 } from "../components/AboutSection";
-import { MyFunFacts } from "../components/my-fun-facts";
 import { useTranslation } from "react-i18next";
+import SectionTitle, { PageTitle } from "../components/SectionTitle";
+import About from "../components/About";
+import Stats from "../components/Stats";
+import Skills from "../components/Skills";
+import FunFacts from "../components/FunFacts";
+import { usePageTitle } from "../hooks/usePageTitle";
 
-export const AboutMePage = () => {
+export default function AboutMe() {
   const { t } = useTranslation();
+  usePageTitle(t("nav.about"));
   return (
-    <Layout>
-      <div className="mt-[53px]">
-        <div className="flex flex-col gap-[14px]">
-          <div className="font-semibold text-[32px]">
-            <font className="main-color">/</font>about-me
-          </div>
-          <div>{t("who_i_am")}</div>
-        </div>
-      </div>
-      <div className="h-[62px]" />
-      <AboutMe2 />
-      <div className="h-[112px]" />
-      <Skills2 />
-      <div className="h-[83px]" />
-      <MyFunFacts />
-      <div className="h-[162px] md:h-[50px]" />
-    </Layout>
-  );
-};
+    <>
+      <PageTitle title={t("sections.about")} subtitle={t("about.subtitle")} />
+      <About />
 
-export default AboutMePage;
+      <section aria-labelledby="stats" className="mt-20">
+        <SectionTitle id="stats" line={false}>
+          {t("sections.stats")}
+        </SectionTitle>
+        <Stats />
+      </section>
+
+      <section aria-labelledby="skills" className="mt-20">
+        <SectionTitle id="skills" line={false}>
+          {t("sections.skills")}
+        </SectionTitle>
+        <Skills />
+      </section>
+
+      <section aria-labelledby="fun-facts" className="mt-20">
+        <SectionTitle id="fun-facts" line={false}>
+          {t("sections.fun_facts")}
+        </SectionTitle>
+        <FunFacts />
+      </section>
+    </>
+  );
+}

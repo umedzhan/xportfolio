@@ -1,33 +1,39 @@
-import { Header } from "./header";
-import { MobileHeader } from "./MobileHeader";
-import { Footer } from "./footer";
-import { Media } from "./media";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import Header from "./Header";
+import Footer from "./Footer";
+import SideMedia from "./SideMedia";
 
-export const Layout = ({ children }) => {
-    return (
-        <>
-            {/* Desktop Layout */}
-            <div className="hidden md:block text-[#fff] bg-[#21201c]">
-                <div className="mx-[171px]">
-                    <Media />
-                    <Header />
-                    <main>{children}</main>
-                    <div className="h-[145px]" />
-                    <Footer />
-                </div>
-            </div>
+export default function Layout({ children }) {
+  const { t } = useTranslation();
+  const { pathname, hash } = useLocation();
 
-            {/* Mobile Layout */}
-            <div className="md:hidden text-[#fff] bg-[#21201c] max-h-full">
-                <div className="px-4">
-                    <MobileHeader />
-                    <main>{children}</main>
-                    <div className="h-[145px]" />
-                    <Footer />
-                </div>
-            </div>
-        </>
-    );
-};
+  // Sahifa almashganda tepaga qaytish (#anchor bo'lsa — o'sha joyga)
+  useEffect(() => {
+    if (hash) {
+      document.getElementById(hash.slice(1))?.scrollIntoView();
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }, [pathname, hash]);
 
-export default Layout;
+  return (
+    <div className="min-h-screen bg-bg text-white">
+      <a
+        href="#main"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-accent focus:px-3 focus:py-2"
+      >
+        {t("nav.skip")}
+      </a>
+      <SideMedia />
+      <div className="mx-auto w-full max-w-[1100px] px-4 md:px-8">
+        <Header />
+        <main id="main" className="pb-24 md:pb-36">
+          {children}
+        </main>
+      </div>
+      <Footer />
+    </div>
+  );
+}

@@ -1,28 +1,43 @@
-import { Layout } from "../components/Layout";
-import { Hero } from "../components/Hero";
-import { QuoteSection } from "../components/QuoteSection";
-import ProjectSection from "../components/ProjectSection";
-import { Skills } from "../components/skills";
-import { AboutSection } from "../components/AboutSection";
-import { ContactSection } from "../components/ContactSection";
+import { useTranslation } from "react-i18next";
+import Hero from "../components/Hero";
+import Quote from "../components/Quote";
+import SectionTitle from "../components/SectionTitle";
+import { ProjectGrid } from "../components/ProjectCard";
+import Skills from "../components/Skills";
+import About from "../components/About";
+import Contact from "../components/Contact";
+import { featuredProjects } from "../data/projects";
+import { usePageTitle } from "../hooks/usePageTitle";
 
-export const Home = () => {
+export default function Home() {
+  const { t } = useTranslation();
+  usePageTitle();
   return (
-    <Layout>
-      <div className="h-[40px] md:h-[62px]" />
+    <>
       <Hero />
-      <div className="h-[112px]" />
-      <QuoteSection />
-      <div className="h-[74px]" />
-      <ProjectSection />
-      <div className="h-[106px]" />
-      <Skills />
-      <div className="h-[112px]" />
-      <AboutSection />
-      <div className="h-[112px]" />
-      <ContactSection />
-    </Layout>
-  );
-};
+      <Quote />
 
-export default Home;
+      <section aria-labelledby="work">
+        <SectionTitle id="work" link="/projects" linkLabel={t("project.view_all")}>
+          {t("sections.projects")}
+        </SectionTitle>
+        <ProjectGrid projects={featuredProjects} />
+      </section>
+
+      <section aria-labelledby="skills" className="mt-24 md:mt-28">
+        <SectionTitle id="skills">{t("sections.skills")}</SectionTitle>
+        <Skills withImage />
+      </section>
+
+      <section aria-labelledby="about-me" className="mt-24 md:mt-28">
+        <SectionTitle id="about-me">{t("sections.about")}</SectionTitle>
+        <About showMore />
+      </section>
+
+      <section aria-labelledby="contacts" className="mt-24 md:mt-28">
+        <SectionTitle id="contacts">{t("sections.contacts")}</SectionTitle>
+        <Contact />
+      </section>
+    </>
+  );
+}
