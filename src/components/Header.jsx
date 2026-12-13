@@ -39,7 +39,7 @@ export default function Header() {
       <header className="sticky top-0 z-50 -mx-4 md:-mx-8 px-4 md:px-8 bg-bg/90 backdrop-blur">
         <div className="flex items-center justify-between py-4 md:pt-8 md:pb-2">
           <Link to="/" className="flex items-center gap-2 font-bold">
-            <img src="/icons/logo.png" alt="" width={16} height={16} />
+            <img src="/icons/logo.svg" alt="" width={18} height={18} />
             {t("name")}
           </Link>
 

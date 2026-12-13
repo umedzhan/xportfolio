@@ -23,7 +23,7 @@ export default function Hero() {
       <div className="relative mx-auto md:mx-0 w-full max-w-[420px] shrink-0">
         <img
           className="absolute left-0 top-20 z-0 w-[40%]"
-          src="/icons/Logo.svg"
+          src="/icons/logo-outline.svg"
           alt=""
           aria-hidden="true"
         />

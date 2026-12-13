@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="flex flex-col gap-3">
             <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
               <span className="flex items-center gap-2 font-medium">
-                <img src="/icons/logo.png" alt="" width={16} height={16} />
+                <img src="/icons/logo.svg" alt="" width={18} height={18} />
                 {t("name")}
               </span>
               <a href={`mailto:${profile.email}`} className="text-muted hover:text-white">
