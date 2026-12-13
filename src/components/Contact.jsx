@@ -22,16 +22,21 @@ export function ContactCard() {
       <h3 className="font-semibold">{t("contacts.message_me")}</h3>
       <ul className="flex flex-col gap-3 text-muted">
         <li className="flex items-center gap-2">
-          <img src="/icons/email.svg" alt="" width={32} height={32} className="p-1" />
-          <a href={`mailto:${profile.email}`} className="hover:text-white break-all">
-            {profile.email}
+          <img src="/icons/email.svg" alt="" width={32} height={32} className="shrink-0 p-1" />
+          <a
+            href={`mailto:${profile.email}`}
+            className="min-w-0 text-[13px] sm:text-base hover:text-white"
+          >
+            {/* Tor ekranda faqat "@" oldidan bo'linadi: karayev.umedjon / @gmail.com */}
+            {profile.email.split("@")[0]}
+            <wbr />@{profile.email.split("@")[1]}
           </a>
           <button
             type="button"
             onClick={copyEmail}
             aria-label={t("contacts.copy")}
             title={copied ? t("contacts.copied") : t("contacts.copy")}
-            className="ml-auto p-1 hover:text-white"
+            className="ml-auto shrink-0 p-1 hover:text-white"
           >
             {copied ? <Check size={16} className="text-accent" /> : <Copy size={16} />}
           </button>
@@ -44,7 +49,7 @@ export function ContactCard() {
               rel="noopener noreferrer"
               className="flex items-center gap-2 hover:text-white"
             >
-              <img src={s.icon} alt="" width={32} height={32} />
+              <img src={s.icon} alt="" width={32} height={32} className="shrink-0" />
               <span>
                 {s.label}: {s.handle}
               </span>
