@@ -23,8 +23,8 @@
     "photo_alt": "Karayev Umedjon surati"
   },
   "quote": {
-    "text": "Katta kuch bilan katta elektr hisobi ham keladi",
-    "author": "Dr. Who"
+    "text": "Gap arzon. Kodni ko‘rsat.",
+    "author": "Linus Torvalds"
   },
   "sections": {
     "projects": "loyihalar",
@@ -103,14 +103,14 @@
     "orgs": "men boshqaradigan GitHub tashkilotlari"
   },
   "fun_facts": [
-    "Menga boshqa fasllardan ko'ra kuz ko'proq yoqadi",
-    "Badiiy kitob o'qishni yoqtirmayman",
-    "Yangi algoritmlarni o'rganishni yaxshi ko'raman",
-    "Kod yozish menga zavq beradi",
-    "Suzishga qiziqaman, lekin hali suzishni bilmayman",
-    "Futbol o'ynashni yoqtirmayman",
-    "Faqat o'z sohamga oid kitoblarni o'qiyman",
-    "Sportdan ko'ra texnologiyalarni o'rganishni afzal ko'raman"
+    "Commitlarimning 37% i yarim tundan tonggi 6 gacha qilingan — eng samarali soatim 01:00",
+    "Tungi kodlashning yoqilg‘isi — energetik",
+    "Eng kuchli kunlarim — payshanba va juma, dam olish kunlari dam olaman",
+    "Rekordim: bir kunda GitHub’da 77 ta hissa",
+    "Birinchi commitim 2024-yil 22-mayda bo‘lgan",
+    "Commit xabarlarimda eng ko‘p ishlatadigan so‘zim — \"update\"",
+    "Tojik va o‘zbek tillarida gaplashaman, ozroq inglizcha ham bilaman — shuning uchun sayt uch tilda",
+    "Telegram botlar uchun o‘z PHP kutubxonamni yozganman, README’si esa tojik tilida"
   ],
   "contacts": {
     "subtitle": "Birga ishlaymiz",

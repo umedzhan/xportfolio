@@ -23,8 +23,8 @@
     "photo_alt": "Photo of Karayev Umedjon"
   },
   "quote": {
-    "text": "With great power comes great electricity bill",
-    "author": "Dr. Who"
+    "text": "Talk is cheap. Show me the code.",
+    "author": "Linus Torvalds"
   },
   "sections": {
     "projects": "projects",
@@ -103,14 +103,14 @@
     "orgs": "GitHub organizations I run"
   },
   "fun_facts": [
-    "I like autumn more than other seasons",
-    "I don't enjoy reading fiction",
-    "I like learning new algorithms",
-    "I enjoy writing code",
-    "I'm interested in swimming, but I can't swim yet",
-    "I don't like playing football",
-    "I only read books related to my field",
-    "I'd rather learn tech stuff than play sports"
+    "37% of my commits happen between midnight and 6 a.m. — my most productive hour is 1 a.m.",
+    "Night coding runs on energy drinks",
+    "Thursday and Friday are my strongest days; weekends are for rest",
+    "My record: 77 GitHub contributions in a single day",
+    "My first commit was on 22 May 2024",
+    "\"update\" is the word I use most in commit messages",
+    "I speak Tajik and Uzbek and a little English — that is why this site has three languages",
+    "I wrote my own PHP library for Telegram bots, and its README is in Tajik"
   ],
   "contacts": {
     "subtitle": "Let's work together",
