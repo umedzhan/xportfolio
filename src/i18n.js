@@ -5,11 +5,13 @@ import LanguageDetector from "i18next-browser-languagedetector";
 import en from "./locales/en.json";
 import uz from "./locales/uz.json";
 import tj from "./locales/tj.json";
+import ru from "./locales/ru.json";
 
 export const languages = [
   { code: "en", label: "EN", htmlLang: "en" },
   { code: "uz", label: "UZ", htmlLang: "uz" },
   { code: "tj", label: "TJ", htmlLang: "tg" },
+  { code: "ru", label: "RU", htmlLang: "ru" },
 ];
 
 i18n
@@ -20,6 +22,7 @@ i18n
       en: { translation: en },
       uz: { translation: uz },
       tj: { translation: tj },
+      ru: { translation: ru },
     },
     supportedLngs: languages.map((l) => l.code),
     // "en-US" -> "en", "uz-Latn-UZ" -> "uz"

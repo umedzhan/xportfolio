@@ -1,4 +1,6 @@
+import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { cases } from "../data/cases";
 import { Bot, Globe, Lock, Package, Smartphone } from "lucide-react";
 
 const categoryIcon = { web: Globe, mobile: Smartphone, bot: Bot, lib: Package };
@@ -72,12 +74,17 @@ export default function ProjectCard({ project }) {
           ))}
         </p>
         <div className="flex flex-wrap items-center gap-3 pt-1 text-sm">
+          {cases[project.id] && (
+            <Link to={`/projects/${project.id}`} className="btn py-1">
+              {t("project.case")} {"->"}
+            </Link>
+          )}
           {live && (
             <a
               href={live}
               target="_blank"
               rel="noopener noreferrer"
-              className="btn py-1"
+              className={cases[project.id] ? "btn-ghost py-1" : "btn py-1"}
             >
               {isBot ? t("project.open_bot") : t("project.live")} ↗
             </a>

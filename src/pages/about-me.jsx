@@ -4,6 +4,7 @@ import About from "../components/About";
 import Stats from "../components/Stats";
 import Neofetch from "../components/Neofetch";
 import FunFacts from "../components/FunFacts";
+import Experience, { ResumeLink } from "../components/Experience";
 import { usePageTitle } from "../hooks/usePageTitle";
 
 export default function AboutMe() {
@@ -14,6 +15,15 @@ export default function AboutMe() {
       <PageTitle path="~/about-me" subtitle={t("about.subtitle")} />
       <Section id="readme" path="~/about-me" cmd="cat README.md" className="!mt-0">
         <About />
+      </Section>
+      <Section
+        id="experience"
+        path="~/about-me"
+        cmd="git log --graph --since=2024"
+        comment={t("sections.experience")}
+      >
+        <Experience />
+        <ResumeLink className="mt-8" />
       </Section>
       <Section id="stats" path="~/about-me" cmd="wc -l ~/github/*">
         <Stats />

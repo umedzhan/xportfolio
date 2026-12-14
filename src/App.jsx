@@ -4,6 +4,7 @@ import Layout from "./components/Layout";
 import Home from "./pages/home";
 
 const Projects = lazy(() => import("./pages/projects"));
+const ProjectCase = lazy(() => import("./pages/project-case"));
 const AboutMe = lazy(() => import("./pages/about-me"));
 const Contacts = lazy(() => import("./pages/contacts"));
 const NotFound = lazy(() => import("./pages/404"));
@@ -15,6 +16,7 @@ export default function App() {
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/projects" element={<Projects />} />
+          <Route path="/projects/:id" element={<ProjectCase />} />
           <Route path="/about-me" element={<AboutMe />} />
           <Route path="/contacts" element={<Contacts />} />
           <Route path="*" element={<NotFound />} />

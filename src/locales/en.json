@@ -19,7 +19,7 @@
     "intro": "He builds web platforms, Telegram bots and Android apps — from the database and API to the last pixel of the UI.",
     "cta": "Contact me!!",
     "cta_secondary": "View work",
-    "working_on": "Currently working on <b>TestAI</b>",
+    "working_on": "Currently working on <b>{{project}}</b>",
     "photo_alt": "Photo of Karayev Umedjon"
   },
   "quote": {
@@ -33,7 +33,8 @@
     "contacts": "contacts",
     "fun_facts": "my-fun-facts",
     "all_media": "all-media",
-    "stats": "in-numbers"
+    "stats": "in-numbers",
+    "experience": "experience"
   },
   "projects_page": {
     "subtitle": "Things I've built — web, mobile, bots and libraries",
@@ -52,7 +53,8 @@
     "github": "GitHub",
     "private": "private code",
     "open_bot": "Open bot",
-    "view_all": "View all"
+    "view_all": "View all",
+    "case": "Case study"
   },
   "projects_data": {
     "voice-agent": "Real-time AI voice agent platform: users talk to an ElevenLabs agent in the browser over WebSockets, with transcripts, history and analytics. Clean-architecture FastAPI backend, React 19 + TypeScript frontend, Docker.",
@@ -110,7 +112,7 @@
     "My record: 77 GitHub contributions in a single day",
     "My first commit was on 22 May 2024",
     "\"update\" is the word I use most in commit messages",
-    "I speak Tajik and Uzbek and a little English — that is why this site has three languages",
+    "I speak Tajik and Uzbek and a little English — that is why this site speaks several languages",
     "I wrote my own PHP library for Telegram bots, and its README is in Tajik"
   ],
   "contacts": {
@@ -129,5 +131,110 @@
   "not_found": {
     "title": "No such file or directory",
     "back": "Back to home"
-  }
+  },
+  "resume": {
+    "download": "Download CV (PDF)"
+  },
+  "case_ui": {
+    "back": "back to projects",
+    "next": "next case",
+    "readme": "what it is and why",
+    "role": "my role",
+    "tree": "how it is built",
+    "highlights": "engineering details",
+    "stack": "stack",
+    "team": {
+      "solo": "solo — architecture, code and servers",
+      "lead": "team lead · backend & web panel"
+    },
+    "period": "period"
+  },
+  "cases": {
+    "agrom24": {
+      "tagline": "One account for an entire agricultural ecosystem",
+      "problem": "Farmers, buyers, exporters and lawyers in Uzbekistan used separate tools, phone calls and paper. AgroM24 puts the whole chain in one place: a farmers' market, a local market, a B2B export marketplace, customs paperwork, legal services and an AI agronomist — all behind one Agrom24 ID account.",
+      "role": "I designed and built the whole ecosystem alone: every frontend and API, the databases, the Telegram bot and the production server.",
+      "highlights": [
+        "Single sign-on: one Agrom24 ID account works on every subdomain",
+        "The Telegram bot replaces paid SMS: it sends login codes only to the verified owner of the phone number",
+        "Moved the market from MongoDB to PostgreSQL with a one-shot migration that refuses to run twice",
+        "Admins edit site texts and translations themselves: new strings are extracted from the code automatically",
+        "One frontend build serves several domains and picks its home page by host",
+        "Own server: Nginx, PM2, PostgreSQL, a backup of the web root before every deploy"
+      ],
+      "parts": {
+        "id": "main site and Agrom24 ID — accounts shared by all services",
+        "market": "marketplace for farm produce with cart, orders and admin panel",
+        "export": "international B2B marketplace: Incoterms, HS codes, certificates",
+        "customs": "export document pack, HS code search, duty calculator",
+        "lex": "AI lawyer, lawyer catalogue, e-signed contracts with QR verification",
+        "agronom": "Agronom AI — personal AI agronomist for farmers",
+        "bot": "login codes and the whole market inside Telegram",
+        "ops": "server map, deploy scripts and migrations"
+      }
+    },
+    "apteka360": {
+      "tagline": "Running a pharmacy chain from one panel",
+      "problem": "Pharmacy owners checked cash, expenses and staff branch by branch, by phone and in spreadsheets. Apteka 360 brings it together: daily cash closing reconciled with fiscal data, expenses and P&L, HR and payroll, approvals, and AI-assisted camera monitoring of every branch.",
+      "role": "I lead the project and build the backend API and the web panel; the native Android app and the branch Edge server were built together with the team.",
+      "highlights": [
+        "One API serves the web panel, a native Android app, a Tauri desktop app, a Telegram bot and a Mini App",
+        "Role-based access: the same access table on desktop and Android, auditors get read-only screens",
+        "Every command carries an Idempotency-Key; token refresh is queued so two refreshes never race",
+        "Approvals over 10 million soum require biometric confirmation on the phone",
+        "The branch Edge server installs with one command, re-encodes cameras to H.264 and watches itself every 30 s",
+        "No secrets in the repositories: a branch key is fetched after login and stored with restricted permissions"
+      ],
+      "parts": {
+        "api": "REST API: branches, cash, HR, approvals, cameras, reports",
+        "web": "web panel for owners, managers, HR and auditors",
+        "mobile": "native Android app — all 36 sections, no WebView",
+        "desktop": "desktop app for Windows and Linux",
+        "bot": "notifications, approvals and a Mini App in Telegram",
+        "edge": "on-site server: cameras, voice, tunnel and Edge-AI"
+      }
+    },
+    "uyimgo": {
+      "tagline": "From the Termez bazaar to your door",
+      "problem": "Termez farmers' markets had no online ordering. Uyim Go lets customers order groceries from market stalls, sellers manage their own stalls, an admin assigns couriers, and couriers deliver with live GPS.",
+      "role": "Built alone end-to-end: FastAPI backend, React web app, Android app, courier app, Telegram bot and the server.",
+      "highlights": [
+        "Sign-up only with a phone number confirmed by the Telegram bot: the bot accepts a contact only from its owner — no SMS costs",
+        "Codes live 10 minutes, are stored only as an HMAC, allow 5 attempts and are rate-limited per number and IP",
+        "Telegram Mini App sign-in by checking Telegram's initData signature — no passwords",
+        "Delivery is confirmed by a 4-digit code or QR that only the customer has",
+        "Live order updates over WebSocket; the bot messages the customer at every step without blocking the order flow",
+        "Meets Google Play rules: in-app account deletion and a privacy policy in two languages"
+      ],
+      "parts": {
+        "web": "web app for customers, sellers and admins",
+        "api": "REST + WebSocket backend with atomic file storage",
+        "android": "Android app built from the same web code",
+        "courier": "courier app with background GPS",
+        "bot": "phone confirmation, order updates and a Mini App"
+      }
+    }
+  },
+  "experience": [
+    {
+      "period": "2026 · autumn",
+      "title": "Products in production",
+      "text": "Founded and lead six GitHub organizations. Launched the AgroM24 ecosystem and Uyim Go, lead the Apteka 360 team, started MedCampus, 1ZUMDA and TestAI. Native apps with Flutter and Kotlin: Devora, Messa, Promptory."
+    },
+    {
+      "period": "2026 · spring–summer",
+      "title": "AI and maps",
+      "text": "Voice Agent — real-time AI voice agent on ElevenLabs, FastAPI and WebSockets. Tutash Hududlar — map-based land leasing with a 4-step approval flow. The first versions of the AgroM24 platform on Node.js and React."
+    },
+    {
+      "period": "2025",
+      "title": "From bots to full-stack",
+      "text": "React and Next.js frontends, Node.js APIs, first Android app in Kotlin, more Telegram bots (music, taxi, students)."
+    },
+    {
+      "period": "2024",
+      "title": "PHP and Telegram bots",
+      "text": "First commit in May 2024. Laravel and PHP projects, bots for university students and my own Telegram bot library telegram-php on Packagist."
+    }
+  ]
 }

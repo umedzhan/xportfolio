@@ -1,6 +1,8 @@
 import { Link } from "react-router-dom";
 import { Trans, useTranslation } from "react-i18next";
 import { Prompt, Window } from "./Terminal";
+import { workingOn } from "../data/profile";
+import { projects } from "../data/projects";
 
 const line = (i) => ({ "--i": i });
 
@@ -26,7 +28,11 @@ export default function Hero() {
             <p className="term-line flex items-center gap-2 pb-3 text-muted" style={line(5)}>
               <span className="h-2 w-2 shrink-0 bg-term-green" aria-hidden="true" />
               <span>
-                <Trans i18nKey="hero.working_on" components={{ b: <b className="text-white" /> }} />
+                <Trans
+                  i18nKey="hero.working_on"
+                  values={{ project: projects.find((p) => p.id === workingOn)?.title ?? "TestAI" }}
+                  components={{ b: <b className="text-white" /> }}
+                />
               </span>
             </p>
             <Prompt cmd="./contact.sh" className="term-line" style={line(6)} />

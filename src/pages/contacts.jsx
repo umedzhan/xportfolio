@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { PageTitle, Section } from "../components/Terminal";
 import Contact from "../components/Contact";
 import { socials } from "../data/profile";
+import { ResumeLink } from "../components/Experience";
 import { usePageTitle } from "../hooks/usePageTitle";
 
 export default function Contacts() {
@@ -29,6 +30,7 @@ export default function Contacts() {
             </li>
           ))}
         </ul>
+        <ResumeLink className="mt-8" />
       </Section>
     </>
   );

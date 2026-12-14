@@ -1,3 +1,5 @@
+import gh from "./github-stats.json" with { type: "json" };
+
 export const profile = {
   name: "Karayev Umedjon",
   email: "karayev.umedjon@gmail.com",
@@ -29,9 +31,13 @@ export const socials = [
   },
 ];
 
+// npm run stats (yoki build) — scripts/github-stats.mjs GitHub'dan yangilaydi
 export const stats = [
-  { id: "repos", value: "90+" },
-  { id: "orgs", value: "6" },
-  { id: "bots", value: "15+" },
-  { id: "since", value: "2024" },
+  { id: "repos", value: gh.repos },
+  { id: "orgs", value: gh.orgs },
+  { id: "bots", value: gh.bots },
+  { id: "since", value: gh.since },
 ];
+
+/** Hozir ustida ishlanayotgan loyiha id'si (eng oxirgi push qilingan tashkilot). */
+export const workingOn = gh.workingOn;

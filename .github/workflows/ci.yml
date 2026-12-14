@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      # Statistika GitHub token'siz yangilanmaydi — skript buni sezib, mavjud JSON'ni qoldiradi
+      - run: npm run build
+      - name: Check prerendered pages
+        run: |
+          for f in dist/index.html dist/404.html dist/sitemap.xml \
+                   dist/projects/index.html dist/about-me/index.html dist/contacts/index.html \
+                   dist/projects/agrom24/index.html dist/projects/apteka360/index.html dist/projects/uyimgo/index.html; do
+            test -s "$f" || { echo "missing $f"; exit 1; }
+          done
+          grep -q "<title>Projects" dist/projects/index.html
+          grep -q 'name="robots" content="noindex"' dist/404.html

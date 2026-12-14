@@ -14,7 +14,7 @@ export default function Footer() {
             {t("footer.role")}
           </span>
           <span className="hidden bg-surface px-3 py-1 text-muted sm:inline">utf-8</span>
-          <span className="bg-muted/80 px-2 py-1 text-bg font-medium">uz:tj:en</span>
+          <span className="bg-muted/80 px-2 py-1 text-bg font-medium">en:uz:tj:ru</span>
         </div>
         <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <ul className="flex flex-wrap gap-x-4 gap-y-2 text-muted">
