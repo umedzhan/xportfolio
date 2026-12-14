@@ -37,7 +37,8 @@
   },
   "projects_page": {
     "subtitle": "Men yaratgan narsalar — veb, mobil, botlar va kutubxonalar",
-    "empty": "Bu bo'limda hozircha loyiha yo'q."
+    "empty": "Bu bo'limda hozircha loyiha yo'q.",
+    "more": "hammasi ({{count}})"
   },
   "categories": {
     "all": "barchasi",
@@ -117,7 +118,8 @@
     "text": "Frilans loyihalar va doimiy ish takliflariga ochiqman. Loyihangiz, savolingiz bo'lsa yoki shunchaki salom demoqchi bo'lsangiz — bemalol yozing.",
     "message_me": "Shu yerga yozing",
     "copy": "Emailni nusxalash",
-    "copied": "Nusxalandi!"
+    "copied": "Nusxalandi!",
+    "status": "frilans va doimiy ishga ochiq"
   },
   "footer": {
     "role": "Full-stack va mobil dasturchi",
@@ -125,7 +127,7 @@
     "copyright": "© {{year}} Karayev Umedjon"
   },
   "not_found": {
-    "title": "Sahifa topilmadi",
+    "title": "Bunday fayl yoki papka yo‘q",
     "back": "Bosh sahifaga qaytish"
   }
 }

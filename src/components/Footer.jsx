@@ -1,45 +1,44 @@
 import { useTranslation } from "react-i18next";
 import { profile, socials } from "../data/profile";
 
+/** vim holat qatori uslubidagi footer. */
 export default function Footer() {
   const { t } = useTranslation();
   return (
-    <footer className="border-t border-muted/60">
-      <div className="mx-auto max-w-[1100px] px-4 md:px-8 pt-8 pb-6">
-        <div className="flex flex-col md:flex-row md:justify-between gap-8">
-          <div className="flex flex-col gap-3">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-              <span className="flex items-center gap-2 font-medium">
-                <img src="/icons/logo.svg" alt="" width={18} height={18} />
-                {t("name")}
-              </span>
-              <a href={`mailto:${profile.email}`} className="text-muted hover:text-white">
-                {profile.email}
+    <footer className="mt-auto border-t border-muted/30">
+      <div className="mx-auto max-w-[1100px] px-4 md:px-8 py-6 text-sm">
+        <div className="flex flex-wrap items-stretch">
+          <span className="bg-accent px-2 py-1 font-bold text-bg">NORMAL</span>
+          <span className="bg-surface px-3 py-1 text-white">~/portfolio</span>
+          <span className="flex-1 bg-surface/50 px-3 py-1 text-muted hidden sm:block">
+            {t("footer.role")}
+          </span>
+          <span className="bg-surface px-3 py-1 text-muted">utf-8</span>
+          <span className="bg-muted/80 px-2 py-1 text-bg font-medium">uz:tj:en</span>
+        </div>
+        <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
+          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-muted">
+            <li>
+              <a href={`mailto:${profile.email}`} className="hover:text-white">
+                [mail]
               </a>
-            </div>
-            <p>{t("footer.role")}</p>
-          </div>
-          <div className="flex flex-col gap-3">
-            <h2 className="text-2xl font-medium">{t("footer.media")}</h2>
-            <div className="flex gap-2">
-              {socials.map((s) => (
+            </li>
+            {socials.map((s) => (
+              <li key={s.id}>
                 <a
-                  key={s.id}
                   href={s.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label={s.label}
-                  className="opacity-80 hover:opacity-100"
+                  className="inline-flex items-center gap-1.5 hover:text-white"
                 >
-                  <img src={s.icon} alt="" width={32} height={32} />
+                  <img src={s.icon} alt="" width={16} height={16} />
+                  {s.id}
                 </a>
-              ))}
-            </div>
-          </div>
+              </li>
+            ))}
+          </ul>
+          <p className="text-muted/70">{t("footer.copyright", { year: new Date().getFullYear() })}</p>
         </div>
-        <p className="mt-12 text-center text-muted">
-          {t("footer.copyright", { year: new Date().getFullYear() })}
-        </p>
       </div>
     </footer>
   );

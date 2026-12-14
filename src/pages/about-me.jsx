@@ -1,8 +1,8 @@
 import { useTranslation } from "react-i18next";
-import SectionTitle, { PageTitle } from "../components/SectionTitle";
+import { PageTitle, Section } from "../components/Terminal";
 import About from "../components/About";
 import Stats from "../components/Stats";
-import Skills from "../components/Skills";
+import Neofetch from "../components/Neofetch";
 import FunFacts from "../components/FunFacts";
 import { usePageTitle } from "../hooks/usePageTitle";
 
@@ -11,29 +11,24 @@ export default function AboutMe() {
   usePageTitle(t("nav.about"));
   return (
     <>
-      <PageTitle title={t("sections.about")} subtitle={t("about.subtitle")} />
-      <About />
-
-      <section aria-labelledby="stats" className="mt-20">
-        <SectionTitle id="stats" line={false}>
-          {t("sections.stats")}
-        </SectionTitle>
+      <PageTitle path="~/about-me" subtitle={t("about.subtitle")} />
+      <Section id="readme" path="~/about-me" cmd="cat README.md" className="!mt-0">
+        <About />
+      </Section>
+      <Section id="stats" path="~/about-me" cmd="wc -l ~/github/*">
         <Stats />
-      </section>
-
-      <section aria-labelledby="skills" className="mt-20">
-        <SectionTitle id="skills" line={false}>
-          {t("sections.skills")}
-        </SectionTitle>
-        <Skills />
-      </section>
-
-      <section aria-labelledby="fun-facts" className="mt-20">
-        <SectionTitle id="fun-facts" line={false}>
-          {t("sections.fun_facts")}
-        </SectionTitle>
+      </Section>
+      <Section id="skills" path="~/about-me" cmd="neofetch">
+        <Neofetch />
+      </Section>
+      <Section
+        id="fun-facts"
+        path="~/about-me"
+        cmd="git log --oneline --author=umedzhan"
+        comment={t("sections.fun_facts")}
+      >
         <FunFacts />
-      </section>
+      </Section>
     </>
   );
 }

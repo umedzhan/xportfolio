@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import SectionTitle, { PageTitle } from "../components/SectionTitle";
+import { PageTitle, Section } from "../components/Terminal";
 import Contact from "../components/Contact";
 import { socials } from "../data/profile";
 import { usePageTitle } from "../hooks/usePageTitle";
@@ -9,29 +9,27 @@ export default function Contacts() {
   usePageTitle(t("nav.contacts"));
   return (
     <>
-      <PageTitle title={t("sections.contacts")} subtitle={t("contacts.subtitle")} />
-      <Contact />
-
-      <section aria-labelledby="all-media" className="mt-20">
-        <SectionTitle id="all-media" line={false}>
-          {t("sections.all_media")}
-        </SectionTitle>
-        <ul className="flex flex-wrap gap-6 text-muted">
+      <PageTitle path="~/contacts" subtitle={t("contacts.subtitle")} />
+      <Section id="contacts-json" path="~/contacts" cmd="cat contacts.json" className="!mt-0">
+        <Contact />
+      </Section>
+      <Section id="all-media" path="~/contacts" cmd="ls ~/links">
+        <ul className="flex flex-wrap gap-x-8 gap-y-3">
           {socials.map((s) => (
             <li key={s.id}>
               <a
                 href={s.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 hover:text-white"
+                className="flex items-center gap-2 text-term-blue hover:text-white"
               >
-                <img src={s.icon} alt="" width={32} height={32} />
-                {s.handle}
+                <img src={s.icon} alt="" width={24} height={24} />
+                {s.id}/
               </a>
             </li>
           ))}
         </ul>
-      </section>
+      </Section>
     </>
   );
 }

@@ -1,12 +1,12 @@
 import { useTranslation } from "react-i18next";
 import Hero from "../components/Hero";
-import Quote from "../components/Quote";
-import SectionTitle from "../components/SectionTitle";
+import Fortune from "../components/Fortune";
+import { Prompt, Section } from "../components/Terminal";
 import { ProjectGrid } from "../components/ProjectCard";
-import Skills from "../components/Skills";
+import Neofetch from "../components/Neofetch";
 import About from "../components/About";
 import Contact from "../components/Contact";
-import { featuredProjects } from "../data/projects";
+import { featuredProjects, projects } from "../data/projects";
 import { usePageTitle } from "../hooks/usePageTitle";
 
 export default function Home() {
@@ -15,29 +15,33 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <Quote />
+      <Fortune />
 
-      <section aria-labelledby="work">
-        <SectionTitle id="work" link="/projects" linkLabel={t("project.view_all")}>
-          {t("sections.projects")}
-        </SectionTitle>
+      <Section
+        id="work"
+        cmd="ls -la ~/projects | head"
+        comment={t("projects_page.subtitle")}
+        link="/projects"
+        linkLabel={t("projects_page.more", { count: projects.length })}
+      >
         <ProjectGrid projects={featuredProjects} />
-      </section>
+      </Section>
 
-      <section aria-labelledby="skills" className="mt-24 md:mt-28">
-        <SectionTitle id="skills">{t("sections.skills")}</SectionTitle>
-        <Skills withImage />
-      </section>
+      <Section id="skills" cmd="neofetch">
+        <Neofetch />
+      </Section>
 
-      <section aria-labelledby="about-me" className="mt-24 md:mt-28">
-        <SectionTitle id="about-me">{t("sections.about")}</SectionTitle>
+      <Section id="about-me" cmd="cat ~/README.md">
         <About showMore />
-      </section>
+      </Section>
 
-      <section aria-labelledby="contacts" className="mt-24 md:mt-28">
-        <SectionTitle id="contacts">{t("sections.contacts")}</SectionTitle>
+      <Section id="contacts" cmd="cat contacts.json">
         <Contact />
-      </section>
+      </Section>
+
+      <Prompt className="mt-20 text-sm">
+        <span className="cursor" aria-hidden="true" />
+      </Prompt>
     </>
   );
 }

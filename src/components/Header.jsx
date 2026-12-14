@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
-import { Link, NavLink, useLocation } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Menu, X } from "lucide-react";
 import LanguageSelect from "./LanguageSelect";
 
 const links = [
@@ -11,76 +10,67 @@ const links = [
   { to: "/contacts", key: "contacts" },
 ];
 
+/** Termiz vaqti (UTC+5) — tmux holat panelidagi soat. */
+function Clock() {
+  const fmt = () =>
+    new Intl.DateTimeFormat("en-GB", {
+      hour: "2-digit",
+      minute: "2-digit",
+      timeZone: "Asia/Tashkent",
+    }).format(new Date());
+  const [time, setTime] = useState(fmt);
+  useEffect(() => {
+    const id = setInterval(() => setTime(fmt()), 15000);
+    return () => clearInterval(id);
+  }, []);
+  return (
+    <span className="hidden sm:inline text-muted" title="Termez, UTC+5">
+      {time} UZT
+    </span>
+  );
+}
+
+/** tmux uslubidagi yuqori panel: [sessiya] 1:home* 2:work ... */
 export default function Header() {
   const { t } = useTranslation();
-  const { pathname } = useLocation();
-  const [open, setOpen] = useState(false);
-
-  // Sahifa almashsa menyu yopiladi
-  useEffect(() => setOpen(false), [pathname]);
-
-  // Menyu ochiq paytda scroll bloklanadi, Esc bilan yopiladi
-  useEffect(() => {
-    if (!open) return;
-    document.body.style.overflow = "hidden";
-    const onKey = (e) => e.key === "Escape" && setOpen(false);
-    window.addEventListener("keydown", onKey);
-    return () => {
-      document.body.style.overflow = "";
-      window.removeEventListener("keydown", onKey);
-    };
-  }, [open]);
-
-  const linkClass = ({ isActive }) =>
-    `transition-colors ${isActive ? "text-white font-medium" : "text-muted hover:text-white"}`;
-
   return (
-    <>
-      <header className="sticky top-0 z-50 -mx-4 md:-mx-8 px-4 md:px-8 bg-bg/90 backdrop-blur">
-        <div className="flex items-center justify-between py-4 md:pt-8 md:pb-2">
-          <Link to="/" className="flex items-center gap-2 font-bold">
-            <img src="/icons/logo.svg" alt="" width={18} height={18} />
-            {t("name")}
-          </Link>
-
-          <nav className="hidden md:flex items-center gap-8" aria-label="Main">
-            {links.map((l) => (
-              <NavLink key={l.to} to={l.to} end className={linkClass}>
-                <span className="text-accent">#</span>
-                {t(`nav.${l.key}`)}
-              </NavLink>
-            ))}
-            <LanguageSelect />
-          </nav>
-
-          <button
-            type="button"
-            className="md:hidden p-1"
-            aria-expanded={open}
-            aria-controls="mobile-menu"
-            aria-label={open ? t("nav.menu_close") : t("nav.menu_open")}
-            onClick={() => setOpen((v) => !v)}
-          >
-            {open ? <X size={24} /> : <Menu size={24} />}
-          </button>
-        </div>
-      </header>
-
-      {open && (
-        <nav
-          id="mobile-menu"
-          aria-label="Mobile"
-          className="md:hidden fixed inset-x-0 top-14 bottom-0 z-50 bg-bg flex flex-col items-start gap-8 px-4 pt-10 text-3xl animate-fade-up"
+    <header className="sticky top-0 z-50 border-b border-muted/30 bg-bg/95 backdrop-blur">
+      <div className="mx-auto flex h-11 max-w-[1100px] items-center gap-2 sm:gap-3 px-3 sm:px-4 md:px-8 text-xs sm:text-sm">
+        <Link
+          to="/"
+          className="flex shrink-0 items-center gap-2 bg-accent px-2 py-0.5 font-bold text-bg"
+          aria-label={t("name")}
         >
-          {links.map((l) => (
-            <NavLink key={l.to} to={l.to} end className={linkClass}>
-              <span className="text-accent">#</span>
-              {t(`nav.${l.key}`)}
+          <img src="/icons/logo.svg" alt="" width={14} height={14} className="brightness-0" />
+          <span className="hidden sm:inline">umedzhan</span>
+        </Link>
+        <nav aria-label="Main" className="no-scrollbar flex min-w-0 flex-1 gap-1 overflow-x-auto">
+          {links.map((l, i) => (
+            <NavLink
+              key={l.to}
+              to={l.to}
+              end
+              className={({ isActive }) =>
+                `whitespace-nowrap px-1.5 sm:px-2 py-0.5 transition-colors ${
+                  isActive ? "bg-white/10 text-white" : "text-muted hover:text-white"
+                }`
+              }
+            >
+              {({ isActive }) => (
+                <>
+                  <span className="text-accent">{i + 1}:</span>
+                  {t(`nav.${l.key}`)}
+                  {isActive ? "*" : " "}
+                </>
+              )}
             </NavLink>
           ))}
-          <LanguageSelect className="text-2xl" />
         </nav>
-      )}
-    </>
+        <div className="flex shrink-0 items-center gap-3">
+          <LanguageSelect />
+          <Clock />
+        </div>
+      </div>
+    </header>
   );
 }

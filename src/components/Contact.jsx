@@ -3,9 +3,15 @@ import { useTranslation } from "react-i18next";
 import { Check, Copy } from "lucide-react";
 import { profile, socials } from "../data/profile";
 
-export function ContactCard() {
+const Key = ({ children }) => (
+  <span className="text-term-blue">"{children}"</span>
+);
+
+/** "cat contacts.json" natijasi — har bir qiymat bosiladigan havola. */
+export function ContactJson() {
   const { t } = useTranslation();
   const [copied, setCopied] = useState(false);
+  const [user, domain] = profile.email.split("@");
 
   const copyEmail = async () => {
     try {
@@ -17,46 +23,58 @@ export function ContactCard() {
     }
   };
 
+  const link =
+    "text-term-green underline decoration-dotted underline-offset-4 hover:text-white";
+
   return (
-    <div className="flex flex-col gap-4 border border-muted p-4 self-start w-full md:w-auto">
-      <h3 className="font-semibold">{t("contacts.message_me")}</h3>
-      <ul className="flex flex-col gap-3 text-muted">
-        <li className="flex items-center gap-2">
-          <img src="/icons/email.svg" alt="" width={32} height={32} className="shrink-0 p-1" />
-          <a
-            href={`mailto:${profile.email}`}
-            className="min-w-0 text-[13px] sm:text-base hover:text-white"
-          >
-            {/* Tor ekranda faqat "@" oldidan bo'linadi: karayev.umedjon / @gmail.com */}
-            {profile.email.split("@")[0]}
-            <wbr />@{profile.email.split("@")[1]}
-          </a>
-          <button
-            type="button"
-            onClick={copyEmail}
-            aria-label={t("contacts.copy")}
-            title={copied ? t("contacts.copied") : t("contacts.copy")}
-            className="ml-auto shrink-0 p-1 hover:text-white"
-          >
-            {copied ? <Check size={16} className="text-accent" /> : <Copy size={16} />}
-          </button>
-        </li>
+    <div className="border border-muted/50 bg-[#1b1a17] p-4 text-sm md:p-6 md:text-base">
+      <p className="text-muted">{"{"}</p>
+      <div className="space-y-1 pl-4 md:pl-6">
+        <p className="flex flex-wrap items-center gap-x-2">
+          <span>
+            <Key>email</Key>:{" "}
+          </span>
+          <span className="inline-flex items-center">
+            <a href={`mailto:${profile.email}`} className={link}>
+              "{user}
+              <wbr />@{domain}"
+            </a>
+            ,
+            <button
+              type="button"
+              onClick={copyEmail}
+              aria-label={t("contacts.copy")}
+              title={copied ? t("contacts.copied") : t("contacts.copy")}
+              className="p-1 text-muted hover:text-white"
+            >
+              {copied ? (
+                <Check size={14} className="text-term-green" />
+              ) : (
+                <Copy size={14} />
+              )}
+            </button>
+          </span>
+        </p>
         {socials.map((s) => (
-          <li key={s.id}>
+          <p key={s.id}>
+            <Key>{s.id}</Key>:{" "}
             <a
               href={s.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 hover:text-white"
+              className={link}
             >
-              <img src={s.icon} alt="" width={32} height={32} className="shrink-0" />
-              <span>
-                {s.label}: {s.handle}
-              </span>
+              "{s.handle}"
             </a>
-          </li>
+            ,
+          </p>
         ))}
-      </ul>
+        <p>
+          <Key>status</Key>:{" "}
+          <span className="text-term-yellow">"{t("contacts.status")}"</span>
+        </p>
+      </div>
+      <p className="text-muted">{"}"}</p>
       <span role="status" className="sr-only">
         {copied ? t("contacts.copied") : ""}
       </span>
@@ -67,9 +85,14 @@ export function ContactCard() {
 export default function Contact() {
   const { t } = useTranslation();
   return (
-    <div className="flex flex-col md:flex-row gap-8 md:gap-14 justify-between">
-      <p className="max-w-[600px] leading-relaxed text-muted">{t("contacts.text")}</p>
-      <ContactCard />
+    <div className="flex flex-col gap-6 md:flex-row md:gap-12">
+      <p className="max-w-[460px] leading-relaxed text-muted">
+        <span className="text-muted/60"># </span>
+        {t("contacts.text")}
+      </p>
+      <div className="min-w-0 flex-1 md:max-w-[520px]">
+        <ContactJson />
+      </div>
     </div>
   );
 }
