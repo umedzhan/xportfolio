@@ -54,8 +54,8 @@ export function PageTitle({ path, subtitle }) {
 /** GNOME uslubidagi terminal oynasi. */
 export function Window({ title, children, className = "" }) {
   return (
-    <div className={`border border-muted/50 bg-[#1b1a17] shadow-2xl shadow-black/40 ${className}`}>
-      <div className="flex items-center border-b border-muted/40 px-3 py-2 text-xs text-muted">
+    <div className={`md:border md:border-muted/30 md:bg-[#1d1c19] ${className}`}>
+      <div className="hidden items-center border-b border-muted/20 px-3 py-1.5 text-xs text-muted/70 md:flex">
         <span className="flex-1" />
         <span className="truncate">{title}</span>
         <span className="flex flex-1 justify-end gap-3" aria-hidden="true">
@@ -64,7 +64,7 @@ export function Window({ title, children, className = "" }) {
           <span className="hover:text-accent">✕</span>
         </span>
       </div>
-      <div className="p-4 md:p-8">{children}</div>
+      <div className="md:p-6">{children}</div>
     </div>
   );
 }
