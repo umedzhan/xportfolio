@@ -86,9 +86,9 @@ export default function Contact() {
   const { t } = useTranslation();
   return (
     <div className="flex flex-col gap-6 md:flex-row md:gap-12">
-      <p className="max-w-[460px] leading-relaxed text-muted">
+      <p className="max-w-[460px] text-muted">
         <span className="text-muted/60"># </span>
-        {t("contacts.text")}
+        <span className="prose-text">{t("contacts.text")}</span>
       </p>
       <div className="min-w-0 flex-1 md:max-w-[520px]">
         <ContactJson />

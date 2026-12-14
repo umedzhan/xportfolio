@@ -11,8 +11,8 @@ export default function About({ showMore = false }) {
           <span className="text-accent"># </span>
           {t("about.hello")}
         </p>
-        <p>{t("about.p1")}</p>
-        <p>{t("about.p2")}</p>
+        <p className="prose-text">{t("about.p1")}</p>
+        <p className="prose-text">{t("about.p2")}</p>
         {showMore && (
           <Link to="/about-me" className="btn self-start text-white">
             less README.md {"->"}

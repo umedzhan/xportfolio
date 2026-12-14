@@ -62,7 +62,7 @@ export default function ProjectCard({ project }) {
       <Cover project={project} />
       <div className="flex flex-1 flex-col gap-3 p-4">
         <h3 className="text-lg font-medium">{project.title}</h3>
-        <p className="flex-1 text-sm leading-relaxed text-muted">
+        <p className="prose-text flex-1 !text-[15px] !leading-relaxed text-muted">
           {t(`projects_data.${project.id}`)}
         </p>
         <p className="text-xs text-muted/80">

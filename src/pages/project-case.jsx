@@ -72,12 +72,12 @@ function CaseView({ project, data }) {
 
       <Section id="readme" path={path} cmd="cat README.md" comment={t("case_ui.readme")} className="!mt-14">
         <div className="max-w-[760px] space-y-5 leading-relaxed text-muted">
-          <p>{t(`cases.${id}.problem`)}</p>
+          <p className="prose-text">{t(`cases.${id}.problem`)}</p>
           <p className="border-l-2 border-accent pl-4 text-white">
             <span className="text-accent">## </span>
             {t("case_ui.role")}
             <br />
-            <span className="text-muted">{t(`cases.${id}.role`)}</span>
+            <span className="prose-text text-muted">{t(`cases.${id}.role`)}</span>
           </p>
         </div>
       </Section>
@@ -110,7 +110,7 @@ function CaseView({ project, data }) {
             {highlights.map((h) => (
               <li key={h} className="flex gap-3 leading-relaxed">
                 <span className="shrink-0 text-term-green">-</span>
-                <span className="text-muted">{h}</span>
+                <span className="prose-text text-muted">{h}</span>
               </li>
             ))}
           </ul>

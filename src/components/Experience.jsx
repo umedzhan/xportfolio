@@ -20,7 +20,7 @@ export default function Experience() {
                 <span className="text-sm text-term-yellow">{item.period}</span>
                 <span className="font-medium text-white">{item.title}</span>
               </p>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted sm:text-base">{item.text}</p>
+              <p className="prose-text mt-1.5 text-muted">{item.text}</p>
             </div>
           </li>
         );

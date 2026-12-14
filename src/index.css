@@ -13,6 +13,16 @@
   --color-term-purple: #c678dd;
   --color-term-cyan: #56b6c2;
   --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Uzun matnlar uchun (paragraflar). Terminal elementlari Fira Code'da qoladi. */
+  --font-sans: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* O'qiladigan paragraf: Fira Sans, kengroq qator oralig'i, ligaturalarsiz */
+@utility prose-text {
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  letter-spacing: 0.005em;
 }
 
 @layer base {
