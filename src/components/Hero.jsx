@@ -31,8 +31,8 @@ export default function Hero() {
           className="relative z-10 w-full aspect-square object-cover"
           src="/images/iam.webp"
           alt={t("hero.photo_alt")}
-          width={490}
-          height={490}
+          width={800}
+          height={800}
           fetchPriority="high"
         />
         <img
