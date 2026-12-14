@@ -1,12 +1,14 @@
 import { Link } from "react-router-dom";
 
 /** umedzhan@termez:~/path$ cmd — terminal taklif qatori. */
-export function Prompt({ path = "~", cmd, as = "p", id, className = "", children, style }) {
+export function Prompt({ path = "~", cmd, as = "p", id, className = "", children, style, compact = false }) {
   const Tag = as;
   return (
     <Tag id={id} className={`scroll-mt-20 break-words ${className}`} style={style}>
-      <span className="text-term-green">umedzhan@termez</span>
-      <span className="text-muted">:</span>
+      <span className={compact ? "hidden sm:inline" : ""}>
+        <span className="text-term-green">umedzhan@termez</span>
+        <span className="text-muted">:</span>
+      </span>
       <span className="text-term-blue">{path}</span>
       <span className="text-muted">$ </span>
       {cmd && <span className="text-white">{cmd}</span>}
@@ -18,9 +20,9 @@ export function Prompt({ path = "~", cmd, as = "p", id, className = "", children
 /** Bo'lim: sarlavha o'rnida buyruq, ostida natija. */
 export function Section({ id, path, cmd, comment, link, linkLabel, children, className = "" }) {
   return (
-    <section aria-labelledby={id} className={`mt-20 md:mt-24 ${className}`}>
+    <section aria-labelledby={id} className={`mt-16 md:mt-24 ${className}`}>
       <div className="mb-6 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-        <Prompt as="h2" id={id} path={path} cmd={cmd} className="text-base md:text-lg font-medium" />
+        <Prompt as="h2" id={id} path={path} cmd={cmd} compact className="text-[15px] md:text-lg font-medium" />
         {link && (
           <Link to={link} className="text-sm text-muted hover:text-accent whitespace-nowrap">
             {linkLabel} {"->"}
@@ -37,7 +39,7 @@ export function Section({ id, path, cmd, comment, link, linkLabel, children, cla
 export function PageTitle({ path, subtitle }) {
   return (
     <div className="mt-8 md:mt-14 mb-10 md:mb-14 flex flex-col gap-2">
-      <Prompt cmd={`cd ${path}`} className="term-line text-sm" />
+      <Prompt cmd={`cd ${path}`} compact className="term-line text-sm" />
       <h1 className="term-line text-3xl md:text-5xl font-semibold" style={{ "--i": 1 }}>
         <span className="text-accent">~/</span>
         {path.replace(/^~\//, "")}

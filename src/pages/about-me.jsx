@@ -24,7 +24,7 @@ export default function AboutMe() {
       <Section
         id="fun-facts"
         path="~/about-me"
-        cmd="git log --oneline --author=umedzhan"
+        cmd="git log --oneline"
         comment={t("sections.fun_facts")}
       >
         <FunFacts />

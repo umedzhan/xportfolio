@@ -19,17 +19,16 @@ export default function About({ showMore = false }) {
           </Link>
         )}
       </div>
-      <figure className="mx-auto shrink-0 md:mx-0">
+      <figure className="mx-auto shrink-0 border-b border-muted/30 md:mx-0">
         <figcaption className="mb-2 text-xs text-muted">┌─ ~/photos/me.webp</figcaption>
         <img
-          className="w-full max-w-[300px] md:h-[440px] md:w-auto object-contain"
+          className="w-full max-w-[220px] md:max-w-[300px] md:h-[440px] md:w-auto object-contain"
           src="/images/iam2.webp"
           alt={t("hero.photo_alt")}
           loading="lazy"
           width={700}
           height={1145}
         />
-        <div className="h-px bg-accent" />
       </figure>
     </div>
   );

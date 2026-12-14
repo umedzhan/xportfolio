@@ -15,7 +15,7 @@ function AsciiLogo() {
   return (
     <div
       aria-hidden="true"
-      className="grid w-fit shrink-0 grid-cols-[repeat(16,10px)] auto-rows-[20px] md:grid-cols-[repeat(16,13px)] md:auto-rows-[26px]"
+      className="grid w-fit shrink-0 grid-cols-[repeat(16,6px)] auto-rows-[12px] sm:grid-cols-[repeat(16,10px)] sm:auto-rows-[20px] md:grid-cols-[repeat(16,13px)] md:auto-rows-[26px]"
     >
       {ROWS.flatMap((y) =>
         Array.from({ length: 16 }, (_, x) => {
@@ -38,7 +38,7 @@ export default function Neofetch() {
     ...skills.map((g) => [t(`skills_groups.${g.id}`), g.items.join(", ")]),
   ];
   return (
-    <div className="flex flex-col gap-8 md:flex-row md:gap-12">
+    <div className="flex flex-col gap-6 md:flex-row md:gap-12">
       <AsciiLogo />
       <div className="min-w-0 text-sm md:text-base">
         <p>
@@ -49,11 +49,11 @@ export default function Neofetch() {
         <p className="text-muted" aria-hidden="true">
           ───────────────
         </p>
-        <dl className="mt-1 space-y-1">
+        <dl className="mt-1 space-y-2 sm:space-y-1">
           {rows.map(([k, v]) => (
-            <div key={k} className="flex gap-2">
-              <dt className="shrink-0 font-semibold text-term-yellow">{k}:</dt>
-              <dd className="text-muted">{v}</dd>
+            <div key={k} className="sm:flex sm:gap-2">
+              <dt className="inline font-semibold text-term-yellow sm:shrink-0">{k}: </dt>
+              <dd className="inline text-muted">{v}</dd>
             </div>
           ))}
         </dl>

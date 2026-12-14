@@ -13,11 +13,11 @@ export default function Footer() {
           <span className="flex-1 bg-surface/50 px-3 py-1 text-muted hidden sm:block">
             {t("footer.role")}
           </span>
-          <span className="bg-surface px-3 py-1 text-muted">utf-8</span>
+          <span className="hidden bg-surface px-3 py-1 text-muted sm:inline">utf-8</span>
           <span className="bg-muted/80 px-2 py-1 text-bg font-medium">uz:tj:en</span>
         </div>
         <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
-          <ul className="flex flex-wrap gap-x-5 gap-y-2 text-muted">
+          <ul className="flex flex-wrap gap-x-4 gap-y-2 text-muted">
             <li>
               <a href={`mailto:${profile.email}`} className="hover:text-white">
                 [mail]

@@ -10,11 +10,11 @@ export default function FunFacts() {
   return (
     <ul className="space-y-1.5">
       {facts.map((fact, i) => (
-        <li key={fact} className="flex gap-3">
+        <li key={fact} className="flex gap-3 text-sm sm:text-base">
           <span className="shrink-0 text-term-yellow">{hashes[i % hashes.length]}</span>
           <span className="text-muted">
             {i === 0 && (
-              <span className="mr-2">
+              <span className="mr-2 hidden sm:inline">
                 (<span className="text-term-cyan">HEAD</span> -&gt;{" "}
                 <span className="text-term-green">main</span>)
               </span>

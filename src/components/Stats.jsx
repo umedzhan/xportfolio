@@ -8,8 +8,8 @@ export default function Stats() {
     <dl className="grid w-fit grid-cols-[auto_1fr] gap-x-5 gap-y-2">
       {stats.map((s) => (
         <div key={s.id} className="contents">
-          <dd className="text-right text-2xl md:text-3xl font-semibold text-accent tabular-nums">{s.value}</dd>
-          <dt className="self-center text-muted">{t(`stats.${s.id}`)}</dt>
+          <dd className="text-right text-xl md:text-3xl font-semibold text-accent tabular-nums">{s.value}</dd>
+          <dt className="self-center text-sm sm:text-base text-muted">{t(`stats.${s.id}`)}</dt>
         </div>
       ))}
     </dl>
