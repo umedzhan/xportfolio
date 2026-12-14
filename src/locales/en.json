@@ -37,7 +37,8 @@
   },
   "projects_page": {
     "subtitle": "Things I've built — web, mobile, bots and libraries",
-    "empty": "No projects in this category yet."
+    "empty": "No projects in this category yet.",
+    "more": "view all {{count}}"
   },
   "categories": {
     "all": "all",
@@ -117,7 +118,8 @@
     "text": "I'm open to freelance projects and full-time opportunities. If you have a project, a question or just want to say hi — just write to me.",
     "message_me": "Message me here",
     "copy": "Copy email",
-    "copied": "Copied!"
+    "copied": "Copied!",
+    "status": "open to freelance & full-time"
   },
   "footer": {
     "role": "Full-stack & mobile developer",
@@ -125,7 +127,7 @@
     "copyright": "© {{year}} Karayev Umedjon"
   },
   "not_found": {
-    "title": "Page not found",
+    "title": "No such file or directory",
     "back": "Back to home"
   }
 }
