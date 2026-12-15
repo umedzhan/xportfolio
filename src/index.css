@@ -12,7 +12,7 @@
   --color-term-yellow: #e5c07b;
   --color-term-purple: #c678dd;
   --color-term-cyan: #56b6c2;
-  --font-mono: "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: "Fira Code Variable", "Fira Code", ui-monospace, SFMono-Regular, Menlo, monospace;
   /* Uzun matnlar uchun (paragraflar). Terminal elementlari Fira Code'da qoladi. */
   --font-sans: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }

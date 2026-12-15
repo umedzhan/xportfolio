@@ -12,6 +12,8 @@
     "resume": "node scripts/build-resume.mjs"
   },
   "dependencies": {
+    "@fontsource-variable/fira-code": "^5.3.1",
+    "@fontsource/fira-sans": "^5.3.1",
     "@tailwindcss/vite": "^4.0.17",
     "@vercel/analytics": "^2.0.1",
     "i18next": "^27.2.12",
