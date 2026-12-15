@@ -213,6 +213,62 @@
         "courier": "fonda GPS yuboradigan kuryer ilovasi",
         "bot": "telefonni tasdiqlash, buyurtma xabarlari va Mini App"
       }
+    },
+    "medcampus": {
+      "tagline": "AI repetitor va interval takrorlash bilan tibbiy ta'lim",
+      "problem": "Tibbiyot talabalari qalin PDF'lar va tarqoq konspektlardan o'qiydi, imtihongacha ko'pini unutadi. MedCampus bu materialni qisqa darslarga, bo'sh joyni to'ldirish mashqlari va testlarga aylantiradi, xatolarni takrorlash kartochkasi qilib qaytaradi, klinik kalkulyatorlar va darsning o'zidan javob beradigan AI repetitor qo'shadi.",
+      "role": "Hammasini o'zim qurdim: API, web ilova, mobil ilova va ularning umumiy paketi.",
+      "highlights": [
+        "AI kontent jarayoni: PDF yoki matn modul, darslar, testlar va kartochkalarga aylanadi, 3 tilga tarjima qilinadi va qoralama sifatida admin tasdig'ini kutadi",
+        "AI repetitor javobni SSE orqali oqim bilan beradi, joriy dars matniga tayanadi, tarifga qarab cheklangan",
+        "Noto'g'ri javob avtomatik ravishda interval takrorlash kartochkasiga aylanadi",
+        "Web va mobil ilova bitta umumiy TypeScript paketidan foydalanadi (tiplar, API client, SRS, gapfill, kalkulyatorlar, i18n) — GitHub Packages'da",
+        "Uzoq AI generatsiyalar serverless funksiyalarning 300 soniyalik chegarasidan tashqarida, alohida worker'da ishlaydi",
+        "Docker'siz lokal baza: npm orqali o'rnatiladigan embedded Postgres, migratsiyalar va demo ma'lumotlar bilan"
+      ],
+      "parts": {
+        "web": "web ilova: katalog, darslar, takrorlash, kalkulyatorlar, tariflar, admin panel",
+        "api": "REST API, javob tekshirish, SRS, AI repetitor va kontent generatsiyasi",
+        "mobile": "yo'lda o'qish uchun mobil ilova",
+        "shared": "web va mobil uchun umumiy mantiq va tiplar",
+        "worker": "uzoq AI vazifalari uchun fon worker"
+      }
+    },
+    "testai": {
+      "tagline": "AI tuzadigan testlar — odamlar, talabalar va universitetlar uchun",
+      "problem": "O'qituvchi va talabalar testlarni qo'lda yozishga soatlab vaqt sarflaydi. TestAI mavzu yoki matndan test tuzadi, uni yechib mashq qilish va natijalarni kuzatib borish imkonini beradi — telefonda, planshetda yoki brauzerda.",
+      "role": "Hammasini o'zim qurdim: uch platformali Expo ilova va AI generatsiyali API.",
+      "highlights": [
+        "Bitta Expo kod bazasi Android, iOS va web uchun chiqadi",
+        "Test generatsiyasi fon vazifalarida ishlaydi — serverless so'rov AI'ni kutmaydi va vaqt tugab qolmaydi",
+        "Savollarni Gemini tuzadi; API testlar va natijalarni Prisma orqali Postgres'da saqlaydi",
+        "Alohida matn servisi o'zbek lotin alifbosini to'g'ri qayta ishlaydi",
+        "Web va API Vercel'da; Android build'lar GitHub Releases'da APK sifatida"
+      ],
+      "parts": {
+        "app": "bitta koddan mobil ilova va sayt",
+        "api": "Vercel Functions'dagi REST API",
+        "ai": "Gemini bilan savollar generatsiyasi",
+        "jobs": "fon generatsiya vazifalari"
+      }
+    },
+    "1zumda": {
+      "tagline": "Chet elda ishlovchilar uchun oylikni taqsimlash ilovasi",
+      "problem": "Chet elda ishlaydiganlar har oy uyga pul yuboradi va uning qayerga ketayotganini kuzatib bo'lmaydi. 1ZUMDA'da oylik bir marta kiritiladi va oila, ota-ona, shaxsiy xarajat va jamg'armaga taqsimlanadi; \"Uyim\" bo'limi uydagi kommunal to'lovlar va soliqlarni kuzatadi, qarz bo'lsa qizil rangda ogohlantiradi. Bu MVP demo: bank, kurslar va komissiyalar simulyatsiya, haqiqiy pul o'tkazilmaydi.",
+      "role": "Hammasini o'zim qurdim: mobil ilova, testlangan biznes-mantiq, AI maslahatchi serveri va landing sahifa.",
+      "highlights": [
+        "Taqsimot, komissiya va tahlil mantig'i alohida qatlamda, unit testlar va tip tekshiruvi bilan",
+        "Ilova fondan qaytganda 4 xonali PIN so'raladi; u faqat tuzlangan SHA-256 xesh ko'rinishida xavfsiz xotirada saqlanadi",
+        "AI moliyaviy maslahatchi faqat jamlangan raqamlarni oladi — karta raqami, ism va hisob raqamlari yuborilmaydi; Claude API kaliti faqat serverda",
+        "Maslahatchi serveri har bir IP uchun daqiqasiga 12 va kuniga 150 so'rov bilan cheklaydi, xabar hajmini ham cheklaydi",
+        "Uch til: o'zbek, rus va ingliz"
+      ],
+      "parts": {
+        "app": "mobil ilova: taqsimot, jamg'arma, Uyim, sozlamalar",
+        "domain": "testlangan taqsimot, komissiya va tahlil mantig'i",
+        "server": "AI maslahatchi serveri (Claude)",
+        "site": "landing sahifa va Android APK yuklab olish"
+      }
     }
   },
   "experience": [

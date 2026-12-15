@@ -40,6 +40,37 @@ export const cases = {
       { id: "bot", name: "telegram bot + /tg", stack: "Telegram Bot API · Mini App" },
     ],
   },
+  medcampus: {
+    team: "solo",
+    period: "2026",
+    parts: [
+      { id: "web", name: "medcampus-web", stack: "React · Vite · Tailwind · TanStack Query" },
+      { id: "api", name: "medcampus-api", stack: "Node.js · Hono · Supabase Postgres · SSE" },
+      { id: "mobile", name: "medcampus-mobile", stack: "Expo · React Native" },
+      { id: "shared", name: "@medcampus1/shared", stack: "TypeScript · GitHub Packages" },
+      { id: "worker", name: "worker", stack: "Node.js · AI generation jobs" },
+    ],
+  },
+  testai: {
+    team: "solo",
+    period: "2026",
+    parts: [
+      { id: "app", name: "mobile/", stack: "Expo · React Native · Android / iOS / web" },
+      { id: "api", name: "backend/", stack: "Express · Prisma · Neon Postgres · Vercel" },
+      { id: "ai", name: "services/ai", stack: "Gemini" },
+      { id: "jobs", name: "services/testJobs", stack: "background jobs" },
+    ],
+  },
+  "1zumda": {
+    team: "solo",
+    period: "2026",
+    parts: [
+      { id: "app", name: "1zumda-app", stack: "Expo Router · TypeScript · SecureStore" },
+      { id: "domain", name: "src/domain", stack: "TypeScript · unit tests" },
+      { id: "server", name: "1zumda-server", stack: "Node.js · Claude API" },
+      { id: "site", name: "1zumda.github.io", stack: "HTML · APK download" },
+    ],
+  },
 };
 
 export const caseIds = Object.keys(cases);
