@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="mt-auto border-t border-muted/30">
       <div className="mx-auto max-w-[1100px] px-4 md:px-8 py-6 text-sm">
         <div className="flex flex-wrap items-stretch">
-          <span className="bg-accent px-2 py-1 font-bold text-bg">NORMAL</span>
+          <span className="bg-accent-fg px-2 py-1 font-bold text-bg">NORMAL</span>
           <span className="bg-surface px-3 py-1 text-white">~/portfolio</span>
           <span className="min-w-0 flex-1 truncate bg-surface/50 px-3 py-1 text-muted">
             <span className="hidden sm:inline">{t("footer.role")}</span>
@@ -41,7 +41,7 @@ export default function Footer() {
               </li>
             ))}
           </ul>
-          <p className="text-muted/70">
+          <p className="text-muted/80">
             {t("footer.copyright", { year: new Date().getFullYear() })}
           </p>
         </div>

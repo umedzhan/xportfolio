@@ -35,14 +35,14 @@ export default function Projects() {
                 : "border-muted/50 text-muted hover:text-white"
             }`}
           >
-            --{t(`categories.${c}`)} <span className="text-xs opacity-60">{count(c)}</span>
+            --{t(`categories.${c}`)} <span className="text-xs opacity-80">{count(c)}</span>
           </button>
         ))}
       </div>
       <p className="mb-6 text-sm text-muted">total {list.length}</p>
 
       {list.length ? (
-        <ProjectGrid projects={list} />
+        <ProjectGrid projects={list} headingLevel={2} eagerCount={3} />
       ) : (
         <p className="text-muted">{t("projects_page.empty")}</p>
       )}

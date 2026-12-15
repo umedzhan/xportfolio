@@ -5,6 +5,7 @@ import { cases, caseIds } from "../data/cases";
 import { projects } from "../data/projects";
 import { usePageTitle } from "../hooks/usePageTitle";
 import NotFound from "./404";
+import { projectSrcSet } from "../components/ProjectCard";
 
 /** Batafsil loyiha sahifasi: README, tree, NOTES va stack — terminal buyruqlari ko'rinishida. */
 export default function ProjectCase() {
@@ -48,7 +49,12 @@ function CaseView({ project, data }) {
         </p>
         <div className="term-line flex flex-wrap gap-3 pt-2" style={{ "--i": 4 }}>
           {project.links.live && (
-            <a href={project.links.live} target="_blank" rel="noopener noreferrer" className="btn">
+            <a
+              href={project.links.live}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn max-w-full [overflow-wrap:anywhere]"
+            >
               {project.links.live.replace(/^https?:\/\//, "")} ↗
             </a>
           )}
@@ -62,6 +68,8 @@ function CaseView({ project, data }) {
         <figure className="border border-muted/40">
           <img
             src={project.image}
+            srcSet={projectSrcSet(project.image)}
+            sizes="(min-width: 1100px) 1036px, 100vw"
             alt={project.title}
             width={960}
             height={540}
@@ -74,7 +82,7 @@ function CaseView({ project, data }) {
         <div className="max-w-[760px] space-y-5 leading-relaxed text-muted">
           <p className="prose-text">{t(`cases.${id}.problem`)}</p>
           <p className="border-l-2 border-accent pl-4 text-white">
-            <span className="text-accent">## </span>
+            <span className="text-accent-fg">## </span>
             {t("case_ui.role")}
             <br />
             <span className="prose-text text-muted">{t(`cases.${id}.role`)}</span>
@@ -89,12 +97,12 @@ function CaseView({ project, data }) {
             const last = i === data.parts.length - 1;
             return (
               <li key={part.id} className="grid grid-cols-[auto_1fr] gap-x-3">
-                <span aria-hidden="true" className="select-none text-muted/60">
+                <span aria-hidden="true" className="select-none text-muted/80">
                   {last ? "└──" : "├──"}
                 </span>
                 <div className="pb-3">
                   <span className="font-medium text-term-blue">{part.name}</span>{" "}
-                  <span className="text-xs text-muted/70 sm:text-sm">[{part.stack}]</span>
+                  <span className="text-xs text-muted/80 sm:text-sm">[{part.stack}]</span>
                   <p className="text-sm text-muted"># {t(`cases.${id}.parts.${part.id}`)}</p>
                 </div>
               </li>
@@ -121,7 +129,7 @@ function CaseView({ project, data }) {
         <p className="flex flex-wrap gap-2 text-sm">
           {project.tech.map((tech) => (
             <span key={tech} className="border border-muted/40 px-2.5 py-1 text-muted">
-              <span className="text-accent">--</span>
+              <span className="text-accent-fg">--</span>
               {tech.toLowerCase().replace(/\s+/g, "-")}
             </span>
           ))}
@@ -130,12 +138,12 @@ function CaseView({ project, data }) {
 
       <nav className="mt-20 flex flex-wrap items-center justify-between gap-4 border-t border-muted/30 pt-6 text-sm">
         <Link to="/projects" className="text-muted hover:text-white">
-          <span className="text-term-green">$</span> cd .. <span className="text-muted/60"># {t("case_ui.back")}</span>
+          <span className="text-term-green">$</span> cd .. <span className="text-muted/80"># {t("case_ui.back")}</span>
         </Link>
         {next && next.id !== id && (
           <Link to={`/projects/${next.id}`} className="text-muted hover:text-white">
             <span className="text-term-green">$</span> cd ../{next.id}{" "}
-            <span className="text-muted/60"># {t("case_ui.next")}:</span> <span className="text-white">{next.title}</span> {"->"}
+            <span className="text-muted/80"># {t("case_ui.next")}:</span> <span className="text-white">{next.title}</span> {"->"}
           </Link>
         )}
       </nav>

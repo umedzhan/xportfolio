@@ -25,7 +25,7 @@ function Clock() {
     return () => clearInterval(id);
   }, []);
   return (
-    <span className="hidden lg:inline text-muted/70" title="Termez, UTC+5">
+    <span className="hidden lg:inline text-muted/80" title="Termez, UTC+5">
       {time} UZT
     </span>
   );
@@ -56,13 +56,13 @@ export default function Header() {
     <>
       <header className="sticky top-0 z-50 border-b border-muted/20 bg-bg/90 backdrop-blur">
         <div className="mx-auto flex h-14 max-w-[1100px] items-center justify-between gap-4 px-4 md:px-8">
-          <Link to="/" className="flex min-w-0 items-center gap-2.5 text-sm" aria-label={t("name")}>
+          <Link to="/" className="flex min-w-0 items-center gap-2.5 text-sm" title={t("name")}>
             <img src="/icons/logo.svg" alt="" width={20} height={20} className="shrink-0" />
             <span className="truncate">
               <span className="text-term-green">umedzhan</span>
-              <span className="text-muted/70">@termez:</span>
+              <span className="text-muted/80">@termez:</span>
               <span className="text-term-blue">{current}</span>
-              <span className="text-muted/70">$</span>
+              <span className="text-muted/80">$</span>
             </span>
           </Link>
 

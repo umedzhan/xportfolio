@@ -78,7 +78,7 @@ export default function ContactForm() {
         <p role="status" aria-live="polite" className="text-sm">
           {state === "sent" && <span className="text-term-green">✓ {t("form.sent")}</span>}
           {state === "error" && (
-            <span className="text-accent">
+            <span className="text-accent-fg">
               ✗ {t(`form.errors.${error}`, { defaultValue: t("form.errors.unknown") })}{" "}
               <a href={telegram?.url} target="_blank" rel="noopener noreferrer" className="underline">
                 {telegram?.handle}

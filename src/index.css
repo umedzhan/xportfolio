@@ -4,6 +4,8 @@
   --color-bg: #21201c;
   --color-surface: #2a2924;
   --color-accent: #f53003;
+  /* matn uchun yorqinroq aksent: fonda kontrast 5.25 (WCAG AA) */
+  --color-accent-fg: #ff5a36;
   --color-accent-soft: #483234;
   --color-muted: #abb2bf;
   /* terminal ranglari (One Dark) */

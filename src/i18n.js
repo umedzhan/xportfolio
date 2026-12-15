@@ -2,10 +2,10 @@ import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 import LanguageDetector from "i18next-browser-languagedetector";
 
+import resourcesToBackend from "i18next-resources-to-backend";
+
+// Inglizcha (zaxira til) bundle ichida; qolgan tillar faqat tanlanganda alohida fayl bo'lib yuklanadi
 import en from "./locales/en.json";
-import uz from "./locales/uz.json";
-import tj from "./locales/tj.json";
-import ru from "./locales/ru.json";
 
 export const languages = [
   { code: "en", label: "EN", htmlLang: "en" },
@@ -17,13 +17,10 @@ export const languages = [
 i18n
   .use(LanguageDetector)
   .use(initReactI18next)
+  .use(resourcesToBackend((lng) => import(`./locales/${lng}.json`)))
   .init({
-    resources: {
-      en: { translation: en },
-      uz: { translation: uz },
-      tj: { translation: tj },
-      ru: { translation: ru },
-    },
+    resources: { en: { translation: en } },
+    partialBundledLanguages: true,
     supportedLngs: languages.map((l) => l.code),
     // "en-US" -> "en", "uz-Latn-UZ" -> "uz"
     nonExplicitSupportedLngs: true,
@@ -46,5 +43,7 @@ const syncHtmlLang = (lng) => {
 
 syncHtmlLang(i18n.resolvedLanguage);
 i18n.on("languageChanged", syncHtmlLang);
+// til fayli kechroq yuklansa, meta tavsifni qayta yangilash
+i18n.on("loaded", () => syncHtmlLang(i18n.resolvedLanguage));
 
 export default i18n;

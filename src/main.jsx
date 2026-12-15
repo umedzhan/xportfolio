@@ -1,4 +1,4 @@
-import { StrictMode } from "react";
+import { StrictMode, Suspense } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import { Analytics } from "@vercel/analytics/react";
@@ -12,9 +12,12 @@ import App from "./App.jsx";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter>
-      <App />
-    </BrowserRouter>
+    {/* til fayli yuklanguncha (faqat en'dan boshqa tillarda, bir lahza) */}
+    <Suspense fallback={<div className="min-h-screen bg-bg" />}>
+      <BrowserRouter>
+        <App />
+      </BrowserRouter>
+    </Suspense>
     {/* Vercel Web Analytics: cookie'siz, Vercel dashboard'da Analytics yoqilgan bo'lishi kerak */}
     <Analytics />
   </StrictMode>

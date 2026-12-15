@@ -94,7 +94,7 @@ export default function Shell() {
                 {d && <span className="block pl-4 sm:pl-0">{d}</span>}
               </span>
             ))}
-            <span className="mt-1 block text-muted/70">
+            <span className="mt-1 block text-muted/80">
               keys: 1–4 switch pages · / focus terminal · ↑↓ history · Tab complete
             </span>
           </Out>
@@ -122,11 +122,11 @@ export default function Shell() {
         if (PAGES[target]) return go(PAGES[target]);
         const id = target.replace(/^projects\//, "");
         if (cases[id]) return go(`/projects/${id}`);
-        return <Out className="text-accent">bash: cd: {arg}: No such file or directory</Out>;
+        return <Out className="text-accent-fg">bash: cd: {arg}: No such file or directory</Out>;
       }
       case "open": {
         const p = projects.find((x) => x.id === arg.toLowerCase());
-        if (!p) return <Out className="text-accent">open: {arg || "?"}: no such project. Try: ls projects</Out>;
+        if (!p) return <Out className="text-accent-fg">open: {arg || "?"}: no such project. Try: ls projects</Out>;
         if (cases[p.id]) return go(`/projects/${p.id}`);
         const url = p.links.live ?? p.links.github;
         return url ? openUrl(url) : <Out className="text-muted">{p.title}: private project — no public link</Out>;
@@ -145,11 +145,11 @@ export default function Shell() {
               )}
             </Out>
           );
-        return <Out className="text-accent">cat: {arg || "?"}: No such file or directory</Out>;
+        return <Out className="text-accent-fg">cat: {arg || "?"}: No such file or directory</Out>;
       case "whoami":
         return (
           <Out>
-            {t("name")} — <span className="text-accent">{t("footer.role")}</span>
+            {t("name")} — <span className="text-accent-fg">{t("footer.role")}</span>
             {"\n"}
             <span className="text-muted">
               {profile.location} · {stats.map((s) => `${s.value} ${t(`stats.${s.id}`)}`).join(" · ")}
@@ -197,13 +197,13 @@ export default function Shell() {
         );
       case "sudo":
         if (arg === "hire-me" || arg === "hire me") return go("/contacts", "🎉 permission granted → ~/contacts");
-        return <Out className="text-accent">umedzhan is not in the sudoers file. Try: sudo hire-me</Out>;
+        return <Out className="text-accent-fg">umedzhan is not in the sudoers file. Try: sudo hire-me</Out>;
       case "rm":
-        return <Out className="text-accent">nice try 🙂</Out>;
+        return <Out className="text-accent-fg">nice try 🙂</Out>;
       case "exit":
         return <Out className="text-muted">there is no exit — but there is: cd contacts</Out>;
       default:
-        return <Out className="text-accent">bash: {cmd}: command not found. Type help</Out>;
+        return <Out className="text-accent-fg">bash: {cmd}: command not found. Type help</Out>;
     }
   }
 

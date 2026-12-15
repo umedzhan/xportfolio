@@ -41,7 +41,7 @@ export default function Layout({ children }) {
         {t("nav.skip")}
       </a>
       <Header />
-      <main id="main" className="mx-auto w-full max-w-[1100px] px-4 md:px-8 pb-20">
+      <main id="main" className="mx-auto min-h-screen w-full max-w-[1100px] px-4 md:px-8 pb-20">
         {children}
       </main>
       <Footer />

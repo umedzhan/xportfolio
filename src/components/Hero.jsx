@@ -33,7 +33,7 @@ export default function Hero() {
                 <div className="h-[104px] w-[104px] overflow-hidden border border-muted/40 bg-surface">
                   <img
                     className="h-full w-full scale-[1.45] object-cover [transform-origin:58%_18%]"
-                    src="/images/iam.webp"
+                    src="/images/iam-320.webp"
                     alt={t("hero.photo_alt")}
                     width={800}
                     height={800}
@@ -48,7 +48,7 @@ export default function Hero() {
               <h1 className="min-w-0 text-[19px] sm:text-[22px] md:text-[28px] font-semibold leading-snug">
                 <Trans
                   i18nKey="hero.title"
-                  components={{ accent: <span className="text-accent" /> }}
+                  components={{ accent: <span className="text-accent-fg" /> }}
                 />
               </h1>
             </div>
@@ -113,7 +113,9 @@ export default function Hero() {
               />
               <img
                 className="relative z-10 w-full aspect-square object-cover"
-                src="/images/iam.webp"
+                src="/images/iam-600.webp"
+                srcSet="/images/iam-600.webp 600w, /images/iam.webp 800w"
+                sizes="280px"
                 alt=""
                 width={800}
                 height={800}

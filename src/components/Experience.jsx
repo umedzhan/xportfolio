@@ -12,7 +12,7 @@ export default function Experience() {
         return (
           <li key={item.period + item.title} className="grid grid-cols-[1.25rem_1fr] gap-x-2">
             <div className="flex flex-col items-center" aria-hidden="true">
-              <span className={i === 0 ? "text-accent" : "text-term-yellow"}>*</span>
+              <span className={i === 0 ? "text-accent-fg" : "text-term-yellow"}>*</span>
               {!last && <span className="w-px flex-1 bg-muted/30" />}
             </div>
             <div className={last ? "" : "pb-8"}>

@@ -54,9 +54,9 @@ export default function Neofetch() {
       </div>
       <div className="min-w-0 text-[12px] sm:text-sm md:text-base">
         <p>
-          <span className="font-semibold text-accent">umedzhan</span>
+          <span className="font-semibold text-accent-fg">umedzhan</span>
           <span className="text-muted">@</span>
-          <span className="font-semibold text-accent">termez</span>
+          <span className="font-semibold text-accent-fg">termez</span>
         </p>
         <p className="text-muted" aria-hidden="true">
           ───────────────
