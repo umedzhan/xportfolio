@@ -27,33 +27,32 @@ export function ContactJson() {
     "text-term-green underline decoration-dotted underline-offset-4 hover:text-white";
 
   return (
-    <div className="border border-muted/50 bg-[#1b1a17] p-4 text-sm md:p-6 md:text-base">
+    <div className="relative border border-muted/50 bg-[#1b1a17] px-2.5 py-3 text-[12px] min-[375px]:px-3 min-[375px]:text-[12.5px] sm:p-4 sm:text-sm md:p-6 md:text-base">
+      <button
+        type="button"
+        onClick={copyEmail}
+        aria-label={t("contacts.copy")}
+        title={copied ? t("contacts.copied") : t("contacts.copy")}
+        className="absolute right-2 top-2 flex items-center gap-1.5 border border-muted/30 px-2 py-1 text-xs text-muted hover:border-muted hover:text-white"
+      >
+        {copied ? (
+          <Check size={13} className="text-term-green" />
+        ) : (
+          <Copy size={13} />
+        )}
+        <span className="hidden sm:inline">
+          {copied ? t("contacts.copied") : "email"}
+        </span>
+      </button>
       <p className="text-muted">{"{"}</p>
-      <div className="space-y-1 pl-4 md:pl-6">
-        <p className="flex flex-wrap items-center gap-x-2">
-          <span>
-            <Key>email</Key>:{" "}
-          </span>
-          <span className="inline-flex items-center">
-            <a href={`mailto:${profile.email}`} className={link}>
-              "{user}
-              <wbr />@{domain}"
-            </a>
-            ,
-            <button
-              type="button"
-              onClick={copyEmail}
-              aria-label={t("contacts.copy")}
-              title={copied ? t("contacts.copied") : t("contacts.copy")}
-              className="p-1 text-muted hover:text-white"
-            >
-              {copied ? (
-                <Check size={14} className="text-term-green" />
-              ) : (
-                <Copy size={14} />
-              )}
-            </button>
-          </span>
+      <div className="space-y-1 pl-3 sm:pl-4 md:pl-6">
+        <p>
+          <Key>email</Key>:{" "}
+          <a href={`mailto:${profile.email}`} className={link}>
+            "{user}
+            <wbr />@{domain}"
+          </a>
+          ,
         </p>
         {socials.map((s) => (
           <p key={s.id}>

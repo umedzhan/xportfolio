@@ -10,11 +10,15 @@ export default function Footer() {
         <div className="flex flex-wrap items-stretch">
           <span className="bg-accent px-2 py-1 font-bold text-bg">NORMAL</span>
           <span className="bg-surface px-3 py-1 text-white">~/portfolio</span>
-          <span className="flex-1 bg-surface/50 px-3 py-1 text-muted hidden sm:block">
-            {t("footer.role")}
+          <span className="min-w-0 flex-1 truncate bg-surface/50 px-3 py-1 text-muted">
+            <span className="hidden sm:inline">{t("footer.role")}</span>
           </span>
-          <span className="hidden bg-surface px-3 py-1 text-muted sm:inline">utf-8</span>
-          <span className="bg-muted/80 px-2 py-1 text-bg font-medium">en:uz:tj:ru</span>
+          <span className="hidden bg-surface px-3 py-1 text-muted sm:inline">
+            utf-8
+          </span>
+          <span className="bg-muted/80 px-2 py-1 text-bg font-medium">
+            en:uz:tj:ru
+          </span>
         </div>
         <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
           <ul className="flex flex-wrap gap-x-4 gap-y-2 text-muted">
@@ -37,7 +41,9 @@ export default function Footer() {
               </li>
             ))}
           </ul>
-          <p className="text-muted/70">{t("footer.copyright", { year: new Date().getFullYear() })}</p>
+          <p className="text-muted/70">
+            {t("footer.copyright", { year: new Date().getFullYear() })}
+          </p>
         </div>
       </div>
     </footer>
