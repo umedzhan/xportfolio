@@ -15,7 +15,7 @@ function AsciiLogo() {
   return (
     <div
       aria-hidden="true"
-      className="grid w-fit shrink-0 grid-cols-[repeat(16,6px)] auto-rows-[12px] sm:grid-cols-[repeat(16,10px)] sm:auto-rows-[20px] md:grid-cols-[repeat(16,13px)] md:auto-rows-[26px]"
+      className="grid w-fit shrink-0 grid-cols-[repeat(16,5px)] auto-rows-[10px] sm:grid-cols-[repeat(16,10px)] sm:auto-rows-[20px] md:grid-cols-[repeat(16,13px)] md:auto-rows-[26px]"
     >
       {ROWS.flatMap((y) =>
         Array.from({ length: 16 }, (_, x) => {
@@ -27,20 +27,32 @@ function AsciiLogo() {
   );
 }
 
-const palette = ["#21201c", "#e06c75", "#98c379", "#e5c07b", "#61afef", "#c678dd", "#56b6c2", "#abb2bf"];
+const palette = ["#3e3d37", "#e06c75", "#98c379", "#e5c07b", "#61afef", "#c678dd", "#56b6c2", "#abb2bf"];
 
 export default function Neofetch() {
   const { t } = useTranslation();
-  const rows = [
+  const system = [
     ["OS", "Debian GNU/Linux 13 x86_64"],
     ["Shell", "bash"],
     ["Location", profile.location],
-    ...skills.map((g) => [t(`skills_groups.${g.id}`), g.items.join(", ")]),
   ];
+  const groups = skills.map((g) => [t(`skills_groups.${g.id}`), g.items.join(", ")]);
+
+  const Row = ([k, v]) => (
+    <div key={k} className="sm:flex sm:gap-2">
+      <dt className="inline font-semibold text-term-yellow sm:shrink-0">{k}: </dt>
+      <dd className="inline text-muted">{v}</dd>
+    </div>
+  );
+
+  // Telefonda: logo + tizim ma'lumoti yonma-yon (haqiqiy neofetch kabi), ko'nikmalar pastda.
+  // Kompyuterda: logo chapda, hamma ma'lumot o'ngda bitta ustunda.
   return (
-    <div className="flex flex-col gap-6 md:flex-row md:gap-12">
-      <AsciiLogo />
-      <div className="min-w-0 text-sm md:text-base">
+    <div className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-5 md:items-start md:gap-x-12 md:gap-y-1">
+      <div className="md:row-span-2">
+        <AsciiLogo />
+      </div>
+      <div className="min-w-0 text-[12px] sm:text-sm md:text-base">
         <p>
           <span className="font-semibold text-accent">umedzhan</span>
           <span className="text-muted">@</span>
@@ -49,14 +61,10 @@ export default function Neofetch() {
         <p className="text-muted" aria-hidden="true">
           ───────────────
         </p>
-        <dl className="mt-1 space-y-2 sm:space-y-1">
-          {rows.map(([k, v]) => (
-            <div key={k} className="sm:flex sm:gap-2">
-              <dt className="inline font-semibold text-term-yellow sm:shrink-0">{k}: </dt>
-              <dd className="inline text-muted">{v}</dd>
-            </div>
-          ))}
-        </dl>
+        <dl className="mt-1 space-y-0.5 sm:space-y-1">{system.map(Row)}</dl>
+      </div>
+      <div className="col-span-2 min-w-0 text-[13px] sm:text-sm md:col-span-1 md:col-start-2 md:text-base">
+        <dl className="space-y-2 sm:space-y-1">{groups.map(Row)}</dl>
         <div className="mt-4 flex" aria-hidden="true">
           {palette.map((c) => (
             <span key={c} className="h-4 w-7" style={{ background: c }} />
