@@ -29,6 +29,7 @@
   html {
     background: var(--color-bg);
     color: #fff;
+    color-scheme: dark;
     font-family: var(--font-mono);
     scroll-behavior: smooth;
     scrollbar-color: #4b4a44 var(--color-bg);
