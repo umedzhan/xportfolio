@@ -16,7 +16,8 @@ export default function Activity() {
   const { t } = useTranslation();
   const a = gh.activity;
   if (!a?.weeks?.length) return null;
-  const end = addDays(a.start, a.weeks.length * 7 - 1);
+  const days = a.weeks.reduce((n, w) => n + w.length, 0);
+  const end = addDays(a.start, days - 1);
 
   return (
     <div className="max-w-[760px]">
@@ -40,7 +41,7 @@ export default function Activity() {
       </div>
       <div className="mt-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-xs text-muted">
         <span>
-          {a.start} → {end.slice(0, 10)}
+          {a.start} → {end}
         </span>
         <span className="flex items-center gap-1.5" aria-hidden="true">
           {t("activity.less")}

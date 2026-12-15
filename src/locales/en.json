@@ -316,5 +316,9 @@
       "unknown": "something went wrong — write on Telegram:"
     },
     "comment": "the message goes straight to my Telegram"
+  },
+  "shell": {
+    "hint": "type help and press Enter",
+    "label": "Terminal command"
   }
 }

@@ -316,5 +316,9 @@
       "unknown": "nimadir xato ketdi — Telegram'da yozing:"
     },
     "comment": "xabar to'g'ridan-to'g'ri Telegram'imga keladi"
+  },
+  "shell": {
+    "hint": "help deb yozing va Enter bosing",
+    "label": "Terminal buyrug'i"
   }
 }

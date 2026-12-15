@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import Header from "./Header";
 import Footer from "./Footer";
@@ -7,6 +7,21 @@ import Footer from "./Footer";
 export default function Layout({ children }) {
   const { t } = useTranslation();
   const { pathname, hash } = useLocation();
+  const navigate = useNavigate();
+
+  // Klaviatura: 1–4 sahifalar (matn yozilayotganda ishlamaydi)
+  useEffect(() => {
+    const pages = ["/", "/projects", "/about-me", "/contacts"];
+    const onKey = (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const el = document.activeElement;
+      if (el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable)) return;
+      const i = Number(e.key) - 1;
+      if (i >= 0 && i < pages.length) navigate(pages[i]);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [navigate]);
 
   // Sahifa almashganda tepaga qaytish (#anchor bo'lsa — o'sha joyga)
   useEffect(() => {

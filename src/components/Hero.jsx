@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { Trans, useTranslation } from "react-i18next";
 import { Prompt, Window } from "./Terminal";
+import Shell from "./Shell";
 import { workingOn } from "../data/profile";
 import { projects } from "../data/projects";
 
@@ -91,9 +92,9 @@ export default function Hero() {
                 {t("hero.cta_secondary")} {"->"}
               </Link>
             </div>
-            <Prompt className="term-line" style={line(8)}>
-              <span className="cursor" aria-hidden="true" />
-            </Prompt>
+            <div className="term-line" style={line(8)}>
+              <Shell />
+            </div>
           </div>
 
           <figure
