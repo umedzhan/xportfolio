@@ -292,5 +292,29 @@
       "title": "PHP ва ботҳои Telegram",
       "text": "Аввалин commit — майи 2024. Лоиҳаҳои Laravel ва PHP, ботҳо барои донишҷӯён ва китобхонаи худам барои ботҳои Telegram — telegram-php дар Packagist."
     }
-  ]
+  ],
+  "activity": {
+    "total_one": "дар як соли охир {{count}} саҳм",
+    "total_other": "дар як соли охир {{count}} саҳм",
+    "less": "кам",
+    "more": "бисёр"
+  },
+  "form": {
+    "name_ph": "Номи шумо",
+    "contact_ph": "Telegram @username ё email",
+    "message_ph": "Дар бораи лоиҳа ё саволатон нависед…",
+    "send": "фиристодан",
+    "sending": "фиристода мешавад…",
+    "sent": "паём расид — ба зудӣ ҷавоб медиҳам",
+    "errors": {
+      "not_configured": "форма ҳоло пайваст нашудааст — дар Telegram нависед:",
+      "rate_limited": "паёмҳо зиёданд, баъдтар кӯшиш кунед ё дар Telegram нависед:",
+      "invalid": "ҳамаи майдонҳоро пур кунед.",
+      "too_long": "паём хеле дароз аст.",
+      "network": "хатои шабака — дар Telegram нависед:",
+      "telegram": "расонида нашуд — дар Telegram нависед:",
+      "unknown": "чизе хато шуд — дар Telegram нависед:"
+    },
+    "comment": "паём рост ба Telegram-и ман меояд"
+  }
 }

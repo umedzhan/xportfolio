@@ -292,5 +292,31 @@
       "title": "PHP и Telegram-боты",
       "text": "Первый коммит — май 2024. Проекты на Laravel и PHP, боты для студентов и моя библиотека для Telegram-ботов telegram-php в Packagist."
     }
-  ]
+  ],
+  "activity": {
+    "total_one": "{{count}} вклад за последний год",
+    "total_few": "{{count}} вклада за последний год",
+    "total_many": "{{count}} вкладов за последний год",
+    "total_other": "{{count}} вклада за последний год",
+    "less": "меньше",
+    "more": "больше"
+  },
+  "form": {
+    "name_ph": "Ваше имя",
+    "contact_ph": "Telegram @username или email",
+    "message_ph": "Расскажите о проекте или вопросе…",
+    "send": "отправить",
+    "sending": "отправка…",
+    "sent": "сообщение доставлено — скоро отвечу",
+    "errors": {
+      "not_configured": "форма ещё не подключена — напишите в Telegram:",
+      "rate_limited": "слишком много сообщений, попробуйте позже или напишите в Telegram:",
+      "invalid": "заполните все поля.",
+      "too_long": "сообщение слишком длинное.",
+      "network": "ошибка сети — напишите в Telegram:",
+      "telegram": "не удалось доставить — напишите в Telegram:",
+      "unknown": "что-то пошло не так — напишите в Telegram:"
+    },
+    "comment": "сообщение придёт прямо в мой Telegram"
+  }
 }

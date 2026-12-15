@@ -292,5 +292,29 @@
       "title": "PHP va Telegram botlar",
       "text": "Birinchi commit — 2024-yil may. Laravel va PHP loyihalar, talabalar uchun botlar va Packagist'dagi o'z Telegram bot kutubxonam telegram-php."
     }
-  ]
+  ],
+  "activity": {
+    "total_one": "so'nggi bir yilda {{count}} ta hissa",
+    "total_other": "so'nggi bir yilda {{count}} ta hissa",
+    "less": "kam",
+    "more": "ko'p"
+  },
+  "form": {
+    "name_ph": "Ismingiz",
+    "contact_ph": "Telegram @username yoki email",
+    "message_ph": "Loyihangiz yoki savolingiz haqida yozing…",
+    "send": "yuborish",
+    "sending": "yuborilmoqda…",
+    "sent": "xabar yetkazildi — tez orada javob beraman",
+    "errors": {
+      "not_configured": "forma hali ulanmagan — Telegram'da yozing:",
+      "rate_limited": "xabarlar juda ko'p, keyinroq urinib ko'ring yoki Telegram'da yozing:",
+      "invalid": "barcha maydonlarni to'ldiring.",
+      "too_long": "xabar juda uzun.",
+      "network": "tarmoq xatosi — Telegram'da yozing:",
+      "telegram": "yetkazib bo'lmadi — Telegram'da yozing:",
+      "unknown": "nimadir xato ketdi — Telegram'da yozing:"
+    },
+    "comment": "xabar to'g'ridan-to'g'ri Telegram'imga keladi"
+  }
 }

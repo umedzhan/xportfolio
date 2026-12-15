@@ -292,5 +292,29 @@
       "title": "PHP and Telegram bots",
       "text": "First commit in May 2024. Laravel and PHP projects, bots for university students and my own Telegram bot library telegram-php on Packagist."
     }
-  ]
+  ],
+  "activity": {
+    "total_one": "{{count}} contribution in the last year",
+    "total_other": "{{count}} contributions in the last year",
+    "less": "less",
+    "more": "more"
+  },
+  "form": {
+    "name_ph": "Your name",
+    "contact_ph": "Telegram @username or email",
+    "message_ph": "Tell me about your project or question…",
+    "send": "send",
+    "sending": "sending…",
+    "sent": "message delivered — I'll reply soon",
+    "errors": {
+      "not_configured": "the form isn't connected yet — please write on Telegram:",
+      "rate_limited": "too many messages, try again later or write on Telegram:",
+      "invalid": "please fill in all fields.",
+      "too_long": "the message is too long.",
+      "network": "network error — write on Telegram:",
+      "telegram": "couldn't deliver — write on Telegram:",
+      "unknown": "something went wrong — write on Telegram:"
+    },
+    "comment": "the message goes straight to my Telegram"
+  }
 }

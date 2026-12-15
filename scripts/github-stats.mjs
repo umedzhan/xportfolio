@@ -46,6 +46,35 @@ async function api(path) {
   return JSON.parse(out.replace(/\]\s*\[/g, ","));
 }
 
+/** Oxirgi 1 yillik hissalar kalendari (GraphQL). */
+async function calendar() {
+  const query = `query{user(login:"${USER}"){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}}}}`;
+  let data;
+  if (token) {
+    const res = await fetch("https://api.github.com/graphql", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ query }),
+    });
+    if (!res.ok) throw new Error(`graphql: HTTP ${res.status}`);
+    data = await res.json();
+  } else {
+    const out = execFileSync("gh", ["api", "graphql", "-f", `query=${query}`], {
+      encoding: "utf8",
+      stdio: ["ignore", "pipe", "ignore"],
+      timeout: 60000,
+    });
+    data = JSON.parse(out);
+  }
+  const cal = data.data.user.contributionsCollection.contributionCalendar;
+  return {
+    total: cal.totalContributions,
+    start: cal.weeks[0].contributionDays[0].date,
+    // har hafta — 7 kunlik sonlar (yakshanbadan boshlab); oxirgi hafta to'liq bo'lmasligi mumkin
+    weeks: cal.weeks.map((w) => w.contributionDays.map((d) => d.contributionCount)),
+  };
+}
+
 const floorPlus = (n, step) => (n >= step ? `${Math.floor(n / step) * step}+` : String(n));
 
 try {
@@ -71,10 +100,11 @@ try {
     bots: floorPlus(bots, 5),
     since: String(since),
     workingOn: latest ? ORG_PROJECT[latest.owner.login] : "testai",
+    activity: await calendar(),
     raw: { repos: repos.length, bots },
   };
   fs.writeFileSync(OUT, JSON.stringify(stats, null, 2) + "\n");
-  console.log("github-stats:", JSON.stringify(stats));
+  console.log("github-stats:", JSON.stringify({ ...stats, activity: { total: stats.activity.total, weeks: stats.activity.weeks.length } }));
 } catch (e) {
   console.warn(`github-stats: skipped (${e.message.split("\n")[0]}) — keeping existing file`);
 }
