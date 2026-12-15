@@ -49,7 +49,7 @@ export default function Hero() {
             </Prompt>
           </div>
 
-          <figure className="term-line relative mx-auto w-full max-w-[220px] shrink-0 md:mx-0 md:max-w-[280px]" style={line(3)}>
+          <figure className="term-line relative mx-auto w-full max-w-[340px] shrink-0 sm:max-w-[320px] md:mx-0 md:max-w-[280px]" style={line(3)}>
             <figcaption className="mb-2 text-xs text-muted">┌─ ~/umedjon.webp</figcaption>
             <div className="relative">
               <img
