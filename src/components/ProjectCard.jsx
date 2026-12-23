@@ -1,13 +1,8 @@
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { cases } from "../data/cases";
+import { projectSrcSet } from "../utils/srcset";
 import { Bot, Globe, Lock, Package, Smartphone } from "lucide-react";
-
-/** /images/projects/x.webp uchun 480px variant bilan srcset (boshqa rasmlarga — yo'q). */
-export const projectSrcSet = (src) =>
-  src?.startsWith("/images/projects/")
-    ? `${src.replace(/\.webp$/, "-480.webp")} 480w, ${src.replace(/\.webp$/, "-720.webp")} 720w, ${src} 960w`
-    : undefined;
 
 const categoryIcon = { web: Globe, mobile: Smartphone, bot: Bot, lib: Package };
 

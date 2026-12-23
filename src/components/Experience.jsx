@@ -1,4 +1,5 @@
 import { useTranslation } from "react-i18next";
+import { resumeUrl } from "../data/profile";
 
 /** "git log --graph" ko'rinishidagi tajriba (yangisidan eskisiga). */
 export default function Experience() {
@@ -29,11 +30,11 @@ export default function Experience() {
   );
 }
 
-/** Rezyumeni yuklab olish tugmasi (public/resume.pdf). */
+/** Rezyumeni yuklab olish tugmasi (tanlangan tilda). */
 export function ResumeLink({ className = "" }) {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   return (
-    <a href="/resume.pdf" download="Karayev-Umedjon-CV.pdf" className={`btn inline-flex ${className}`}>
+    <a href={resumeUrl(i18n.resolvedLanguage)} download="Karayev-Umedjon-CV.pdf" className={`btn inline-flex ${className}`}>
       <span className="text-muted">$ wget</span>&nbsp;{t("resume.download")} ↓
     </a>
   );

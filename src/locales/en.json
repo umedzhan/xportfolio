@@ -269,6 +269,61 @@
         "server": "AI advisor server (Claude)",
         "site": "landing page and Android APK download"
       }
+    },
+    "lex": {
+      "tagline": "Contracts, lawyers and an AI legal assistant in one place",
+      "problem": "Farmers and exporters sign deals with foreign buyers without a lawyer at hand and often in a language one side does not read. LEX drafts the contract in Uzbek, English and the buyer's language, carries the negotiation and the signature online, and adds legal services: questions to an AI lawyer, a lawyer catalogue, orders and document templates. The lawyer profiles are still demo data.",
+      "role": "Built alone: the server, the web interface, the AI features, video meetings and the Android app. It grew out of my earlier AgroM Contract AI module.",
+      "highlights": [
+        "Every document is drafted in Uzbek, English and the buyer's language; 13 document types, including export contracts under CISG and Incoterms 2020",
+        "A signature is bound to the SHA-256 hash of that exact version: if the text changes, signatures are cancelled automatically",
+        "A QR code on each document opens a public page that shows signature status and lets anyone compare the hash",
+        "Audio and video meetings over WebRTC: media goes directly between browsers and is not recorded on the server",
+        "AI reviews a contract from your side: score, risks and suggestions that can be applied to the text",
+        "Every change, signature and file is written to an audit log with IP address and time"
+      ],
+      "parts": {
+        "contracts": "drafting, negotiation, versions and signatures",
+        "legal": "AI lawyer, lawyer catalogue, orders and templates",
+        "meetings": "calls, scheduled meetings and AI minutes",
+        "verify": "public signature check by QR code",
+        "android": "native wrapper: camera, files, printing, notifications"
+      }
+    },
+    "voice-agent": {
+      "tagline": "Live voice conversations with an AI agent in the browser",
+      "problem": "A chat window is slow when your hands are busy or you simply prefer to talk. Voice Agent lets a user sign in, choose an agent and speak with it in real time, then come back to the full transcript, history and statistics.",
+      "role": "Built alone: the FastAPI backend, the ElevenLabs integration and the React frontend. The code is open.",
+      "highlights": [
+        "One browser WebSocket is bridged to one ElevenLabs session for the whole call, with audio relayed both ways",
+        "The ElevenLabs key never reaches the browser: every call to the service is made on the server",
+        "Clean architecture: routes, services and repositories are separate layers, and only one service talks to ElevenLabs",
+        "Access and refresh tokens, password hashing and rate limiting",
+        "Strict TypeScript on the frontend; the stack is described in one Docker Compose file"
+      ],
+      "parts": {
+        "backend": "REST and WebSocket API, business logic, transcripts",
+        "session": "bridge between the browser and ElevenLabs",
+        "frontend": "calls, history and dashboard",
+        "db": "users, agents and conversations"
+      }
+    },
+    "tutash-hududlar": {
+      "tagline": "Leasing adjacent land from a map instead of a paper queue",
+      "problem": "To lease a plot next to a building, an entrepreneur has to carry papers between several offices. Here they draw the plot on a map, see the price at once and follow the application through four reviews: cadastre, architecture, tax and final approval. OneID, E-IMZO and Payme/Click are connected as mocks for now.",
+      "role": "Built alone: the API, the geometry checks, the approval workflow and both cabinets. The code is open.",
+      "highlights": [
+        "The drawn polygon is checked with Turf.js against occupied and restricted zones before the application is accepted",
+        "The price is calculated from district, zone, purpose and season coefficients",
+        "Four reviews run strictly in order, each with its own role and access",
+        "If an official changes the drawing, the entrepreneur has to agree to the new version",
+        "After the final approval the contract and its PDF are created automatically"
+      ],
+      "parts": {
+        "backend": "API, geometry checks, pricing and approval workflow",
+        "frontend": "map, entrepreneur cabinet and admin panel",
+        "telegrambot": "Telegram bot of the platform"
+      }
     }
   },
   "experience": [

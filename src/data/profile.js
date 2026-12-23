@@ -32,6 +32,9 @@ export const socials = [
 ];
 
 // npm run stats (yoki build) — scripts/github-stats.mjs GitHub'dan yangilaydi
+/** Tanlangan tildagi rezyume (npm run resume yaratadi). */
+export const resumeUrl = (lang) => (["uz", "tj", "ru"].includes(lang) ? `/resume-${lang}.pdf` : "/resume.pdf");
+
 export const stats = [
   { id: "repos", value: gh.repos },
   { id: "orgs", value: gh.orgs },

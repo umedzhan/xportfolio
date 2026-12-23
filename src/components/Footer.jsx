@@ -1,9 +1,11 @@
 import { useTranslation } from "react-i18next";
 import { profile, socials } from "../data/profile";
+import { promptInstall, useCanInstall } from "../pwa";
 
 /** vim holat qatori uslubidagi footer. */
 export default function Footer() {
   const { t } = useTranslation();
+  const installable = useCanInstall();
   return (
     <footer className="mt-auto border-t border-muted/30">
       <div className="mx-auto max-w-[1100px] px-4 md:px-8 py-6 text-sm">
@@ -40,6 +42,13 @@ export default function Footer() {
                 </a>
               </li>
             ))}
+            {installable && (
+              <li>
+                <button type="button" onClick={promptInstall} className="cursor-pointer hover:text-white">
+                  [install]
+                </button>
+              </li>
+            )}
           </ul>
           <p className="text-muted/80">
             {t("footer.copyright", { year: new Date().getFullYear() })}

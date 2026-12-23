@@ -2,10 +2,12 @@
 //  1. Har bir sahifa uchun dist/<route>/index.html — o'z sarlavhasi, tavsifi va OG rasmi bilan.
 //     Telegram, LinkedIn, X va qidiruv botlari JavaScript'ni ishlatmaydi, faqat shu teglarni o'qiydi.
 //  2. dist/404.html — Vercel noma'lum manzillarga uni 404 holat kodi bilan beradi.
+//  4. dist/sw.js — offline kesh ro'yxati.
 //  3. dist/sitemap.xml — barcha sahifalar va til variantlari (hreflang).
 // Yangi sahifa qo'shsangiz, pages ro'yxatiga ham qo'shing.
 import fs from "node:fs";
 import path from "node:path";
+import { createHash } from "node:crypto";
 import { projects } from "../src/data/projects.js";
 import { cases } from "../src/data/cases.js";
 
@@ -128,4 +130,15 @@ ${pages
 </urlset>
 `;
 fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
+// Service worker: JS/CSS va lotin shriftlari ro'yxatini qo'yamiz, versiya — ro'yxat xeshi
+const assets = fs
+  .readdirSync(path.join(dist, "assets"))
+  .filter((f) => /\.(js|css)$/.test(f) || /-latin-(wght|400|500)-normal-.*\.woff2$/.test(f))
+  .map((f) => `/assets/${f}`);
+const version = createHash("sha256").update(assets.join() + base).digest("hex").slice(0, 10);
+const swPath = path.join(dist, "sw.js");
+fs.writeFileSync(
+  swPath,
+  fs.readFileSync(swPath, "utf8").replace('"__VERSION__"', JSON.stringify(version)).replace("[/* __ASSETS__ */]", JSON.stringify(assets)),
+);
 console.log(`prerendered ${pages.length} pages + 404.html + sitemap.xml`);

@@ -17,7 +17,8 @@ npm run dev      # http://localhost:5173
 npm run build    # stats + vite build + per-page HTML, 404.html, sitemap.xml in dist/
 npm run lint
 npm run stats    # refresh src/data/github-stats.json from GitHub (uses `gh` or GITHUB_TOKEN)
-npm run resume   # regenerate public/resume.pdf (first time: npx playwright install chromium)
+npm run resume   # regenerate public/resume.pdf and resume-{uz,tj,ru}.pdf (first time: npx playwright install chromium)
+npm run og       # draw missing OG images for case studies (npm run og -- <id> redraws one)
 ```
 
 ## Editing content
@@ -39,9 +40,15 @@ Adding a project: add an object to `src/data/projects.js` (`featured: true` show
 `private: true` hides the GitHub button), then add its description to each locale file.
 
 Adding a case study: add the project id to `src/data/cases.js`, the texts under `cases.<id>` in every
-locale, and an OG image `public/images/og-case-<id>.png` (the build fails without it).
+locale, then run `npm run og` (the build fails without the OG image).
 
 The language can be forced with `?lang=en` / `uz` / `tj` / `ru`.
+
+## Offline / installable
+
+`public/sw.js` is a small service worker: pages are network-first (a new deploy shows up at once), assets
+are cached, `/api` and `/_vercel` are never touched. The build fills in its version and file list. When the
+browser offers installation, `[install]` appears in the footer and `install` works in the terminal.
 
 ## Contact form → Telegram
 

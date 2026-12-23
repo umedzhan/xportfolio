@@ -9,6 +9,9 @@ import "@fontsource/fira-sans/500.css";
 import "./index.css";
 import "./i18n.js";
 import App from "./App.jsx";
+import { setupPwa } from "./pwa";
+
+setupPwa();
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>

@@ -269,6 +269,61 @@
         "server": "AI maslahatchi serveri (Claude)",
         "site": "landing sahifa va Android APK yuklab olish"
       }
+    },
+    "lex": {
+      "tagline": "Shartnomalar, yuristlar va AI yuridik yordamchi bir joyda",
+      "problem": "Fermer va eksportchilar chet ellik xaridorlar bilan ko'pincha yuristsiz va tomonlardan biri tushunmaydigan tilda shartnoma tuzadi. LEX shartnomani o'zbek, ingliz va xaridor tilida tuzadi, muzokara va imzolashni onlayn olib boradi hamda yuridik xizmatlarni qo'shadi: AI yuristga savol, yuristlar katalogi, buyurtmalar va hujjat namunalari. Yuristlar profillari hozircha demo ma'lumot.",
+      "role": "Hammasini o'zim qurdim: server, web interfeys, AI funksiyalari, video uchrashuvlar va Android ilova. Loyiha avvalgi AgroM Shartnoma AI modulimdan o'sib chiqqan.",
+      "highlights": [
+        "Har bir hujjat o'zbek, ingliz va xaridor tilida tuziladi; 13 turdagi hujjat, jumladan CISG va Incoterms 2020 bo'yicha eksport shartnomasi",
+        "Imzo hujjatning aynan shu versiyasining SHA-256 xeshiga bog'lanadi: matn o'zgarsa, imzolar avtomatik bekor bo'ladi",
+        "Hujjatdagi QR kod ochiq sahifani ochadi: imzolar holati ko'rinadi va xeshni solishtirish mumkin",
+        "WebRTC orqali audio va video uchrashuvlar: media brauzerlar o'rtasida to'g'ridan-to'g'ri uzatiladi, serverda yozilmaydi",
+        "AI shartnomani sizning tomoningizdan tekshiradi: ball, xatarlar va matnga qo'llash mumkin bo'lgan tavsiyalar",
+        "Har bir o'zgarish, imzo va fayl IP manzil va vaqt bilan audit jurnaliga yoziladi"
+      ],
+      "parts": {
+        "contracts": "hujjat tuzish, muzokara, versiyalar va imzolar",
+        "legal": "AI yurist, yuristlar katalogi, buyurtmalar va namunalar",
+        "meetings": "qo'ng'iroqlar, rejali uchrashuvlar va AI bayonnoma",
+        "verify": "QR kod orqali imzoni ochiq tekshirish",
+        "android": "native qobiq: kamera, fayllar, chop etish, bildirishnomalar"
+      }
+    },
+    "voice-agent": {
+      "tagline": "Brauzerda AI agent bilan jonli ovozli suhbat",
+      "problem": "Qo'l band bo'lganda yoki shunchaki gapirish qulayroq bo'lganda chat oynasi sekin. Voice Agent'da foydalanuvchi tizimga kiradi, agentni tanlaydi va u bilan real vaqtda gaplashadi, keyin to'liq matn, tarix va statistikani ko'radi.",
+      "role": "Hammasini o'zim qurdim: FastAPI backend, ElevenLabs integratsiyasi va React frontend. Kodi ochiq.",
+      "highlights": [
+        "Butun suhbat davomida brauzerning bitta WebSocket ulanishi bitta ElevenLabs sessiyasiga bog'lanadi, ovoz ikki tomonga uzatiladi",
+        "ElevenLabs kaliti brauzerga chiqmaydi: xizmatga barcha so'rovlar serverdan ketadi",
+        "Toza arxitektura: route, servis va repozitoriylar alohida qatlam, ElevenLabs bilan faqat bitta servis gaplashadi",
+        "Access va refresh tokenlar, parolni xeshlash va so'rovlar cheklovi",
+        "Frontendda qat'iy TypeScript; butun stek bitta Docker Compose faylida tasvirlangan"
+      ],
+      "parts": {
+        "backend": "REST va WebSocket API, biznes-mantiq, suhbat matnlari",
+        "session": "brauzer va ElevenLabs orasidagi ko'prik",
+        "frontend": "suhbat, tarix va statistika paneli",
+        "db": "foydalanuvchilar, agentlar va suhbatlar"
+      }
+    },
+    "tutash-hududlar": {
+      "tagline": "Tutash yerni qog'oz navbati emas, xarita orqali ijaraga olish",
+      "problem": "Bino yonidagi yerni ijaraga olish uchun tadbirkor bir nechta idora orasida qog'oz tashiydi. Bu yerda u hududni xaritada chizadi, narxini darhol ko'radi va arizasini to'rt bosqichda kuzatadi: kadastr, arxitektura, soliq va yakuniy tasdiq. OneID, E-IMZO va Payme/Click hozircha mock rejimida ulangan.",
+      "role": "Hammasini o'zim qurdim: API, geometriya tekshiruvi, tasdiqlash jarayoni va ikkala kabinet. Kodi ochiq.",
+      "highlights": [
+        "Chizilgan poligon ariza qabul qilinishidan oldin Turf.js yordamida band va taqiqlangan hududlar bilan solishtiriladi",
+        "Narx tuman, zona, maqsad va mavsum koeffitsiyentlaridan hisoblanadi",
+        "To'rt bosqich qat'iy ketma-ketlikda o'tadi, har birining o'z roli va ruxsati bor",
+        "Mas'ul xodim chizmani o'zgartirsa, yangi variantga tadbirkorning roziligi kerak",
+        "Yakuniy tasdiqdan keyin shartnoma va uning PDF'i avtomatik yaratiladi"
+      ],
+      "parts": {
+        "backend": "API, geometriya tekshiruvi, narx va tasdiqlash jarayoni",
+        "frontend": "xarita, tadbirkor kabineti va admin panel",
+        "telegrambot": "platformaning Telegram boti"
+      }
     }
   },
   "experience": [

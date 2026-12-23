@@ -5,7 +5,7 @@ import { cases, caseIds } from "../data/cases";
 import { projects } from "../data/projects";
 import { usePageTitle } from "../hooks/usePageTitle";
 import NotFound from "./404";
-import { projectSrcSet } from "../components/ProjectCard";
+import { projectSrcSet } from "../utils/srcset";
 
 /** Batafsil loyiha sahifasi: README, tree, NOTES va stack — terminal buyruqlari ko'rinishida. */
 export default function ProjectCase() {

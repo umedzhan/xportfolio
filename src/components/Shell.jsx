@@ -2,10 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Prompt } from "./Terminal";
-import { profile, socials, stats, workingOn } from "../data/profile";
+import { profile, socials, stats, workingOn, resumeUrl } from "../data/profile";
 import { projects } from "../data/projects";
 import { cases } from "../data/cases";
 import { languages } from "../i18n";
+import { canInstall, promptInstall } from "../pwa";
 
 const PAGES = { "~": "/", projects: "/projects", "about-me": "/about-me", contacts: "/contacts" };
 const COMMANDS = [
@@ -18,6 +19,7 @@ const COMMANDS = [
   "neofetch",
   "lang",
   "resume",
+  "install",
   "github",
   "telegram",
   "linkedin",
@@ -86,6 +88,7 @@ export default function Shell() {
               ["whoami · neofetch", "who I am · my skills"],
               ["lang <code>", languages.map((l) => l.code).join(" · ")],
               ["resume", "download my CV (PDF)"],
+              ["install", "install this site as an app"],
               ["github · telegram · linkedin", "open my profiles"],
               ["date · uname -a · history · clear", ""],
             ].map(([c, d]) => (
@@ -167,11 +170,17 @@ export default function Shell() {
       case "resume":
       case "wget": {
         const a = document.createElement("a");
-        a.href = "/resume.pdf";
+        a.href = resumeUrl(i18n.resolvedLanguage);
         a.download = "Karayev-Umedjon-CV.pdf";
         a.click();
         return <Out className="text-muted">resume.pdf … 100% ✓</Out>;
       }
+      case "install":
+        if (canInstall()) {
+          promptInstall();
+          return <Out className="text-muted">installing umedzhan-portfolio …</Out>;
+        }
+        return <Out className="text-muted">already installed, or use the browser menu: Install app</Out>;
       case "github":
       case "telegram":
       case "linkedin":

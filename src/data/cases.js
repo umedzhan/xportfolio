@@ -71,6 +71,36 @@ export const cases = {
       { id: "site", name: "1zumda.github.io", stack: "HTML · APK download" },
     ],
   },
+  lex: {
+    team: "solo",
+    period: "2026",
+    parts: [
+      { id: "contracts", name: "contracts", stack: "Node.js · Express · SQLite · Claude API" },
+      { id: "legal", name: "legal", stack: "Node.js · Claude API" },
+      { id: "meetings", name: "meetings", stack: "WebRTC · WebSocket" },
+      { id: "verify", name: "/verify/:token", stack: "SHA-256 · QR" },
+      { id: "android", name: "android/", stack: "Kotlin" },
+    ],
+  },
+  "voice-agent": {
+    team: "solo",
+    period: "2026",
+    parts: [
+      { id: "backend", name: "backend/", stack: "Python 3.13 · FastAPI · Pydantic" },
+      { id: "session", name: "ConversationSessionManager", stack: "WebSocket · ElevenLabs" },
+      { id: "frontend", name: "frontend/", stack: "React 19 · TypeScript · Zustand" },
+      { id: "db", name: "mongo", stack: "MongoDB · Motor" },
+    ],
+  },
+  "tutash-hududlar": {
+    team: "solo",
+    period: "2026",
+    parts: [
+      { id: "backend", name: "backend/", stack: "Express · MongoDB · Turf.js · PDFKit" },
+      { id: "frontend", name: "frontend/", stack: "React 19 · TypeScript · Leaflet" },
+      { id: "telegrambot", name: "telegrambot/", stack: "Telegram Bot API" },
+    ],
+  },
 };
 
 export const caseIds = Object.keys(cases);
