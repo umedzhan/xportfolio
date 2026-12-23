@@ -47,7 +47,7 @@ export const cases = {
       { id: "web", name: "medcampus-web", stack: "React · Vite · Tailwind · TanStack Query" },
       { id: "api", name: "medcampus-api", stack: "Node.js · Hono · Supabase Postgres · SSE" },
       { id: "mobile", name: "medcampus-mobile", stack: "Expo · React Native" },
-      { id: "shared", name: "@medcampus1/shared", stack: "TypeScript · GitHub Packages" },
+      { id: "shared", name: "@medcampusapp/shared", stack: "TypeScript · GitHub Packages" },
       { id: "worker", name: "worker", stack: "Node.js · AI generation jobs" },
     ],
   },

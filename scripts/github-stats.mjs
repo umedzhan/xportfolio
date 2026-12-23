@@ -13,13 +13,13 @@ import { execFileSync } from "node:child_process";
 const OUT = new URL("../src/data/github-stats.json", import.meta.url);
 const USER = "umedzhan";
 // Faqat o'z tashkilotlari. numeric-mode foydalanuvchiniki emas — qo'shilmaydi.
-const ORGS = ["agrom24", "apteka360", "uyimgo", "MedCampus1", "1ZUMDA", "TestAI-Assistent"];
+const ORGS = ["agrom24", "apteka360", "uyimgo", "MedCampusApp", "1ZUMDA", "TestAI-Assistent"];
 // Tashkilot -> loyiha id (src/data/projects.js), "hozir ishlayapman" uchun.
 const ORG_PROJECT = {
   agrom24: "agrom24",
   apteka360: "apteka360",
   uyimgo: "uyimgo",
-  MedCampus1: "medcampus",
+  MedCampusApp: "medcampus",
   "1ZUMDA": "1zumda",
   "TestAI-Assistent": "testai",
 };

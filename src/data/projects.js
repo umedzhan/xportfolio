@@ -59,7 +59,7 @@ export const projects = [
   {
     id: "medcampus",
     title: "MedCampus",
-    org: "MedCampus1",
+    org: "MedCampusApp",
     category: "web",
     featured: true,
     private: true,
