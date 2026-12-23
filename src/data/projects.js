@@ -1,6 +1,6 @@
 // Loyiha matnlari (tavsif) src/locales/*.json ichida "projects_data.<id>" kalitida turadi.
 // category: web | mobile | bot | lib
-// featured: true bo'lsa bosh sahifada ko'rinadi
+// featured: true bo'lsa rezyumega kiradi; bosh sahifadagilar — pastdagi homeProjects ro'yxati
 // private: true bo'lsa GitHub havolasi ko'rsatilmaydi (kod yopiq)
 // org: GitHub tashkiloti nomi (kartochkada @org bo'lib chiqadi)
 
@@ -275,4 +275,10 @@ export const projects = [
   },
 ];
 
-export const featuredProjects = projects.filter((p) => p.featured);
+const pick = (ids) => ids.map((id) => projects.find((p) => p.id === id));
+
+/** Bosh sahifa: ikkita asosiy loyiha katta, qolgani ixcham kartochkada. */
+export const homeProjects = {
+  large: pick(["agrom24", "apteka360"]),
+  compact: pick(["uyimgo", "medcampus", "testai", "1zumda"]),
+};

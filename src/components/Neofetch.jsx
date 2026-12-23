@@ -29,12 +29,14 @@ function AsciiLogo() {
 
 const palette = ["#3e3d37", "#e06c75", "#98c379", "#e5c07b", "#61afef", "#c678dd", "#56b6c2", "#abb2bf"];
 
-export default function Neofetch() {
+/** children berilsa (bosh sahifa) — to'liq ko'nikmalar o'rnida qisqa stek va shu matn chiqadi. */
+export default function Neofetch({ children }) {
   const { t } = useTranslation();
   const system = [
     ["OS", "Debian GNU/Linux 13 x86_64"],
     ["Shell", "bash"],
     ["Location", profile.location],
+    ...(children ? [["Stack", "TypeScript, React, Node.js, FastAPI, Flutter, Kotlin, PostgreSQL"]] : []),
   ];
   const groups = skills.map((g) => [t(`skills_groups.${g.id}`), g.items.join(", ")]);
 
@@ -64,8 +66,8 @@ export default function Neofetch() {
         <dl className="mt-1 space-y-0.5 sm:space-y-1">{system.map(Row)}</dl>
       </div>
       <div className="col-span-2 min-w-0 text-[13px] sm:text-sm md:col-span-1 md:col-start-2 md:text-base">
-        <dl className="space-y-2 sm:space-y-1">{groups.map(Row)}</dl>
-        <div className="mt-4 flex" aria-hidden="true">
+        {children ?? <dl className="space-y-2 sm:space-y-1">{groups.map(Row)}</dl>}
+        <div className={children ? "hidden" : "mt-4 flex"} aria-hidden="true">
           {palette.map((c) => (
             <span key={c} className="h-4 w-7" style={{ background: c }} />
           ))}

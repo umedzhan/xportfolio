@@ -1,7 +1,8 @@
 import { useSearchParams } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { PageTitle, Prompt } from "../components/Terminal";
-import { ProjectGrid } from "../components/ProjectCard";
+import { ProjectGrid, ProjectRow } from "../components/ProjectCard";
+import { cases } from "../data/cases";
 import { categories, projects } from "../data/projects";
 import { usePageTitle } from "../hooks/usePageTitle";
 
@@ -11,6 +12,8 @@ export default function Projects() {
   const [params, setParams] = useSearchParams();
   const active = categories.includes(params.get("type")) ? params.get("type") : "all";
   const list = active === "all" ? projects : projects.filter((p) => p.category === active);
+  const main = list.filter((p) => cases[p.id]);
+  const rest = list.filter((p) => !cases[p.id]);
   const count = (c) => (c === "all" ? projects.length : projects.filter((p) => p.category === c).length);
 
   return (
@@ -42,7 +45,19 @@ export default function Projects() {
       <p className="mb-6 text-sm text-muted">total {list.length}</p>
 
       {list.length ? (
-        <ProjectGrid projects={list} headingLevel={2} eagerCount={3} />
+        <>
+          {main.length > 0 && <ProjectGrid projects={main} headingLevel={2} eagerCount={3} />}
+          {rest.length > 0 && (
+            <>
+              {main.length > 0 && <Prompt path="~/projects" cmd="ls -l ./more" compact className="mt-14 text-sm" />}
+              <ul className="mt-2 border-t border-muted/25">
+                {rest.map((p) => (
+                  <ProjectRow key={p.id} project={p} />
+                ))}
+              </ul>
+            </>
+          )}
+        </>
       ) : (
         <p className="text-muted">{t("projects_page.empty")}</p>
       )}
