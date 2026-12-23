@@ -13,7 +13,7 @@ import { cases } from "../src/data/cases.js";
 
 const SITE = "https://umedzhan.vercel.app";
 const NAME = "Karayev Umedjon";
-const V = "v=6";
+const V = "v=7";
 const dist = path.resolve("dist");
 const en = JSON.parse(fs.readFileSync("src/locales/en.json", "utf8"));
 const base = fs.readFileSync(path.join(dist, "index.html"), "utf8");
@@ -135,7 +135,15 @@ const assets = fs
   .readdirSync(path.join(dist, "assets"))
   .filter((f) => /\.(js|css)$/.test(f) || /-latin(-ext)?-(wght|400|500)-normal-.*\.woff2$/.test(f))
   .map((f) => `/assets/${f}`);
-const version = createHash("sha256").update(assets.join() + base).digest("hex").slice(0, 10);
+// Rasmlar nomida xesh yo'q, shuning uchun ularning mazmuni ham versiyaga kiradi: rasm almashsa, kesh yangilanadi
+const hash = createHash("sha256").update(assets.join() + base);
+for (const dir of ["images", "icons"]) {
+  for (const f of fs.readdirSync(path.join(dist, dir), { recursive: true }).sort()) {
+    const file = path.join(dist, dir, f);
+    if (fs.statSync(file).isFile()) hash.update(f).update(fs.readFileSync(file));
+  }
+}
+const version = hash.digest("hex").slice(0, 10);
 const swPath = path.join(dist, "sw.js");
 fs.writeFileSync(
   swPath,
