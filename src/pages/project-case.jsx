@@ -58,6 +58,11 @@ function CaseView({ project, data }) {
               {project.links.live.replace(/^https?:\/\//, "")} ↗
             </a>
           )}
+          {project.links.github && (
+            <a href={project.links.github} target="_blank" rel="noopener noreferrer" className="btn">
+              {t("project.github")} ↗
+            </a>
+          )}
           <Link to="/projects" className="btn-ghost">
             cd .. <span className="text-muted"># {t("case_ui.back")}</span>
           </Link>
