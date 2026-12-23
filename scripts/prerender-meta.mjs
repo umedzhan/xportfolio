@@ -130,10 +130,10 @@ ${pages
 </urlset>
 `;
 fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
-// Service worker: JS/CSS va lotin shriftlari ro'yxatini qo'yamiz, versiya — ro'yxat xeshi
+// Service worker: JS/CSS va lotin (ş, ğ uchun latin-ext ham) shriftlari ro'yxatini qo'yamiz, versiya — ro'yxat xeshi
 const assets = fs
   .readdirSync(path.join(dist, "assets"))
-  .filter((f) => /\.(js|css)$/.test(f) || /-latin-(wght|400|500)-normal-.*\.woff2$/.test(f))
+  .filter((f) => /\.(js|css)$/.test(f) || /-latin(-ext)?-(wght|400|500)-normal-.*\.woff2$/.test(f))
   .map((f) => `/assets/${f}`);
 const version = createHash("sha256").update(assets.join() + base).digest("hex").slice(0, 10);
 const swPath = path.join(dist, "sw.js");

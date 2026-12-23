@@ -2,33 +2,33 @@
   "name": "Karayev Umedjon",
   "last_name": "Karayev",
   "nav": {
-    "home": "bosh-sahifa",
-    "work": "ishlarim",
+    "home": "boş-sahifa",
+    "work": "işlarim",
     "about": "men-haqimda",
     "contacts": "aloqa",
-    "menu_open": "Menyuni ochish",
-    "menu_close": "Menyuni yopish",
+    "menu_open": "Menyuni oçiş",
+    "menu_close": "Menyuni yopiş",
     "language": "Til",
-    "skip": "Asosiy qismga o'tish"
+    "skip": "Asosiy qismga ötiş"
   },
   "meta": {
-    "description": "Karayev Umedjon — Termizlik full-stack va mobil dasturchi. Veb-platformalar, Telegram botlar va Android ilovalar."
+    "description": "Karayev Umedjon — Termizlik full-stack va mobil dasturçi. Veb-platformalar, Telegram botlar va Android ilovalar."
   },
   "hero": {
-    "title": "Karayev Umedjon — <accent>full-stack</accent> va <accent>mobil</accent> dasturchi",
-    "intro": "Veb-platformalar, Telegram botlar va Android ilovalar yarataman — ma'lumotlar bazasi va API'dan tortib interfeysning oxirgi pikseligacha.",
-    "cta": "Bog'lanish!!",
-    "cta_secondary": "Ishlarim",
-    "working_on": "Hozir ustida ishlayapman: <b>{{project}}</b>",
+    "title": "Karayev Umedjon — <accent>full-stack</accent> va <accent>mobil</accent> dasturçi",
+    "intro": "Veb-platformalar, Telegram botlar va Android ilovalar yarataman — ma'lumotlar bazasi va API'dan tortib interfeysning oxirgi pikseligaça.",
+    "cta": "Boğlaniş!!",
+    "cta_secondary": "Işlarim",
+    "working_on": "Hozir ustida işlayapman: <b>{{project}}</b>",
     "photo_alt": "Karayev Umedjon surati"
   },
   "quote": {
-    "text": "Gap arzon. Kodni ko‘rsat.",
+    "text": "Gap arzon. Kodni körsat.",
     "author": "Linus Torvalds"
   },
   "sections": {
     "projects": "loyihalar",
-    "skills": "ko'nikmalar",
+    "skills": "könikmalar",
     "about": "men-haqimda",
     "contacts": "aloqa",
     "fun_facts": "qiziqarli-faktlar",
@@ -38,50 +38,50 @@
   },
   "projects_page": {
     "subtitle": "Men yaratgan narsalar — veb, mobil, botlar va kutubxonalar",
-    "empty": "Bu bo'limda hozircha loyiha yo'q.",
+    "empty": "Bu bölimda hozirça loyiha yöq.",
     "more": "hammasi ({{count}})"
   },
   "categories": {
-    "all": "barchasi",
+    "all": "barçasi",
     "web": "veb",
     "mobile": "mobil",
     "bot": "botlar",
     "lib": "kutubxonalar"
   },
   "project": {
-    "live": "Ochish",
+    "live": "Oçiş",
     "github": "GitHub",
     "private": "yopiq kod",
-    "open_bot": "Botni ochish",
+    "open_bot": "Botni oçiş",
     "view_all": "Hammasi",
     "case": "Batafsil"
   },
   "projects_data": {
-    "voice-agent": "Real vaqtli AI ovozli agent platformasi: foydalanuvchi brauzerda WebSocket orqali ElevenLabs agenti bilan gaplashadi, transkript, tarix va analitika saqlanadi. Clean architecture'dagi FastAPI backend, React 19 + TypeScript frontend, Docker.",
-    "tutash-hududlar": "Tutash hududlarni ijaraga berishni raqamlashtiruvchi platforma: tadbirkor xaritada poligon chizadi, geometriya taqiqlangan hududlar bilan tekshiriladi, narx avtomatik hisoblanadi, ariza 4 bosqichli davlat organlari tasdig'idan o'tib PDF shartnoma yaratiladi.",
-    "devora": "Dasturchilar uchun portfolio va ijtimoiy tarmoq (Flutter + Supabase): kod bloklari ranglangan postlar, GitHub'dan import qilinadigan loyihalar, chat, vakansiyalar, realtime push bildirishnomalar va moderatsiya. 4 til.",
-    "messa": "Android uchun norasmiy Telegram mijozi: Kotlin, Jetpack Compose, Material 3 Expressive va TDLib, fonda ulanish va bildirishnomalar bilan.",
-    "sinamo-bot": "Kino, serial va animelar uchun Telegram bot: kod va inline qidiruv (lotin/kirill), serial qismlari, baholash, ko'rish ro'yxatlari, yangi qism haqida xabarnoma va statistika hamda xabar tarqatishli to'liq admin panel.",
-    "agrom-ecommerce": "Qishloq xo'jaligi mahsulotlari uchun e-commerce platforma: JWT autentifikatsiyali REST API, mahsulotlar, buyurtmalar va rasm yuklash (Node.js, Express, MongoDB) hamda React do'kon qismi.",
-    "promptory": "ChatGPT, Claude, Gemini va Midjourney uchun tayyor promptlar ilovasi: kategoriyalar, to'ldiriladigan o'zgaruvchilar, qidiruv, internetsiz sevimlilar.",
-    "hemis-bot": "HEMIS universitet axborot tizimi bilan ishlaydigan talabalar uchun Telegram bot (aiogram 3, PostgreSQL).",
-    "zakhme": "Musiqa Telegram boti: qo'shiqlarni to'g'ridan-to'g'ri chatda qidirish va yuklab olish.",
-    "roadquiz": "PHP'da yozilgan Telegram test boti: MySQL, inline klaviaturalar va callback so'rovlar.",
-    "telegram-php": "Telegram botlar yaratish uchun o'zim yozgan yengil PHP kutubxona, Packagist'da: composer require umedzhan/telegram-php.",
-    "landing-agrom24": "AgroM qishloq xo'jaligi savdosi va eksporti platformasining landing sahifasi.",
-    "yellow-portfolio": "Sariq uslubdagi portfolio sayt shabloni.",
-    "multilang-app": "React'da i18next bilan ko'p tilli interfeys qilishni ko'rsatuvchi namunaviy ilova.",
-    "agrom24": "agrom24.uz ortidagi qishloq xo'jaligi ekotizimi: dehqon bozori, mahalliy bozor, B2B eksport marketpleysi, yuridik xizmatlar, bojxona vositalari, Agronom AI va Telegram bot — barchasi bitta Agrom24 ID hisobida. React frontend va Node.js API'lardan tortib o'z serverimizdagi PostgreSQL, Nginx va PM2 gacha hammasini o'zim quraman va yuritaman.",
-    "apteka360": "Dorixona tarmoqlari uchun boshqaruv tizimi: FOM bilan solishtiriladigan kassa yopilishi, xarajatlar, P&L, HR, tasdiqlar va filiallarni AI kameralar orqali kuzatish. Bitta API web panel, native Android ilova (Kotlin + Compose), Windows/Linux uchun Tauri desktop ilova, Telegram bot va Mini App hamda filialdagi kameralar uchun Edge serverga xizmat qiladi.",
-    "uyimgo": "Termiz dehqon bozoridan uyga oziq-ovqat yetkazib berish: mijoz buyurtma beradi, sotuvchi rastasini boshqaradi, admin kuryer biriktiradi. WebSocket orqali jonli yangilanadigan FastAPI backend, React veb-ilova, Capacitor Android ilova va fonda GPS yuboradigan, eng yaqin kuryerga buyurtma taklif qiladigan Expo kuryer ilovasi.",
-    "lex": "Yuridik xizmatlar platformasi: O'zbekiston qonunchiligi bo'yicha AI yurist, yuristlar katalogi va video uchrashuvli buyurtmalar, hujjat namunalari hamda SHA-256 xeshiga bog'langan elektron imzo va QR orqali ochiq tekshiruvli ko'p tilli shartnomalar. AgroM Shartnoma AI modulimdan o'sib chiqqan.",
-    "medcampus": "Tibbiyot talabalari uchun ta'lim platformasi: kurslar, gapfill darslar va testlar, takrorlash (SRS), klinik kalkulyatorlar va oqimli AI repetitor. Admin PDF'dan AI yordamida modul, test va kartochkalar yaratadi, ular 3 tilga tarjima qilinadi. Supabase Postgres ustida Hono API, React veb va Expo mobil ilova.",
-    "1zumda": "Chet elda ishlovchilar uchun moliyaviy ilova: oylik bir marta kiritiladi va oila, ota-ona, shaxsiy xarajat va jamg'armaga taqsimlanadi, uydagi kommunal to'lov va soliqlar ham kuzatiladi. PIN qulf, uz/ru/en va faqat jamlangan raqamlarni ko'radigan AI moliyaviy maslahatchi. Demo — haqiqiy pul o'tkazilmaydi.",
-    "testai": "Shaxslar, talabalar va universitetlar uchun AI test generatori: test yaratish, mashq qilish va natijani kuzatish. Android, iOS va veb uchun bitta Expo kod bazasi; Neon Postgres ustida Express + Prisma API, Gemini va fon vazifalari, Vercel'da.",
-    "agronom-ai": "Fermerlar uchun shaxsiy AI agronom: ekin, tuproq, ob-havo va dala ma'lumotlarini tahlil qilib, o'z vaqtida tavsiyalar beradi.",
-    "agrom24-export": "Qishloq xo'jaligi mahsulotlari uchun xalqaro B2B marketpleys: USD narxlar, Incoterms, HS kodlar, sertifikatlar, istalgan davlat manzili, escrow / akkreditiv to'lov oqimlari va yetkazish bosqichlari. O'zbek, ingliz va rus tillarida.",
-    "agrom24-customs": "Eksport hujjatlari va bojxona platformasi: eksport hujjatlar to'plamini (ZIP) tayyorlaydi, TIF TN kodini matn, rasm va ovoz orqali qidiradi, CBU kursi bilan boj kalkulyatori, import invoyslari, omborlar, rollar, 2FA va audit jurnali.",
-    "agrom24-bot": "SMS o'rnini bosadigan Telegram bot: Agrom24 kirish kodlarini faqat raqamning tasdiqlangan egasiga yuboradi va butun bozorni Telegram'ga olib kiradi — ko'rish, buyurtma, sotish va bir martalik havola bilan saytga kirish."
+    "voice-agent": "Real vaqtli AI ovozli agent platformasi: foydalanuvçi brauzerda WebSocket orqali ElevenLabs agenti bilan gaplaşadi, transkript, tarix va analitika saqlanadi. Clean architecture'dagi FastAPI backend, React 19 + TypeScript frontend, Docker.",
+    "tutash-hududlar": "Tutaş hududlarni ijaraga berişni raqamlaştiruvçi platforma: tadbirkor xaritada poligon çizadi, geometriya taqiqlangan hududlar bilan tekşiriladi, narx avtomatik hisoblanadi, ariza 4 bosqiçli davlat organlari tasdiğidan ötib PDF şartnoma yaratiladi.",
+    "devora": "Dasturçilar uçun portfolio va ijtimoiy tarmoq (Flutter + Supabase): kod bloklari ranglangan postlar, GitHub'dan import qilinadigan loyihalar, çat, vakansiyalar, realtime push bildirişnomalar va moderatsiya. 4 til.",
+    "messa": "Android uçun norasmiy Telegram mijozi: Kotlin, Jetpack Compose, Material 3 Expressive va TDLib, fonda ulaniş va bildirişnomalar bilan.",
+    "sinamo-bot": "Kino, serial va animelar uçun Telegram bot: kod va inline qidiruv (lotin/kirill), serial qismlari, baholaş, köriş röyxatlari, yangi qism haqida xabarnoma va statistika hamda xabar tarqatişli töliq admin panel.",
+    "agrom-ecommerce": "Qişloq xöjaligi mahsulotlari uçun e-commerce platforma: JWT autentifikatsiyali REST API, mahsulotlar, buyurtmalar va rasm yuklaş (Node.js, Express, MongoDB) hamda React dökon qismi.",
+    "promptory": "ChatGPT, Claude, Gemini va Midjourney uçun tayyor promptlar ilovasi: kategoriyalar, töldiriladigan özgaruvçilar, qidiruv, internetsiz sevimlilar.",
+    "hemis-bot": "HEMIS universitet axborot tizimi bilan işlaydigan talabalar uçun Telegram bot (aiogram 3, PostgreSQL).",
+    "zakhme": "Musiqa Telegram boti: qöşiqlarni töğridan-töğri çatda qidiriş va yuklab oliş.",
+    "roadquiz": "PHP'da yozilgan Telegram test boti: MySQL, inline klaviaturalar va callback sörovlar.",
+    "telegram-php": "Telegram botlar yaratiş uçun özim yozgan yengil PHP kutubxona, Packagist'da: composer require umedzhan/telegram-php.",
+    "landing-agrom24": "AgroM qişloq xöjaligi savdosi va eksporti platformasining landing sahifasi.",
+    "yellow-portfolio": "Sariq uslubdagi portfolio sayt şabloni.",
+    "multilang-app": "React'da i18next bilan köp tilli interfeys qilişni körsatuvçi namunaviy ilova.",
+    "agrom24": "agrom24.uz ortidagi qişloq xöjaligi ekotizimi: dehqon bozori, mahalliy bozor, B2B eksport marketpleysi, yuridik xizmatlar, bojxona vositalari, Agronom AI va Telegram bot — barçasi bitta Agrom24 ID hisobida. React frontend va Node.js API'lardan tortib öz serverimizdagi PostgreSQL, Nginx va PM2 gaça hammasini özim quraman va yuritaman.",
+    "apteka360": "Dorixona tarmoqlari uçun boşqaruv tizimi: FOM bilan soliştiriladigan kassa yopilişi, xarajatlar, P&L, HR, tasdiqlar va filiallarni AI kameralar orqali kuzatiş. Bitta API web panel, native Android ilova (Kotlin + Compose), Windows/Linux uçun Tauri desktop ilova, Telegram bot va Mini App hamda filialdagi kameralar uçun Edge serverga xizmat qiladi.",
+    "uyimgo": "Termiz dehqon bozoridan uyga oziq-ovqat yetkazib beriş: mijoz buyurtma beradi, sotuvçi rastasini boşqaradi, admin kuryer biriktiradi. WebSocket orqali jonli yangilanadigan FastAPI backend, React veb-ilova, Capacitor Android ilova va fonda GPS yuboradigan, eng yaqin kuryerga buyurtma taklif qiladigan Expo kuryer ilovasi.",
+    "lex": "Yuridik xizmatlar platformasi: Özbekiston qonunçiligi böyiça AI yurist, yuristlar katalogi va video uçraşuvli buyurtmalar, hujjat namunalari hamda SHA-256 xeşiga boğlangan elektron imzo va QR orqali oçiq tekşiruvli köp tilli şartnomalar. AgroM Shartnoma AI modulimdan ösib çiqqan.",
+    "medcampus": "Tibbiyot talabalari uçun ta'lim platformasi: kurslar, gapfill darslar va testlar, takrorlaş (SRS), klinik kalkulyatorlar va oqimli AI repetitor. Admin PDF'dan AI yordamida modul, test va kartoçkalar yaratadi, ular 3 tilga tarjima qilinadi. Supabase Postgres ustida Hono API, React veb va Expo mobil ilova.",
+    "1zumda": "Çet elda işlovçilar uçun moliyaviy ilova: oylik bir marta kiritiladi va oila, ota-ona, şaxsiy xarajat va jamğarmaga taqsimlanadi, uydagi kommunal tölov va soliqlar ham kuzatiladi. PIN qulf, uz/ru/en va faqat jamlangan raqamlarni köradigan AI moliyaviy maslahatçi. Demo — haqiqiy pul ötkazilmaydi.",
+    "testai": "Şaxslar, talabalar va universitetlar uçun AI test generatori: test yaratiş, maşq qiliş va natijani kuzatiş. Android, iOS va veb uçun bitta Expo kod bazasi; Neon Postgres ustida Express + Prisma API, Gemini va fon vazifalari, Vercel'da.",
+    "agronom-ai": "Fermerlar uçun şaxsiy AI agronom: ekin, tuproq, ob-havo va dala ma'lumotlarini tahlil qilib, öz vaqtida tavsiyalar beradi.",
+    "agrom24-export": "Qişloq xöjaligi mahsulotlari uçun xalqaro B2B marketpleys: USD narxlar, Incoterms, HS kodlar, sertifikatlar, istalgan davlat manzili, escrow / akkreditiv tölov oqimlari va yetkaziş bosqiçlari. Özbek, ingliz va rus tillarida.",
+    "agrom24-customs": "Eksport hujjatlari va bojxona platformasi: eksport hujjatlar töplamini (ZIP) tayyorlaydi, TIF TN kodini matn, rasm va ovoz orqali qidiradi, CBU kursi bilan boj kalkulyatori, import invoyslari, omborlar, rollar, 2FA va audit jurnali.",
+    "agrom24-bot": "SMS örnini bosadigan Telegram bot: Agrom24 kiriş kodlarini faqat raqamning tasdiqlangan egasiga yuboradi va butun bozorni Telegram'ga olib kiradi — köriş, buyurtma, sotiş va bir martalik havola bilan saytga kiriş."
   },
   "skills_groups": {
     "languages": "Tillar",
@@ -95,154 +95,154 @@
   "about": {
     "subtitle": "Men kimman",
     "hello": "Salom, men Umedjonman!",
-    "p1": "Men Termizda yashovchi full-stack dasturchiman. PHP va Telegram botlardan boshlaganman, bugun esa to'liq mahsulotlar yarataman: Laravel, Node.js va FastAPI backendlar, React + TypeScript frontendlar hamda Flutter va Kotlin'da native Android ilovalar.",
-    "p2": "Men production'da ishlayotgan mahsulotlari bor oltita GitHub tashkilotini boshqaraman: AgroM24 qishloq xo'jaligi ekotizimi, dorixona tarmoqlari uchun Apteka 360, Uyim Go yetkazib berish xizmati, MedCampus, 1ZUMDA va TestAI. Chalkash real jarayonni oddiy va tez vositaga aylantirish, kerakli joyda unga AI (Claude, Gemini, OpenAI) ulash menga yoqadi.",
+    "p1": "Men Termizda yaşovçi full-stack dasturçiman. PHP va Telegram botlardan boşlaganman, bugun esa töliq mahsulotlar yarataman: Laravel, Node.js va FastAPI backendlar, React + TypeScript frontendlar hamda Flutter va Kotlin'da native Android ilovalar.",
+    "p2": "Men production'da işlayotgan mahsulotlari bor oltita GitHub taşkilotini boşqaraman: AgroM24 qişloq xöjaligi ekotizimi, dorixona tarmoqlari uçun Apteka 360, Uyim Go yetkazib beriş xizmati, MedCampus, 1ZUMDA va TestAI. Çalkaş real jarayonni oddiy va tez vositaga aylantiriş, kerakli joyda unga AI (Claude, Gemini, OpenAI) ulaş menga yoqadi.",
     "read_more": "Batafsil"
   },
   "stats": {
     "repos": "GitHub'dagi repozitoriylar",
-    "bots": "ishga tushirilgan Telegram botlar",
+    "bots": "işga tuşirilgan Telegram botlar",
     "since": "yildan beri GitHub’da",
-    "orgs": "men boshqaradigan GitHub tashkilotlari"
+    "orgs": "men boşqaradigan GitHub taşkilotlari"
   },
   "fun_facts": [
-    "Commitlarimning 37% i yarim tundan tonggi 6 gacha qilingan — eng samarali soatim 01:00",
-    "Tungi kodlashning yoqilg‘isi — energetik",
-    "Eng kuchli kunlarim — payshanba va juma, dam olish kunlari dam olaman",
+    "Commitlarimning 37% i yarim tundan tonggi 6 gaça qilingan — eng samarali soatim 01:00",
+    "Tungi kodlaşning yoqilğisi — energetik",
+    "Eng kuçli kunlarim — payşanba va juma, dam oliş kunlari dam olaman",
     "Rekordim: bir kunda GitHub’da 77 ta hissa",
-    "Birinchi commitim 2024-yil 22-mayda bo‘lgan",
-    "Commit xabarlarimda eng ko‘p ishlatadigan so‘zim — \"update\"",
-    "Tojik va o‘zbek tillarida gaplashaman, ozroq inglizcha ham bilaman — shuning uchun sayt bir necha tilda",
-    "Telegram botlar uchun o‘z PHP kutubxonamni yozganman, README’si esa tojik tilida"
+    "Birinçi commitim 2024-yil 22-mayda bölgan",
+    "Commit xabarlarimda eng köp işlatadigan sözim — \"update\"",
+    "Tojik va özbek tillarida gaplaşaman, ozroq inglizça ham bilaman — şuning uçun sayt bir neça tilda",
+    "Telegram botlar uçun öz PHP kutubxonamni yozganman, README’si esa tojik tilida"
   ],
   "contacts": {
-    "subtitle": "Birga ishlaymiz",
-    "text": "Frilans loyihalar va doimiy ish takliflariga ochiqman. Loyihangiz, savolingiz bo'lsa yoki shunchaki salom demoqchi bo'lsangiz — bemalol yozing.",
-    "message_me": "Shu yerga yozing",
-    "copy": "Emailni nusxalash",
+    "subtitle": "Birga işlaymiz",
+    "text": "Frilans loyihalar va doimiy iş takliflariga oçiqman. Loyihangiz, savolingiz bölsa yoki şunçaki salom demoqçi bölsangiz — bemalol yozing.",
+    "message_me": "Şu yerga yozing",
+    "copy": "Emailni nusxalaş",
     "copied": "Nusxalandi!",
-    "status": "ishga ochiq"
+    "status": "işga oçiq"
   },
   "footer": {
-    "role": "Full-stack va mobil dasturchi",
+    "role": "Full-stack va mobil dasturçi",
     "media": "Media",
     "copyright": "© {{year}} Karayev Umedjon"
   },
   "not_found": {
-    "title": "Bunday fayl yoki papka yo‘q",
-    "back": "Bosh sahifaga qaytish"
+    "title": "Bunday fayl yoki papka yöq",
+    "back": "Boş sahifaga qaytiş"
   },
   "resume": {
     "download": "Rezyume (PDF)"
   },
   "case_ui": {
-    "back": "loyihalarga qaytish",
+    "back": "loyihalarga qaytiş",
     "next": "keyingi loyiha",
-    "readme": "bu nima va nima uchun",
+    "readme": "bu nima va nima uçun",
     "role": "mening rolim",
     "tree": "qanday qurilgan",
     "highlights": "texnik tafsilotlar",
     "stack": "texnologiyalar",
     "team": {
-      "solo": "yolg'iz — arxitektura, kod va serverlar",
-      "lead": "jamoa yetakchisi · backend va web panel"
+      "solo": "yolğiz — arxitektura, kod va serverlar",
+      "lead": "jamoa yetakçisi · backend va web panel"
     },
     "period": "davr"
   },
   "cases": {
     "agrom24": {
-      "tagline": "Butun qishloq xo'jaligi ekotizimi uchun bitta hisob",
-      "problem": "Fermerlar, xaridorlar, eksportchilar va yuristlar alohida vositalar, telefon qo'ng'iroqlari va qog'oz bilan ishlardi. AgroM24 butun zanjirni bir joyga yig'adi: dehqon bozori, mahalliy bozor, B2B eksport marketpleysi, bojxona hujjatlari, yuridik xizmatlar va AI agronom — hammasi bitta Agrom24 ID hisobi orqali.",
-      "role": "Butun ekotizimni o'zim yolg'iz loyihalab qurdim: barcha frontend va API'lar, ma'lumotlar bazalari, Telegram bot va production server.",
+      "tagline": "Butun qişloq xöjaligi ekotizimi uçun bitta hisob",
+      "problem": "Fermerlar, xaridorlar, eksportçilar va yuristlar alohida vositalar, telefon qönğiroqlari va qoğoz bilan işlardi. AgroM24 butun zanjirni bir joyga yiğadi: dehqon bozori, mahalliy bozor, B2B eksport marketpleysi, bojxona hujjatlari, yuridik xizmatlar va AI agronom — hammasi bitta Agrom24 ID hisobi orqali.",
+      "role": "Butun ekotizimni özim yolğiz loyihalab qurdim: barça frontend va API'lar, ma'lumotlar bazalari, Telegram bot va production server.",
       "highlights": [
-        "Yagona kirish: bitta Agrom24 ID hisobi barcha subdomenlarda ishlaydi",
-        "Telegram bot pullik SMS o'rnini bosadi: kirish kodini faqat telefon raqamining tasdiqlangan egasiga yuboradi",
-        "Bozorni MongoDB'dan PostgreSQL'ga ikki marta ishga tushmaydigan bir martalik migratsiya bilan ko'chirdim",
-        "Adminlar sayt matnlari va tarjimalarini o'zlari tahrirlaydi: yangi matnlar koddan avtomatik yig'iladi",
-        "Bitta frontend build bir nechta domenga xizmat qiladi va bosh sahifani hostga qarab tanlaydi",
-        "O'z serverimiz: Nginx, PM2, PostgreSQL, har deploy'dan oldin web papkaning zaxira nusxasi"
+        "Yagona kiriş: bitta Agrom24 ID hisobi barça subdomenlarda işlaydi",
+        "Telegram bot pullik SMS örnini bosadi: kiriş kodini faqat telefon raqamining tasdiqlangan egasiga yuboradi",
+        "Bozorni MongoDB'dan PostgreSQL'ga ikki marta işga tuşmaydigan bir martalik migratsiya bilan köçirdim",
+        "Adminlar sayt matnlari va tarjimalarini özlari tahrirlaydi: yangi matnlar koddan avtomatik yiğiladi",
+        "Bitta frontend build bir neçta domenga xizmat qiladi va boş sahifani hostga qarab tanlaydi",
+        "Öz serverimiz: Nginx, PM2, PostgreSQL, har deploy'dan oldin web papkaning zaxira nusxasi"
       ],
       "parts": {
-        "id": "asosiy sayt va Agrom24 ID — barcha xizmatlar uchun umumiy hisob",
-        "market": "savat, buyurtmalar va admin panelli qishloq xo'jaligi bozori",
+        "id": "asosiy sayt va Agrom24 ID — barça xizmatlar uçun umumiy hisob",
+        "market": "savat, buyurtmalar va admin panelli qişloq xöjaligi bozori",
         "export": "xalqaro B2B marketpleys: Incoterms, HS kodlar, sertifikatlar",
-        "customs": "eksport hujjatlari to'plami, HS kod qidiruvi, boj kalkulyatori",
-        "lex": "AI yurist, yuristlar katalogi, QR bilan tekshiriladigan e-imzoli shartnomalar",
-        "agronom": "Agronom AI — fermerlar uchun shaxsiy AI agronom",
-        "bot": "kirish kodlari va butun bozor Telegram ichida",
+        "customs": "eksport hujjatlari töplami, HS kod qidiruvi, boj kalkulyatori",
+        "lex": "AI yurist, yuristlar katalogi, QR bilan tekşiriladigan e-imzoli şartnomalar",
+        "agronom": "Agronom AI — fermerlar uçun şaxsiy AI agronom",
+        "bot": "kiriş kodlari va butun bozor Telegram içida",
         "ops": "server xaritasi, deploy skriptlari va migratsiyalar"
       }
     },
     "apteka360": {
-      "tagline": "Dorixona tarmog'ini bitta paneldan boshqarish",
-      "problem": "Dorixona egalari kassa, xarajat va xodimlarni har bir filialda alohida, telefon va jadvallar orqali tekshirardi. Apteka 360 hammasini birlashtiradi: fiskal ma'lumotlar bilan solishtiriladigan kunlik kassa yopilishi, xarajatlar va P&L, HR va oylik, tasdiqlar hamda har bir filialni AI yordamida kamera orqali kuzatish.",
-      "role": "Loyihani boshqaraman, backend API va web panelni yozaman; native Android ilova va filial Edge serveri jamoa bilan birga qurilgan.",
+      "tagline": "Dorixona tarmoğini bitta paneldan boşqariş",
+      "problem": "Dorixona egalari kassa, xarajat va xodimlarni har bir filialda alohida, telefon va jadvallar orqali tekşirardi. Apteka 360 hammasini birlaştiradi: fiskal ma'lumotlar bilan soliştiriladigan kunlik kassa yopilişi, xarajatlar va P&L, HR va oylik, tasdiqlar hamda har bir filialni AI yordamida kamera orqali kuzatiş.",
+      "role": "Loyihani boşqaraman, backend API va web panelni yozaman; native Android ilova va filial Edge serveri jamoa bilan birga qurilgan.",
       "highlights": [
         "Bitta API web panel, native Android ilova, Tauri desktop ilova, Telegram bot va Mini App'ga xizmat qiladi",
-        "Rolga asoslangan ruxsatlar: desktop va Android'da bir xil jadval, auditorlar faqat o'qiy oladi",
-        "Har bir buyruq Idempotency-Key bilan yuboriladi; token yangilash navbatda — ikki refresh bir-biriga xalaqit bermaydi",
-        "10 mln so'mdan katta tasdiqlar telefonda biometrik tasdiqni talab qiladi",
-        "Filial Edge serveri bitta buyruq bilan o'rnatiladi, kameralarni H.264 ga o'tkazadi va har 30 soniyada o'zini tekshiradi",
-        "Repolarda maxfiy kalit yo'q: filial kaliti login'dan keyin olinadi va cheklangan huquq bilan saqlanadi"
+        "Rolga asoslangan ruxsatlar: desktop va Android'da bir xil jadval, auditorlar faqat öqiy oladi",
+        "Har bir buyruq Idempotency-Key bilan yuboriladi; token yangilaş navbatda — ikki refresh bir-biriga xalaqit bermaydi",
+        "10 mln sömdan katta tasdiqlar telefonda biometrik tasdiqni talab qiladi",
+        "Filial Edge serveri bitta buyruq bilan örnatiladi, kameralarni H.264 ga ötkazadi va har 30 soniyada özini tekşiradi",
+        "Repolarda maxfiy kalit yöq: filial kaliti login'dan keyin olinadi va çeklangan huquq bilan saqlanadi"
       ],
       "parts": {
         "api": "REST API: filiallar, kassa, HR, tasdiqlar, kameralar, hisobotlar",
-        "web": "egalar, mudirlar, HR va auditorlar uchun web panel",
-        "mobile": "native Android ilova — barcha 36 bo'lim, WebView'siz",
-        "desktop": "Windows va Linux uchun desktop ilova",
-        "bot": "Telegram'da bildirishnomalar, tasdiqlar va Mini App",
+        "web": "egalar, mudirlar, HR va auditorlar uçun web panel",
+        "mobile": "native Android ilova — barça 36 bölim, WebView'siz",
+        "desktop": "Windows va Linux uçun desktop ilova",
+        "bot": "Telegram'da bildirişnomalar, tasdiqlar va Mini App",
         "edge": "filialdagi server: kameralar, ovoz, tunnel va Edge-AI"
       }
     },
     "uyimgo": {
-      "tagline": "Termiz bozoridan uyingizgacha",
-      "problem": "Termiz dehqon bozorlarida onlayn buyurtma yo'q edi. Uyim Go'da xaridorlar bozor rastalaridan oziq-ovqat buyuradi, sotuvchilar o'z rastasini boshqaradi, admin kuryer biriktiradi, kuryerlar esa jonli GPS bilan yetkazib beradi.",
-      "role": "Hammasini o'zim yolg'iz qurdim: FastAPI backend, React web ilova, Android ilova, kuryer ilovasi, Telegram bot va server.",
+      "tagline": "Termiz bozoridan uyingizgaça",
+      "problem": "Termiz dehqon bozorlarida onlayn buyurtma yöq edi. Uyim Go'da xaridorlar bozor rastalaridan oziq-ovqat buyuradi, sotuvçilar öz rastasini boşqaradi, admin kuryer biriktiradi, kuryerlar esa jonli GPS bilan yetkazib beradi.",
+      "role": "Hammasini özim yolğiz qurdim: FastAPI backend, React web ilova, Android ilova, kuryer ilovasi, Telegram bot va server.",
       "highlights": [
-        "Ro'yxatdan o'tish faqat Telegram bot tasdiqlagan telefon raqami bilan: bot kontaktni faqat egasidan qabul qiladi — SMS xarajati yo'q",
-        "Kodlar 10 daqiqa yashaydi, faqat HMAC ko'rinishida saqlanadi, 5 ta urinish beriladi va raqam hamda IP bo'yicha cheklangan",
-        "Telegram Mini App'ga kirish Telegram initData imzosini tekshirish orqali — parolsiz",
-        "Yetkazib berish faqat xaridordagi 4 xonali kod yoki QR bilan tasdiqlanadi",
-        "Buyurtma holati WebSocket orqali jonli yangilanadi; bot har bir bosqichda xaridorga yozadi va buyurtma jarayonini to'xtatmaydi",
-        "Google Play talablariga mos: ilova ichida hisobni o'chirish va ikki tildagi maxfiylik siyosati"
+        "Röyxatdan ötiş faqat Telegram bot tasdiqlagan telefon raqami bilan: bot kontaktni faqat egasidan qabul qiladi — SMS xarajati yöq",
+        "Kodlar 10 daqiqa yaşaydi, faqat HMAC körinişida saqlanadi, 5 ta uriniş beriladi va raqam hamda IP böyiça çeklangan",
+        "Telegram Mini App'ga kiriş Telegram initData imzosini tekşiriş orqali — parolsiz",
+        "Yetkazib beriş faqat xaridordagi 4 xonali kod yoki QR bilan tasdiqlanadi",
+        "Buyurtma holati WebSocket orqali jonli yangilanadi; bot har bir bosqiçda xaridorga yozadi va buyurtma jarayonini töxtatmaydi",
+        "Google Play talablariga mos: ilova içida hisobni öçiriş va ikki tildagi maxfiylik siyosati"
       ],
       "parts": {
-        "web": "xaridorlar, sotuvchilar va adminlar uchun web ilova",
-        "api": "atomik fayl saqlashli REST + WebSocket backend",
-        "android": "o'sha web koddan qurilgan Android ilova",
+        "web": "xaridorlar, sotuvçilar va adminlar uçun web ilova",
+        "api": "atomik fayl saqlaşli REST + WebSocket backend",
+        "android": "öşa web koddan qurilgan Android ilova",
         "courier": "fonda GPS yuboradigan kuryer ilovasi",
-        "bot": "telefonni tasdiqlash, buyurtma xabarlari va Mini App"
+        "bot": "telefonni tasdiqlaş, buyurtma xabarlari va Mini App"
       }
     },
     "medcampus": {
-      "tagline": "AI repetitor va interval takrorlash bilan tibbiy ta'lim",
-      "problem": "Tibbiyot talabalari qalin PDF'lar va tarqoq konspektlardan o'qiydi, imtihongacha ko'pini unutadi. MedCampus bu materialni qisqa darslarga, bo'sh joyni to'ldirish mashqlari va testlarga aylantiradi, xatolarni takrorlash kartochkasi qilib qaytaradi, klinik kalkulyatorlar va darsning o'zidan javob beradigan AI repetitor qo'shadi.",
-      "role": "Hammasini o'zim qurdim: API, web ilova, mobil ilova va ularning umumiy paketi.",
+      "tagline": "AI repetitor va interval takrorlaş bilan tibbiy ta'lim",
+      "problem": "Tibbiyot talabalari qalin PDF'lar va tarqoq konspektlardan öqiydi, imtihongaça köpini unutadi. MedCampus bu materialni qisqa darslarga, böş joyni töldiriş maşqlari va testlarga aylantiradi, xatolarni takrorlaş kartoçkasi qilib qaytaradi, klinik kalkulyatorlar va darsning özidan javob beradigan AI repetitor qöşadi.",
+      "role": "Hammasini özim qurdim: API, web ilova, mobil ilova va ularning umumiy paketi.",
       "highlights": [
-        "AI kontent jarayoni: PDF yoki matn modul, darslar, testlar va kartochkalarga aylanadi, 3 tilga tarjima qilinadi va qoralama sifatida admin tasdig'ini kutadi",
-        "AI repetitor javobni SSE orqali oqim bilan beradi, joriy dars matniga tayanadi, tarifga qarab cheklangan",
-        "Noto'g'ri javob avtomatik ravishda interval takrorlash kartochkasiga aylanadi",
+        "AI kontent jarayoni: PDF yoki matn modul, darslar, testlar va kartoçkalarga aylanadi, 3 tilga tarjima qilinadi va qoralama sifatida admin tasdiğini kutadi",
+        "AI repetitor javobni SSE orqali oqim bilan beradi, joriy dars matniga tayanadi, tarifga qarab çeklangan",
+        "Notöğri javob avtomatik ravişda interval takrorlaş kartoçkasiga aylanadi",
         "Web va mobil ilova bitta umumiy TypeScript paketidan foydalanadi (tiplar, API client, SRS, gapfill, kalkulyatorlar, i18n) — GitHub Packages'da",
-        "Uzoq AI generatsiyalar serverless funksiyalarning 300 soniyalik chegarasidan tashqarida, alohida worker'da ishlaydi",
-        "Docker'siz lokal baza: npm orqali o'rnatiladigan embedded Postgres, migratsiyalar va demo ma'lumotlar bilan"
+        "Uzoq AI generatsiyalar serverless funksiyalarning 300 soniyalik çegarasidan taşqarida, alohida worker'da işlaydi",
+        "Docker'siz lokal baza: npm orqali örnatiladigan embedded Postgres, migratsiyalar va demo ma'lumotlar bilan"
       ],
       "parts": {
-        "web": "web ilova: katalog, darslar, takrorlash, kalkulyatorlar, tariflar, admin panel",
-        "api": "REST API, javob tekshirish, SRS, AI repetitor va kontent generatsiyasi",
-        "mobile": "yo'lda o'qish uchun mobil ilova",
-        "shared": "web va mobil uchun umumiy mantiq va tiplar",
-        "worker": "uzoq AI vazifalari uchun fon worker"
+        "web": "web ilova: katalog, darslar, takrorlaş, kalkulyatorlar, tariflar, admin panel",
+        "api": "REST API, javob tekşiriş, SRS, AI repetitor va kontent generatsiyasi",
+        "mobile": "yölda öqiş uçun mobil ilova",
+        "shared": "web va mobil uçun umumiy mantiq va tiplar",
+        "worker": "uzoq AI vazifalari uçun fon worker"
       }
     },
     "testai": {
-      "tagline": "AI tuzadigan testlar — odamlar, talabalar va universitetlar uchun",
-      "problem": "O'qituvchi va talabalar testlarni qo'lda yozishga soatlab vaqt sarflaydi. TestAI mavzu yoki matndan test tuzadi, uni yechib mashq qilish va natijalarni kuzatib borish imkonini beradi — telefonda, planshetda yoki brauzerda.",
-      "role": "Hammasini o'zim qurdim: uch platformali Expo ilova va AI generatsiyali API.",
+      "tagline": "AI tuzadigan testlar — odamlar, talabalar va universitetlar uçun",
+      "problem": "Öqituvçi va talabalar testlarni qölda yozişga soatlab vaqt sarflaydi. TestAI mavzu yoki matndan test tuzadi, uni yeçib maşq qiliş va natijalarni kuzatib boriş imkonini beradi — telefonda, planşetda yoki brauzerda.",
+      "role": "Hammasini özim qurdim: uç platformali Expo ilova va AI generatsiyali API.",
       "highlights": [
-        "Bitta Expo kod bazasi Android, iOS va web uchun chiqadi",
-        "Test generatsiyasi fon vazifalarida ishlaydi — serverless so'rov AI'ni kutmaydi va vaqt tugab qolmaydi",
+        "Bitta Expo kod bazasi Android, iOS va web uçun çiqadi",
+        "Test generatsiyasi fon vazifalarida işlaydi — serverless sörov AI'ni kutmaydi va vaqt tugab qolmaydi",
         "Savollarni Gemini tuzadi; API testlar va natijalarni Prisma orqali Postgres'da saqlaydi",
-        "Alohida matn servisi o'zbek lotin alifbosini to'g'ri qayta ishlaydi",
+        "Alohida matn servisi özbek lotin alifbosini töğri qayta işlaydi",
         "Web va API Vercel'da; Android build'lar GitHub Releases'da APK sifatida"
       ],
       "parts": {
@@ -253,74 +253,74 @@
       }
     },
     "1zumda": {
-      "tagline": "Chet elda ishlovchilar uchun oylikni taqsimlash ilovasi",
-      "problem": "Chet elda ishlaydiganlar har oy uyga pul yuboradi va uning qayerga ketayotganini kuzatib bo'lmaydi. 1ZUMDA'da oylik bir marta kiritiladi va oila, ota-ona, shaxsiy xarajat va jamg'armaga taqsimlanadi; \"Uyim\" bo'limi uydagi kommunal to'lovlar va soliqlarni kuzatadi, qarz bo'lsa qizil rangda ogohlantiradi. Bu MVP demo: bank, kurslar va komissiyalar simulyatsiya, haqiqiy pul o'tkazilmaydi.",
-      "role": "Hammasini o'zim qurdim: mobil ilova, testlangan biznes-mantiq, AI maslahatchi serveri va landing sahifa.",
+      "tagline": "Çet elda işlovçilar uçun oylikni taqsimlaş ilovasi",
+      "problem": "Çet elda işlaydiganlar har oy uyga pul yuboradi va uning qayerga ketayotganini kuzatib bölmaydi. 1ZUMDA'da oylik bir marta kiritiladi va oila, ota-ona, şaxsiy xarajat va jamğarmaga taqsimlanadi; \"Uyim\" bölimi uydagi kommunal tölovlar va soliqlarni kuzatadi, qarz bölsa qizil rangda ogohlantiradi. Bu MVP demo: bank, kurslar va komissiyalar simulyatsiya, haqiqiy pul ötkazilmaydi.",
+      "role": "Hammasini özim qurdim: mobil ilova, testlangan biznes-mantiq, AI maslahatçi serveri va landing sahifa.",
       "highlights": [
-        "Taqsimot, komissiya va tahlil mantig'i alohida qatlamda, unit testlar va tip tekshiruvi bilan",
-        "Ilova fondan qaytganda 4 xonali PIN so'raladi; u faqat tuzlangan SHA-256 xesh ko'rinishida xavfsiz xotirada saqlanadi",
-        "AI moliyaviy maslahatchi faqat jamlangan raqamlarni oladi — karta raqami, ism va hisob raqamlari yuborilmaydi; Claude API kaliti faqat serverda",
-        "Maslahatchi serveri har bir IP uchun daqiqasiga 12 va kuniga 150 so'rov bilan cheklaydi, xabar hajmini ham cheklaydi",
-        "Uch til: o'zbek, rus va ingliz"
+        "Taqsimot, komissiya va tahlil mantiği alohida qatlamda, unit testlar va tip tekşiruvi bilan",
+        "Ilova fondan qaytganda 4 xonali PIN söraladi; u faqat tuzlangan SHA-256 xeş körinişida xavfsiz xotirada saqlanadi",
+        "AI moliyaviy maslahatçi faqat jamlangan raqamlarni oladi — karta raqami, ism va hisob raqamlari yuborilmaydi; Claude API kaliti faqat serverda",
+        "Maslahatçi serveri har bir IP uçun daqiqasiga 12 va kuniga 150 sörov bilan çeklaydi, xabar hajmini ham çeklaydi",
+        "Uç til: özbek, rus va ingliz"
       ],
       "parts": {
-        "app": "mobil ilova: taqsimot, jamg'arma, Uyim, sozlamalar",
-        "domain": "testlangan taqsimot, komissiya va tahlil mantig'i",
-        "server": "AI maslahatchi serveri (Claude)",
-        "site": "landing sahifa va Android APK yuklab olish"
+        "app": "mobil ilova: taqsimot, jamğarma, Uyim, sozlamalar",
+        "domain": "testlangan taqsimot, komissiya va tahlil mantiği",
+        "server": "AI maslahatçi serveri (Claude)",
+        "site": "landing sahifa va Android APK yuklab oliş"
       }
     },
     "lex": {
-      "tagline": "Shartnomalar, yuristlar va AI yuridik yordamchi bir joyda",
-      "problem": "Fermer va eksportchilar chet ellik xaridorlar bilan ko'pincha yuristsiz va tomonlardan biri tushunmaydigan tilda shartnoma tuzadi. LEX shartnomani o'zbek, ingliz va xaridor tilida tuzadi, muzokara va imzolashni onlayn olib boradi hamda yuridik xizmatlarni qo'shadi: AI yuristga savol, yuristlar katalogi, buyurtmalar va hujjat namunalari. Yuristlar profillari hozircha demo ma'lumot.",
-      "role": "Hammasini o'zim qurdim: server, web interfeys, AI funksiyalari, video uchrashuvlar va Android ilova. Loyiha avvalgi AgroM Shartnoma AI modulimdan o'sib chiqqan.",
+      "tagline": "Şartnomalar, yuristlar va AI yuridik yordamçi bir joyda",
+      "problem": "Fermer va eksportçilar çet ellik xaridorlar bilan köpinça yuristsiz va tomonlardan biri tuşunmaydigan tilda şartnoma tuzadi. LEX şartnomani özbek, ingliz va xaridor tilida tuzadi, muzokara va imzolaşni onlayn olib boradi hamda yuridik xizmatlarni qöşadi: AI yuristga savol, yuristlar katalogi, buyurtmalar va hujjat namunalari. Yuristlar profillari hozirça demo ma'lumot.",
+      "role": "Hammasini özim qurdim: server, web interfeys, AI funksiyalari, video uçraşuvlar va Android ilova. Loyiha avvalgi AgroM Shartnoma AI modulimdan ösib çiqqan.",
       "highlights": [
-        "Har bir hujjat o'zbek, ingliz va xaridor tilida tuziladi; 13 turdagi hujjat, jumladan CISG va Incoterms 2020 bo'yicha eksport shartnomasi",
-        "Imzo hujjatning aynan shu versiyasining SHA-256 xeshiga bog'lanadi: matn o'zgarsa, imzolar avtomatik bekor bo'ladi",
-        "Hujjatdagi QR kod ochiq sahifani ochadi: imzolar holati ko'rinadi va xeshni solishtirish mumkin",
-        "WebRTC orqali audio va video uchrashuvlar: media brauzerlar o'rtasida to'g'ridan-to'g'ri uzatiladi, serverda yozilmaydi",
-        "AI shartnomani sizning tomoningizdan tekshiradi: ball, xatarlar va matnga qo'llash mumkin bo'lgan tavsiyalar",
-        "Har bir o'zgarish, imzo va fayl IP manzil va vaqt bilan audit jurnaliga yoziladi"
+        "Har bir hujjat özbek, ingliz va xaridor tilida tuziladi; 13 turdagi hujjat, jumladan CISG va Incoterms 2020 böyiça eksport şartnomasi",
+        "Imzo hujjatning aynan şu versiyasining SHA-256 xeşiga boğlanadi: matn özgarsa, imzolar avtomatik bekor böladi",
+        "Hujjatdagi QR kod oçiq sahifani oçadi: imzolar holati körinadi va xeşni soliştiriş mumkin",
+        "WebRTC orqali audio va video uçraşuvlar: media brauzerlar örtasida töğridan-töğri uzatiladi, serverda yozilmaydi",
+        "AI şartnomani sizning tomoningizdan tekşiradi: ball, xatarlar va matnga qöllaş mumkin bölgan tavsiyalar",
+        "Har bir özgariş, imzo va fayl IP manzil va vaqt bilan audit jurnaliga yoziladi"
       ],
       "parts": {
-        "contracts": "hujjat tuzish, muzokara, versiyalar va imzolar",
+        "contracts": "hujjat tuziş, muzokara, versiyalar va imzolar",
         "legal": "AI yurist, yuristlar katalogi, buyurtmalar va namunalar",
-        "meetings": "qo'ng'iroqlar, rejali uchrashuvlar va AI bayonnoma",
-        "verify": "QR kod orqali imzoni ochiq tekshirish",
-        "android": "native qobiq: kamera, fayllar, chop etish, bildirishnomalar"
+        "meetings": "qönğiroqlar, rejali uçraşuvlar va AI bayonnoma",
+        "verify": "QR kod orqali imzoni oçiq tekşiriş",
+        "android": "native qobiq: kamera, fayllar, çop etiş, bildirişnomalar"
       }
     },
     "voice-agent": {
       "tagline": "Brauzerda AI agent bilan jonli ovozli suhbat",
-      "problem": "Qo'l band bo'lganda yoki shunchaki gapirish qulayroq bo'lganda chat oynasi sekin. Voice Agent'da foydalanuvchi tizimga kiradi, agentni tanlaydi va u bilan real vaqtda gaplashadi, keyin to'liq matn, tarix va statistikani ko'radi.",
-      "role": "Hammasini o'zim qurdim: FastAPI backend, ElevenLabs integratsiyasi va React frontend. Kodi ochiq.",
+      "problem": "Qöl band bölganda yoki şunçaki gapiriş qulayroq bölganda çat oynasi sekin. Voice Agent'da foydalanuvçi tizimga kiradi, agentni tanlaydi va u bilan real vaqtda gaplaşadi, keyin töliq matn, tarix va statistikani köradi.",
+      "role": "Hammasini özim qurdim: FastAPI backend, ElevenLabs integratsiyasi va React frontend. Kodi oçiq.",
       "highlights": [
-        "Butun suhbat davomida brauzerning bitta WebSocket ulanishi bitta ElevenLabs sessiyasiga bog'lanadi, ovoz ikki tomonga uzatiladi",
-        "ElevenLabs kaliti brauzerga chiqmaydi: xizmatga barcha so'rovlar serverdan ketadi",
-        "Toza arxitektura: route, servis va repozitoriylar alohida qatlam, ElevenLabs bilan faqat bitta servis gaplashadi",
-        "Access va refresh tokenlar, parolni xeshlash va so'rovlar cheklovi",
+        "Butun suhbat davomida brauzerning bitta WebSocket ulanişi bitta ElevenLabs sessiyasiga boğlanadi, ovoz ikki tomonga uzatiladi",
+        "ElevenLabs kaliti brauzerga çiqmaydi: xizmatga barça sörovlar serverdan ketadi",
+        "Toza arxitektura: route, servis va repozitoriylar alohida qatlam, ElevenLabs bilan faqat bitta servis gaplaşadi",
+        "Access va refresh tokenlar, parolni xeşlaş va sörovlar çeklovi",
         "Frontendda qat'iy TypeScript; butun stek bitta Docker Compose faylida tasvirlangan"
       ],
       "parts": {
         "backend": "REST va WebSocket API, biznes-mantiq, suhbat matnlari",
-        "session": "brauzer va ElevenLabs orasidagi ko'prik",
+        "session": "brauzer va ElevenLabs orasidagi köprik",
         "frontend": "suhbat, tarix va statistika paneli",
-        "db": "foydalanuvchilar, agentlar va suhbatlar"
+        "db": "foydalanuvçilar, agentlar va suhbatlar"
       }
     },
     "tutash-hududlar": {
-      "tagline": "Tutash yerni qog'oz navbati emas, xarita orqali ijaraga olish",
-      "problem": "Bino yonidagi yerni ijaraga olish uchun tadbirkor bir nechta idora orasida qog'oz tashiydi. Bu yerda u hududni xaritada chizadi, narxini darhol ko'radi va arizasini to'rt bosqichda kuzatadi: kadastr, arxitektura, soliq va yakuniy tasdiq. OneID, E-IMZO va Payme/Click hozircha mock rejimida ulangan.",
-      "role": "Hammasini o'zim qurdim: API, geometriya tekshiruvi, tasdiqlash jarayoni va ikkala kabinet. Kodi ochiq.",
+      "tagline": "Tutaş yerni qoğoz navbati emas, xarita orqali ijaraga oliş",
+      "problem": "Bino yonidagi yerni ijaraga oliş uçun tadbirkor bir neçta idora orasida qoğoz taşiydi. Bu yerda u hududni xaritada çizadi, narxini darhol köradi va arizasini tört bosqiçda kuzatadi: kadastr, arxitektura, soliq va yakuniy tasdiq. OneID, E-IMZO va Payme/Click hozirça mock rejimida ulangan.",
+      "role": "Hammasini özim qurdim: API, geometriya tekşiruvi, tasdiqlaş jarayoni va ikkala kabinet. Kodi oçiq.",
       "highlights": [
-        "Chizilgan poligon ariza qabul qilinishidan oldin Turf.js yordamida band va taqiqlangan hududlar bilan solishtiriladi",
+        "Çizilgan poligon ariza qabul qilinişidan oldin Turf.js yordamida band va taqiqlangan hududlar bilan soliştiriladi",
         "Narx tuman, zona, maqsad va mavsum koeffitsiyentlaridan hisoblanadi",
-        "To'rt bosqich qat'iy ketma-ketlikda o'tadi, har birining o'z roli va ruxsati bor",
-        "Mas'ul xodim chizmani o'zgartirsa, yangi variantga tadbirkorning roziligi kerak",
-        "Yakuniy tasdiqdan keyin shartnoma va uning PDF'i avtomatik yaratiladi"
+        "Tört bosqiç qat'iy ketma-ketlikda ötadi, har birining öz roli va ruxsati bor",
+        "Mas'ul xodim çizmani özgartirsa, yangi variantga tadbirkorning roziligi kerak",
+        "Yakuniy tasdiqdan keyin şartnoma va uning PDF'i avtomatik yaratiladi"
       ],
       "parts": {
-        "backend": "API, geometriya tekshiruvi, narx va tasdiqlash jarayoni",
+        "backend": "API, geometriya tekşiruvi, narx va tasdiqlaş jarayoni",
         "frontend": "xarita, tadbirkor kabineti va admin panel",
         "telegrambot": "platformaning Telegram boti"
       }
@@ -330,50 +330,50 @@
     {
       "period": "2026 · kuz",
       "title": "Production'dagi mahsulotlar",
-      "text": "Oltita GitHub tashkilotini ochdim va boshqaraman. AgroM24 ekotizimi va Uyim Go'ni ishga tushirdim, Apteka 360 jamoasini boshqaraman, MedCampus, 1ZUMDA va TestAI'ni boshladim. Flutter va Kotlin'da native ilovalar: Devora, Messa, Promptory."
+      "text": "Oltita GitHub taşkilotini oçdim va boşqaraman. AgroM24 ekotizimi va Uyim Go'ni işga tuşirdim, Apteka 360 jamoasini boşqaraman, MedCampus, 1ZUMDA va TestAI'ni boşladim. Flutter va Kotlin'da native ilovalar: Devora, Messa, Promptory."
     },
     {
       "period": "2026 · bahor–yoz",
       "title": "AI va xaritalar",
-      "text": "Voice Agent — ElevenLabs, FastAPI va WebSocket'dagi real vaqtli AI ovozli agent. Tutash Hududlar — 4 bosqichli tasdiqlash bilan xaritada yer ijarasi. AgroM24 platformasining Node.js va React'dagi ilk versiyalari."
+      "text": "Voice Agent — ElevenLabs, FastAPI va WebSocket'dagi real vaqtli AI ovozli agent. Tutash Hududlar — 4 bosqiçli tasdiqlaş bilan xaritada yer ijarasi. AgroM24 platformasining Node.js va React'dagi ilk versiyalari."
     },
     {
       "period": "2025",
-      "title": "Botlardan full-stack'gacha",
-      "text": "React va Next.js frontendlar, Node.js API'lar, Kotlin'dagi birinchi Android ilova, yangi Telegram botlar (musiqa, taksi, talabalar uchun)."
+      "title": "Botlardan full-stack'gaça",
+      "text": "React va Next.js frontendlar, Node.js API'lar, Kotlin'dagi birinçi Android ilova, yangi Telegram botlar (musiqa, taksi, talabalar uçun)."
     },
     {
       "period": "2024",
       "title": "PHP va Telegram botlar",
-      "text": "Birinchi commit — 2024-yil may. Laravel va PHP loyihalar, talabalar uchun botlar va Packagist'dagi o'z Telegram bot kutubxonam telegram-php."
+      "text": "Birinçi commit — 2024-yil may. Laravel va PHP loyihalar, talabalar uçun botlar va Packagist'dagi öz Telegram bot kutubxonam telegram-php."
     }
   ],
   "activity": {
-    "total_one": "so'nggi bir yilda {{count}} ta hissa",
-    "total_other": "so'nggi bir yilda {{count}} ta hissa",
+    "total_one": "sönggi bir yilda {{count}} ta hissa",
+    "total_other": "sönggi bir yilda {{count}} ta hissa",
     "less": "kam",
-    "more": "ko'p"
+    "more": "köp"
   },
   "form": {
     "name_ph": "Ismingiz",
     "contact_ph": "Telegram @username yoki email",
     "message_ph": "Loyihangiz yoki savolingiz haqida yozing…",
-    "send": "yuborish",
+    "send": "yuboriş",
     "sending": "yuborilmoqda…",
     "sent": "xabar yetkazildi — tez orada javob beraman",
     "errors": {
       "not_configured": "forma hali ulanmagan — Telegram'da yozing:",
-      "rate_limited": "xabarlar juda ko'p, keyinroq urinib ko'ring yoki Telegram'da yozing:",
-      "invalid": "barcha maydonlarni to'ldiring.",
+      "rate_limited": "xabarlar juda köp, keyinroq urinib köring yoki Telegram'da yozing:",
+      "invalid": "barça maydonlarni töldiring.",
       "too_long": "xabar juda uzun.",
       "network": "tarmoq xatosi — Telegram'da yozing:",
-      "telegram": "yetkazib bo'lmadi — Telegram'da yozing:",
+      "telegram": "yetkazib bölmadi — Telegram'da yozing:",
       "unknown": "nimadir xato ketdi — Telegram'da yozing:"
     },
-    "comment": "xabar to'g'ridan-to'g'ri Telegram'imga keladi"
+    "comment": "xabar töğridan-töğri Telegram'imga keladi"
   },
   "shell": {
     "hint": "help deb yozing va Enter bosing",
-    "label": "Terminal buyrug'i"
+    "label": "Terminal buyruği"
   }
 }

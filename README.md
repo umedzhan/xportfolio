@@ -42,6 +42,8 @@ Adding a project: add an object to `src/data/projects.js` (`featured: true` show
 Adding a case study: add the project id to `src/data/cases.js`, the texts under `cases.<id>` in every
 locale, then run `npm run og` (the build fails without the OG image).
 
+Uzbek texts use the new Latin alphabet: `ö ğ ş ç`, not `o' g' sh ch`.
+
 The language can be forced with `?lang=en` / `uz` / `tj` / `ru`.
 
 ## Offline / installable

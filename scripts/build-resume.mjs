@@ -9,7 +9,7 @@ import { skills } from "../src/data/skills.js";
 
 const LABELS = {
   en: { html: "en", place: "Termez, Uzbekistan", spoken: ["Spoken", "Tajik, Uzbek; English — basic"] },
-  uz: { html: "uz", place: "Termiz, O'zbekiston", spoken: ["So'zlashuv", "tojik, o'zbek; ingliz — boshlang'ich"] },
+  uz: { html: "uz", place: "Termiz, Özbekiston", spoken: ["Sözlaşuv", "tojik, özbek; ingliz — boşlanğiç"] },
   tj: { html: "tg", place: "Тирмиз, Ӯзбекистон", spoken: ["Гуфтугӯ", "тоҷикӣ, ӯзбекӣ; англисӣ — ибтидоӣ"] },
   ru: { html: "ru", place: "Термез, Узбекистан", spoken: ["Разговорные", "таджикский, узбекский; английский — базовый"] },
 };
