@@ -373,7 +373,7 @@
     "comment": "the message goes straight to my Telegram"
   },
   "shell": {
-    "hint": "type help and press Enter",
+    "hint": "type help",
     "label": "Terminal command"
   }
 }

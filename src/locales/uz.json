@@ -373,7 +373,7 @@
     "comment": "xabar töğridan-töğri Telegram'imga keladi"
   },
   "shell": {
-    "hint": "help deb yozing va Enter bosing",
+    "hint": "help deb yozing",
     "label": "Terminal buyruği"
   }
 }
